@@ -1,0 +1,29 @@
+{
+  "version": 2,
+  "dgSpecHash": "jXEhxiv2rbE=",
+  "success": true,
+  "projectFilePath": "/workspaces/MapleStory2-XML/Tools/MS2Lib/MS2Lib/MS2Lib.csproj",
+  "expectedPackageFiles": [
+    "/home/codespace/.nuget/packages/dotnetzip/1.13.8/dotnetzip.1.13.8.nupkg.sha512",
+    "/home/codespace/.nuget/packages/microsoft.netcore.platforms/2.0.0/microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "/home/codespace/.nuget/packages/portable.bouncycastle/1.8.6.7/portable.bouncycastle.1.8.6.7.nupkg.sha512",
+    "/home/codespace/.nuget/packages/system.reactive/4.3.2/system.reactive.4.3.2.nupkg.sha512",
+    "/home/codespace/.nuget/packages/system.reactive.platformservices/4.3.2/system.reactive.platformservices.4.3.2.nupkg.sha512",
+    "/home/codespace/.nuget/packages/system.security.permissions/4.5.0/system.security.permissions.4.5.0.nupkg.sha512",
+    "/home/codespace/.nuget/packages/system.text.encoding.codepages/4.5.0/system.text.encoding.codepages.4.5.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'DotNetZip' 1.13.8 has a known high severity vulnerability, https://github.com/advisories/GHSA-xhg6-9j5j-w4vf",
+      "projectPath": "/workspaces/MapleStory2-XML/Tools/MS2Lib/MS2Lib/MS2Lib.csproj",
+      "warningLevel": 1,
+      "filePath": "/workspaces/MapleStory2-XML/Tools/MS2Lib/MS2Lib/MS2Lib.csproj",
+      "libraryId": "DotNetZip",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
