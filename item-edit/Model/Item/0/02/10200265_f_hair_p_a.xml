@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ms2>
+    <asset name="urn:10200265_F_Hair_P_A" selfnode="Point01" targetnode="Bip01 Head" pony="1" placeable="80">
+        <custom position="49.000000, -25.000000, 0.000000" rotation="180.000000, -90.000000, 0.000000"/>
+        <jointangle name="UConstraint03" soft="0.4" posz="-90" zero="-90" negz="0"/>
+        <jointangle name="UConstraint02" soft="0.3" posz="-90" zero="-90" negz="0"/>
+        <jointangle name="UConstraint01" soft="0.2" posz="-90" zero="-187" negz="0"/>
+    </asset>
+</ms2>
