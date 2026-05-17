@@ -1,5 +1,4 @@
-# Maple2-XML
-A modified MapleStory 2 XML to fill in missing pieces
+# [개인 연구용]  Maple2-XML
+KMS2와 1:1로 대응하는 XML 패치를 지향합니다.
 
-
-Join the [community discord](https://discord.gg/r78CXkUmuj)! 
+개인 사용 목적, 필요할 때만 업데이트합니다.
