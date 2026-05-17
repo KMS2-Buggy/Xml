@@ -1,0 +1,11 @@
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/bin/Release/netstandard2.0/MiscUtils.deps.json
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/bin/Release/netstandard2.0/MiscUtils.dll
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/bin/Release/netstandard2.0/MiscUtils.pdb
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.csproj.AssemblyReference.cache
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.GeneratedMSBuildEditorConfig.editorconfig
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.AssemblyInfoInputs.cache
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.AssemblyInfo.cs
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.csproj.CoreCompileInputs.cache
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.sourcelink.json
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.dll
+/workspaces/MapleStory2-XML/Tools/MS2Lib/MiscUtils/MiscUtils/obj/Release/netstandard2.0/MiscUtils.pdb
