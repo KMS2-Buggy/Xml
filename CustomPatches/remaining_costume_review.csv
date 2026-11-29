@@ -1,0 +1,335 @@
+id,rank,name_normalized,status,item_model,own_preset_model,effective_preset_model,candidate,reason
+11020005,4,테크웨어스카우트마스크(남),PATCH,0/10/11050061_m_fhtechwear.nif,0/10/01000001_c_lolipop.nif,0/10/11050061_m_fhtechwear.nif,0/10/11050061_m_fhtechwear.nif,catalogue IDs: 11020005 11050061
+11020006,4,테크웨어스카우트마스크(여),PATCH,0/10/11050062_f_fhtechwear.nif,0/10/01000001_c_lolipop.nif,0/10/11050062_f_fhtechwear.nif,0/10/11050062_f_fhtechwear.nif,catalogue IDs: 11020006 11050062
+11050053,4,웨딩데이꽃송이얼굴장식(남),REVIEW_SLOT_OR_PRESET,,,,0/10/11050053_m_fhwedding02.nif,Missing/complex item or preset; no automatic rewrite
+11120011,4,12/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120012,4,12/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120015,4,세이브sf드레스얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120016,4,세이브sf드레스얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120027,4,02/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120028,4,02/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120031,4,보컬로이드컨셉투입얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120032,4,보컬로이드컨셉투입얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120043,4,04/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120044,4,04/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120047,4,05/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120048,4,05/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120051,4,05/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120052,4,05/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120055,4,06/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120056,4,06/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120059,4,스트리트래퍼얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120060,4,스트리트래퍼얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120063,4,07/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120064,4,07/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120067,4,07/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120068,4,07/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120071,4,08/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120072,4,08/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120075,4,,REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120076,4,,REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120079,4,09/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120080,4,09/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120083,4,09/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120084,4,09/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120087,4,10/01스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120088,4,10/01스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120091,4,10/15스킨얼굴장식(남),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11120092,4,10/15스킨얼굴장식(여),REVIEW_NO_VERIFIED_MODEL,0/11/11150023_c_roundcolorglasses.nif,0/11/01100001_c_basicround.nif,0/11/11150023_c_roundcolorglasses.nif,,No unambiguous catalogue/resource evidence
+11220011,4,12/15스킨귀고리(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220012,4,12/15스킨귀고리(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220015,4,세이브sf드레스귀고리(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220016,4,세이브sf드레스귀고리(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220017,4,프로즌크리스탈이어링(남),PATCH,1/12/11250021_c_eafrozencrystal.nif,1/12/11200001_c_sapphire.nif,1/12/11250021_c_eafrozencrystal.nif,1/12/11250021_c_eafrozencrystal.nif,catalogue IDs: 11220017 11220018 11250021
+11220018,4,프로즌크리스탈이어링(여),PATCH,1/12/11250021_c_eafrozencrystal.nif,1/12/11200001_c_sapphire.nif,1/12/11250021_c_eafrozencrystal.nif,1/12/11250021_c_eafrozencrystal.nif,catalogue IDs: 11220017 11220018 11250021
+11220027,4,코튼캔디스타이어링(남),REVIEW_SLOT_OR_PRESET,,,,1/12/11220027_m_eapajamas02.nif,Missing/complex item or preset; no automatic rewrite
+11220028,4,코튼캔디스타이어링(여),REVIEW_SLOT_OR_PRESET,,,,1/12/11220028_f_eapajamas02.nif,Missing/complex item or preset; no automatic rewrite
+11220039,4,04/01스킨귀고리(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220040,4,04/01스킨귀고리(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220071,4,08/01스킨귀고리(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220072,4,08/01스킨귀고리(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220075,4,샤인페어리이어링(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220076,4,샤인페어리이어링(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220087,4,10/01스킨귀고리(남),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220088,4,10/01스킨귀고리(여),REVIEW_NO_VERIFIED_MODEL,1/12/11250012_c_starlightearcuff.nif,1/12/11200001_c_sapphire.nif,1/12/11250012_c_starlightearcuff.nif,,No unambiguous catalogue/resource evidence
+11220147,4,미니할로윈이어링(남),PATCH,1/12/11250020_c_eahallohalloween.nif,1/12/11200001_c_sapphire.nif,1/12/11250020_c_eahallohalloween.nif,1/12/11250020_c_eahallohalloween.nif,catalogue IDs: 11220147 11220152 11250020
+11220152,4,미니할로윈이어링(여),PATCH,1/12/11250020_c_eahallohalloween.nif,1/12/11200001_c_sapphire.nif,1/12/11250020_c_eahallohalloween.nif,1/12/11250020_c_eahallohalloween.nif,catalogue IDs: 11220147 11220152 11250020
+11300820,4,플로리아페어리서클릿(남),REVIEW_SLOT_OR_PRESET,,,,1/13/11300820_c_cpfloriafairy_a/11300820_c_cpfloriafairy_a.nif,Missing/complex item or preset; no automatic rewrite
+11300821,4,플로리아페어리서클릿(여),REVIEW_SLOT_OR_PRESET,,,,1/13/11300820_c_cpfloriafairy_a/11300820_c_cpfloriafairy_a.nif,Missing/complex item or preset; no automatic rewrite
+11300875,4,마제스틱윙헤어핀(남),REVIEW_SLOT_OR_PRESET,,,,1/13/11300875_c_cpmajesticwing_a/11300875_c_cpmajesticwing_a.nif,Missing/complex item or preset; no automatic rewrite
+11300876,4,마제스틱윙헤어핀(여),REVIEW_SLOT_OR_PRESET,,,,1/13/11300875_c_cpmajesticwing_a/11300875_c_cpmajesticwing_a.nif,Missing/complex item or preset; no automatic rewrite
+11320011,4,12/15스킨모자(남),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320012,4,12/15스킨모자(여),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320015,4,세이브sf드레스모자(남),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320016,4,세이브sf드레스모자(여),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320017,4,프로즌로즈리프(남),PATCH,1/13/11300481_c_cpfrozenrose_a.nif,1/13/11300001_c_adventurercap_c.nif,1/13/11300481_c_cpfrozenrose_a.nif,1/13/11300481_c_cpfrozenrose_a.nif,catalogue IDs: 11300481 11320017 11320018
+11320018,4,프로즌로즈리프(여),PATCH,1/13/11300481_c_cpfrozenrose_a.nif,1/13/11300001_c_adventurercap_c.nif,1/13/11300481_c_cpfrozenrose_a.nif,1/13/11300481_c_cpfrozenrose_a.nif,catalogue IDs: 11300481 11320017 11320018
+11320071,4,08/01스킨모자(남),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320072,4,08/01스킨모자(여),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320075,4,샤인페어리티아라(남),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320076,4,샤인페어리티아라(여),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320087,4,10/01스킨모자(남),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320088,4,10/01스킨모자(여),REVIEW_NO_VERIFIED_MODEL,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,,No unambiguous catalogue/resource evidence
+11320303,4,할로할로햇(남),PATCH,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,1/13/11300388_c_cphallohalloween_c.nif,catalogue IDs: 11300388
+11320304,4,할로할로햇(여),PATCH,0/13/01300019_f_crewhat_f.nif,1/13/11300001_c_adventurercap_c.nif,0/13/01300019_f_crewhat_f.nif,1/13/11300388_c_cphallohalloween_c.nif,catalogue IDs: 11300388
+11320312,4,로열다크니스헤일로(여),PATCH,1/13/11304837_c_cpdarkfantasy_a.nif,1/13/11300001_c_adventurercap_c.nif,1/13/11304837_c_cpdarkfantasy_a.nif,1/13/11304837_c_cpdarkfantasy_a.nif,catalogue IDs: 11304837 11304838 11320311 11320312
+11320419,5,플로리아페어리서클릿(남),REVIEW_SLOT_OR_PRESET,,,,1/13/11300820_c_cpfloriafairy_a/11300820_c_cpfloriafairy_a.nif,Missing/complex item or preset; no automatic rewrite
+11320420,5,플로리아페어리서클릿(여),REVIEW_SLOT_OR_PRESET,,,,1/13/11300820_c_cpfloriafairy_a/11300820_c_cpfloriafairy_a.nif,Missing/complex item or preset; no automatic rewrite
+11420011,4,12/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420012,4,12/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420015,4,세이브sf드레스상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420016,4,세이브sf드레스상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420027,4,02/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420028,4,02/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420031,4,보컬로이드컨셉투입상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420032,4,보컬로이드컨셉투입상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420039,4,04/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420040,4,04/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420043,4,04/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420044,4,04/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420047,4,05/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420048,4,05/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420051,4,05/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420052,4,05/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420055,4,06/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420056,4,06/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420059,4,스트리트래퍼상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420060,4,스트리트래퍼상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420063,4,07/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420064,4,07/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420067,4,07/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420068,4,07/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420071,4,08/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420072,4,08/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420075,4,,REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420076,4,,REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420079,4,09/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420080,4,09/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420083,4,09/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420084,4,09/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420087,4,10/01스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420088,4,10/01스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11420091,4,10/15스킨상의(남),REVIEW_NO_VERIFIED_MODEL,0/14/01400015_m_captainjacket.nif,1/14/11400001_m_basicsportweartop.nif,0/14/01400015_m_captainjacket.nif,,No unambiguous catalogue/resource evidence
+11420092,4,10/15스킨상의(여),REVIEW_NO_VERIFIED_MODEL,0/14/01400016_f_crewjacket.nif,1/14/11400001_f_basicsportweartop.nif,0/14/01400016_f_crewjacket.nif,,No unambiguous catalogue/resource evidence
+11520011,4,12/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520012,4,12/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520015,4,세이브sf드레스하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520016,4,세이브sf드레스하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520027,4,02/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520028,4,02/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520031,4,보컬로이드컨셉투입하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520032,4,보컬로이드컨셉투입하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520039,4,04/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520040,4,04/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520043,4,04/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520044,4,04/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520047,4,05/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520048,4,05/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520051,4,05/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520052,4,05/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520055,4,06/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520056,4,06/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520059,4,스트리트래퍼하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520060,4,스트리트래퍼하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520063,4,07/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520064,4,07/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520067,4,07/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520068,4,07/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520071,4,08/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520072,4,08/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520075,4,,REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520076,4,,REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520079,4,09/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520080,4,09/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520083,4,09/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520084,4,09/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520087,4,10/01스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520088,4,10/01스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11520091,4,10/15스킨하의(남),REVIEW_NO_VERIFIED_MODEL,0/15/01500015_m_captainpants.nif,1/15/11500001_m_basicsportwearpants.nif,0/15/01500015_m_captainpants.nif,,No unambiguous catalogue/resource evidence
+11520092,4,10/15스킨하의(여),REVIEW_NO_VERIFIED_MODEL,0/15/01500016_f_crewskirt.nif,1/15/11500001_f_basicsportwearpants.nif,0/15/01500016_f_crewskirt.nif,,No unambiguous catalogue/resource evidence
+11620011,4,12/15스킨장갑(남),REVIEW_NO_VERIFIED_MODEL,1/16/11600165_m_rubbergloves.nif,1/16/11600009_m_wornvernon.nif,1/16/11600165_m_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620012,4,12/15스킨장갑(여),REVIEW_NO_VERIFIED_MODEL,1/16/11600166_f_rubbergloves.nif,1/16/11600009_f_wornvernon.nif,1/16/11600166_f_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620015,4,세이브sf드레스장갑(남),REVIEW_NO_VERIFIED_MODEL,1/16/11600165_m_rubbergloves.nif,1/16/11600009_m_wornvernon.nif,1/16/11600165_m_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620016,4,세이브sf드레스장갑(여),REVIEW_NO_VERIFIED_MODEL,1/16/11600166_f_rubbergloves.nif,1/16/11600009_f_wornvernon.nif,1/16/11600166_f_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620071,4,08/01스킨장갑(남),REVIEW_NO_VERIFIED_MODEL,1/16/11600165_m_rubbergloves.nif,1/16/11600009_m_wornvernon.nif,1/16/11600165_m_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620072,4,08/01스킨장갑(여),REVIEW_NO_VERIFIED_MODEL,1/16/11600166_f_rubbergloves.nif,1/16/11600009_f_wornvernon.nif,1/16/11600166_f_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620075,4,샤인페어리플라워링(남),REVIEW_NO_VERIFIED_MODEL,1/16/11600165_m_rubbergloves.nif,1/16/11600009_m_wornvernon.nif,1/16/11600165_m_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620076,4,샤인페어리플라워링(여),REVIEW_NO_VERIFIED_MODEL,1/16/11600166_f_rubbergloves.nif,1/16/11600009_f_wornvernon.nif,1/16/11600166_f_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620087,4,10/01스킨장갑(남),REVIEW_NO_VERIFIED_MODEL,1/16/11600165_m_rubbergloves.nif,1/16/11600009_m_wornvernon.nif,1/16/11600165_m_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11620088,4,10/01스킨장갑(여),REVIEW_NO_VERIFIED_MODEL,1/16/11600166_f_rubbergloves.nif,1/16/11600009_f_wornvernon.nif,1/16/11600166_f_rubbergloves.nif,,No unambiguous catalogue/resource evidence
+11720011,4,12/15스킨신발(남),REVIEW_NO_VERIFIED_MODEL,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,,No unambiguous catalogue/resource evidence
+11720012,4,12/15스킨신발(여),REVIEW_NO_VERIFIED_MODEL,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,,No unambiguous catalogue/resource evidence
+11720015,4,세이브sf드레스신발(남),REVIEW_NO_VERIFIED_MODEL,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,,No unambiguous catalogue/resource evidence
+11720016,4,세이브sf드레스신발(여),REVIEW_NO_VERIFIED_MODEL,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,,No unambiguous catalogue/resource evidence
+11720071,4,08/01스킨신발(남),REVIEW_NO_VERIFIED_MODEL,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,,No unambiguous catalogue/resource evidence
+11720072,4,08/01스킨신발(여),REVIEW_NO_VERIFIED_MODEL,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,,No unambiguous catalogue/resource evidence
+11720075,4,샤인페어리슈즈(남),REVIEW_NO_VERIFIED_MODEL,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,,No unambiguous catalogue/resource evidence
+11720076,4,샤인페어리슈즈(여),REVIEW_NO_VERIFIED_MODEL,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,,No unambiguous catalogue/resource evidence
+11720077,4,마법학교수련생신발(남),PATCH,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,1/17/11710025_m_shmagicalschool.nif,catalogue IDs: 11710025
+11720078,4,마법학교수련생신발(여),PATCH,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,1/17/11710026_f_shmagicalschool.nif,catalogue IDs: 11710026
+11720087,4,10/01스킨신발(남),REVIEW_NO_VERIFIED_MODEL,0/17/01700009_m_captainshoes.nif,1/17/11700001_m_studentsrunningshoes.nif,0/17/01700009_m_captainshoes.nif,,No unambiguous catalogue/resource evidence
+11720088,4,10/01스킨신발(여),REVIEW_NO_VERIFIED_MODEL,0/17/01700010_f_crewshoes.nif,1/17/11700001_f_studentsrunningshoes.nif,0/17/01700010_f_crewshoes.nif,,No unambiguous catalogue/resource evidence
+11790935,4,천계의선인신발(남),REVIEW_SLOT_OR_PRESET,,,,1/17/11790933_m_shorientalfairy.nif,Missing/complex item or preset; no automatic rewrite
+11790936,4,천계의선녀꽃신(여),REVIEW_SLOT_OR_PRESET,,,,1/17/11790934_f_shorientalfairy.nif,Missing/complex item or preset; no automatic rewrite
+11800124,4,루미나리에망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11800124_c_mtluminous.nif,Missing/complex item or preset; no automatic rewrite
+11800125,4,루미나리에망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11800124_c_mtluminous.nif,Missing/complex item or preset; no automatic rewrite
+11820001,4,팬시고딕코튼베어(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850261_c_mtgothic02.nif,Missing/complex item or preset; no automatic rewrite
+11820002,4,팬시고딕코튼베어(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850261_c_mtgothic02.nif,Missing/complex item or preset; no automatic rewrite
+11820003,4,다크캣펑키교복장검(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850263_c_mtschoollook02.nif,Missing/complex item or preset; no automatic rewrite
+11820004,4,다크캣펑키교복장검(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850263_c_mtschoollook02.nif,Missing/complex item or preset; no automatic rewrite
+11820009,4,스노우테일글로우윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850163_c_mtfrozen02.nif,Missing/complex item or preset; no automatic rewrite
+11820010,4,스노우테일글로우윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850163_c_mtfrozen02.nif,Missing/complex item or preset; no automatic rewrite
+11820017,4,프로즌글리터윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850046_c_mtfrozenglitterwing.nif,Missing/complex item or preset; no automatic rewrite
+11820018,4,프로즌글리터윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850046_c_mtfrozenglitterwing.nif,Missing/complex item or preset; no automatic rewrite
+11820019,4,모던한복청사초롱망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820019_c_mthanbok04.nif,Missing/complex item or preset; no automatic rewrite
+11820020,4,모던한복청사초롱망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820019_c_mthanbok04.nif,Missing/complex item or preset; no automatic rewrite
+11820021,4,은하수별빛날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850146_c_mtgalaxyfox.nif,Missing/complex item or preset; no automatic rewrite
+11820022,4,은하수별빛날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850146_c_mtgalaxyfox.nif,Missing/complex item or preset; no automatic rewrite
+11820027,4,코튼캔디해피문망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820027_c_mtpajamas02.nif,Missing/complex item or preset; no automatic rewrite
+11820028,4,코튼캔디해피문망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820027_c_mtpajamas02.nif,Missing/complex item or preset; no automatic rewrite
+11820029,4,키튼리본방울꼬리(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850157_c_mtmaid01.nif,Missing/complex item or preset; no automatic rewrite
+11820030,4,키튼리본방울꼬리(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850157_c_mtmaid01.nif,Missing/complex item or preset; no automatic rewrite
+11820031,4,해피멜로디스피커(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820031_c_mtidol02.nif,Missing/complex item or preset; no automatic rewrite
+11820032,4,해피멜로디스피커(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820031_c_mtidol02.nif,Missing/complex item or preset; no automatic rewrite
+11820033,4,큐트블러썸윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850136_c_mtgreenday01.nif,Missing/complex item or preset; no automatic rewrite
+11820034,4,큐트블러썸윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850136_c_mtgreenday01.nif,Missing/complex item or preset; no automatic rewrite
+11820035,4,살랑나비날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850259_c_mtgentlybutterfly.nif,Missing/complex item or preset; no automatic rewrite
+11820036,4,살랑나비날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850259_c_mtgentlybutterfly.nif,Missing/complex item or preset; no automatic rewrite
+11820037,4,바니플라워무지개망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850186_c_mtflowerrabbit.nif,Missing/complex item or preset; no automatic rewrite
+11820038,4,바니플라워무지개망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850186_c_mtflowerrabbit.nif,Missing/complex item or preset; no automatic rewrite
+11820039,4,레드후드빵바구니(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820039_c_mtfairytale01.nif,Missing/complex item or preset; no automatic rewrite
+11820040,4,레드후드빵바구니(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820039_c_mtfairytale01.nif,Missing/complex item or preset; no automatic rewrite
+11820041,4,퓨어이터널윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11820042,4,퓨어이터널윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11820043,4,하트버니돌(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820043_c_mtidol04.nif,Missing/complex item or preset; no automatic rewrite
+11820044,4,하트버니돌(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820043_c_mtidol04.nif,Missing/complex item or preset; no automatic rewrite
+11820047,4,팡팡귀여운코끼리(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820047_c_mtmagician02.nif,Missing/complex item or preset; no automatic rewrite
+11820048,4,팡팡귀여운코끼리(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820047_c_mtmagician02.nif,Missing/complex item or preset; no automatic rewrite
+11820051,4,달콤한초콜릿리본(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820051_c_mtfood02.nif,Missing/complex item or preset; no automatic rewrite
+11820052,4,달콤한초콜릿리본(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820051_c_mtfood02.nif,Missing/complex item or preset; no automatic rewrite
+11820055,4,갈매기해적단길잡이(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820055_c_mtmarine03.nif,Missing/complex item or preset; no automatic rewrite
+11820056,4,갈매기해적단길잡이(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820055_c_mtmarine03.nif,Missing/complex item or preset; no automatic rewrite
+11820057,4,선인장풍선망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850155_c_mtcowpuncher.nif,Missing/complex item or preset; no automatic rewrite
+11820058,4,선인장풍선망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850155_c_mtcowpuncher.nif,Missing/complex item or preset; no automatic rewrite
+11820059,4,스트리트래퍼스프레이(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820059_c_mtidol03.nif,Missing/complex item or preset; no automatic rewrite
+11820060,4,스트리트래퍼스프레이(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820059_c_mtidol03.nif,Missing/complex item or preset; no automatic rewrite
+11820061,4,우주비행사ufo망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850192_c_mtspacesuit01.nif,Missing/complex item or preset; no automatic rewrite
+11820062,4,우주비행사ufo망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850192_c_mtspacesuit01.nif,Missing/complex item or preset; no automatic rewrite
+11820063,4,푸른바다갈매기친구(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820063_c_mtmarine04.nif,Missing/complex item or preset; no automatic rewrite
+11820064,4,푸른바다갈매기친구(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820063_c_mtmarine04.nif,Missing/complex item or preset; no automatic rewrite
+11820065,4,트로피컬썸머칵테일(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850194_c_mtresortwear.nif,Missing/complex item or preset; no automatic rewrite
+11820066,4,트로피컬썸머칵테일(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850194_c_mtresortwear.nif,Missing/complex item or preset; no automatic rewrite
+11820067,4,사박사박모래바구니(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820067_c_mtswim06.nif,Missing/complex item or preset; no automatic rewrite
+11820068,4,사박사박모래바구니(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820067_c_mtswim06.nif,Missing/complex item or preset; no automatic rewrite
+11820069,4,둥실둥실돌고래(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850153_c_mtmarine02.nif,Missing/complex item or preset; no automatic rewrite
+11820070,4,둥실둥실돌고래(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850153_c_mtmarine02.nif,Missing/complex item or preset; no automatic rewrite
+11820077,4,마법학교수련생망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850182_c_mtmagicalschool.nif,Missing/complex item or preset; no automatic rewrite
+11820078,4,마법학교수련생망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850182_c_mtmagicalschool.nif,Missing/complex item or preset; no automatic rewrite
+11820079,4,09/01스킨망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820079_c_mtfairytale03.nif,Missing/complex item or preset; no automatic rewrite
+11820080,4,09/01스킨망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820079_c_mtfairytale03.nif,Missing/complex item or preset; no automatic rewrite
+11820085,4,궁중셰프마법조리기구(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850252_c_mtcook02.nif,Missing/complex item or preset; no automatic rewrite
+11820086,4,궁중셰프마법조리기구(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850252_c_mtcook02.nif,Missing/complex item or preset; no automatic rewrite
+11820089,4,아크엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850054_c_arkangelwingsl.nif,Missing/complex item or preset; no automatic rewrite
+11820091,4,펌킨할로야옹캔들(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820091_c_mthalloween06.nif,Missing/complex item or preset; no automatic rewrite
+11820092,4,펌킨할로야옹캔들(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820091_c_mthalloween06.nif,Missing/complex item or preset; no automatic rewrite
+11820311,4,로열다크니스페더윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850257_c_mtdarkfantasy/11850257_c_mtdarkfantasy.nif,Missing/complex item or preset; no automatic rewrite
+11820312,4,로열다크니스페더윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850257_c_mtdarkfantasy/11850257_c_mtdarkfantasy.nif,Missing/complex item or preset; no automatic rewrite
+11820353,5,겨울동화눈의결정망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850265_c_mtfrozen03/11850265_c_mtfrozen03.nif,Missing/complex item or preset; no automatic rewrite
+11820354,5,겨울동화눈의결정망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850265_c_mtfrozen03/11850265_c_mtfrozen03.nif,Missing/complex item or preset; no automatic rewrite
+11820355,5,오드리튜튜깃털망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850161_c_mtballet01/11850161_c_mtballet01.nif,Missing/complex item or preset; no automatic rewrite
+11820356,5,오드리튜튜깃털망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850161_c_mtballet01/11850161_c_mtballet01.nif,Missing/complex item or preset; no automatic rewrite
+11820357,5,올림포스신의날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850133_c_mtolympos01.nif,Missing/complex item or preset; no automatic rewrite
+11820358,5,올림포스신의날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850133_c_mtolympos01.nif,Missing/complex item or preset; no automatic rewrite
+11820359,5,로맨틱웨딩파티벌룬(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820359_c_mtwedding03/11820359_c_mtwedding03.nif,Missing/complex item or preset; no automatic rewrite
+11820360,5,로맨틱웨딩파티벌룬(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820359_c_mtwedding03/11820359_c_mtwedding03.nif,Missing/complex item or preset; no automatic rewrite
+11820361,5,일루셔니스트피죤가렌더(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850159_c_mtfairymagician.nif,Missing/complex item or preset; no automatic rewrite
+11820362,5,일루셔니스트피죤가렌더(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850159_c_mtfairymagician.nif,Missing/complex item or preset; no automatic rewrite
+11820367,4,댄싱그레이스샤이니윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820367_c_mtsports04.nif,Missing/complex item or preset; no automatic rewrite
+11820368,4,댄싱그레이스샤이니윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820367_c_mtsports04.nif,Missing/complex item or preset; no automatic rewrite
+11820387,5,글로우엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850126_c_mtchristmas02.nif,Missing/complex item or preset; no automatic rewrite
+11820388,5,글로우엔젤윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850126_c_mtchristmas02.nif,Missing/complex item or preset; no automatic rewrite
+11820389,4,발랄한앨리스티포트(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11820389_c_mtfairytale02.nif,Missing/complex item or preset; no automatic rewrite
+11820390,4,발랄한앨리스티포트(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11820389_c_mtfairytale02.nif,Missing/complex item or preset; no automatic rewrite
+11820391,5,타락천사의날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850167_c_mtlucifer/11850167_c_mtlucifer.nif,Missing/complex item or preset; no automatic rewrite
+11820392,5,타락천사의날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850167_c_mtlucifer/11850167_c_mtlucifer.nif,Missing/complex item or preset; no automatic rewrite
+11820419,5,플로리아페어리리프윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850083_c_mtfloriafairy/11850083_c_mtfloriafairy.nif,Missing/complex item or preset; no automatic rewrite
+11820420,5,플로리아페어리리프윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850083_c_mtfloriafairy/11850083_c_mtfloriafairy.nif,Missing/complex item or preset; no automatic rewrite
+11850054,4,아크엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850054_c_arkangelwingsl.nif,Missing/complex item or preset; no automatic rewrite
+11850056,4,퓨어이터널윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11850066,4,퓨어이터널윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11850083,4,플로리아페어리리프윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850083_c_mtfloriafairy/11850083_c_mtfloriafairy.nif,Missing/complex item or preset; no automatic rewrite
+11850084,4,플로리아페어리리프윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850083_c_mtfloriafairy/11850083_c_mtfloriafairy.nif,Missing/complex item or preset; no automatic rewrite
+11850085,4,아크엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850054_c_arkangelwingsl.nif,Missing/complex item or preset; no automatic rewrite
+11850089,4,퓨어이터널윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11850090,4,퓨어이터널윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850056_c_mtpureeternalwing.nif,Missing/complex item or preset; no automatic rewrite
+11850099,4,마제스틱하프윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850099_c_mtmajesticwing/11850099_c_mtmajesticwing.nif,Missing/complex item or preset; no automatic rewrite
+11850100,4,마제스틱하프윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850099_c_mtmajesticwing/11850099_c_mtmajesticwing.nif,Missing/complex item or preset; no automatic rewrite
+11850113,4,나비의꿈망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850113_c_mtnewyear02.nif,Missing/complex item or preset; no automatic rewrite
+11850114,4,나비의꿈망토(여),REVIEW_SLOT_OR_PRESET,,1/18/11850113_c_mtnewyear02.nif,,1/18/11850113_c_mtnewyear02.nif,Missing/complex item or preset; no automatic rewrite
+11850118,4,튼튼한방패연(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850118_c_mthanbok03.nif,Missing/complex item or preset; no automatic rewrite
+11850119,4,튼튼한방패연(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850118_c_mthanbok03.nif,Missing/complex item or preset; no automatic rewrite
+11850126,4,글로우엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850126_c_mtchristmas02.nif,Missing/complex item or preset; no automatic rewrite
+11850127,4,글로우엔젤윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850126_c_mtchristmas02.nif,Missing/complex item or preset; no automatic rewrite
+11850128,4,오리엔탈엔젤윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850128_c_mtorientalangel.nif,Missing/complex item or preset; no automatic rewrite
+11850129,4,천계의선인리본망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850129_c_mtorientalfairy.nif,Missing/complex item or preset; no automatic rewrite
+11850130,4,몽글몽글구름망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850130_c_mtwhitefox.nif,Missing/complex item or preset; no automatic rewrite
+11850133,4,올림포스신의날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850133_c_mtolympos01.nif,Missing/complex item or preset; no automatic rewrite
+11850134,4,올림포스신의날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850133_c_mtolympos01.nif,Missing/complex item or preset; no automatic rewrite
+11850136,4,큐트블러썸윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850136_c_mtgreenday01.nif,Missing/complex item or preset; no automatic rewrite
+11850137,4,큐트블러썸윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850136_c_mtgreenday01.nif,Missing/complex item or preset; no automatic rewrite
+11850138,4,몽글몽글구름망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850130_c_mtwhitefox.nif,Missing/complex item or preset; no automatic rewrite
+11850145,4,오리엔탈엔젤윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850128_c_mtorientalangel.nif,Missing/complex item or preset; no automatic rewrite
+11850146,4,은하수별빛날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850146_c_mtgalaxyfox.nif,Missing/complex item or preset; no automatic rewrite
+11850147,4,은하수별빛날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850146_c_mtgalaxyfox.nif,Missing/complex item or preset; no automatic rewrite
+11850148,4,마이스터라이트윙,REVIEW_SLOT_OR_PRESET,,,,1/18/11850148_c_meisterlightwing.nif,Missing/complex item or preset; no automatic rewrite
+11850149,4,디그니티아머윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850149_c_mtorientaldignity.nif,Missing/complex item or preset; no automatic rewrite
+11850150,4,디그니티아머윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850149_c_mtorientaldignity.nif,Missing/complex item or preset; no automatic rewrite
+11850151,4,펑키캣버디(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850151_c_mtfunkyneoncat.nif,Missing/complex item or preset; no automatic rewrite
+11850152,4,펑키캣버디(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850151_c_mtfunkyneoncat.nif,Missing/complex item or preset; no automatic rewrite
+11850155,4,선인장풍선망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850155_c_mtcowpuncher.nif,Missing/complex item or preset; no automatic rewrite
+11850156,4,선인장풍선망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850155_c_mtcowpuncher.nif,Missing/complex item or preset; no automatic rewrite
+11850157,4,키튼리본방울꼬리(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850157_c_mtmaid01.nif,Missing/complex item or preset; no automatic rewrite
+11850158,4,키튼리본방울꼬리(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850157_c_mtmaid01.nif,Missing/complex item or preset; no automatic rewrite
+11850159,4,일루셔니스트피죤가렌더(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850159_c_mtfairymagician.nif,Missing/complex item or preset; no automatic rewrite
+11850160,4,일루셔니스트피죤가렌더(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850159_c_mtfairymagician.nif,Missing/complex item or preset; no automatic rewrite
+11850161,4,오드리튜튜깃털망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850161_c_mtballet01/11850161_c_mtballet01.nif,Missing/complex item or preset; no automatic rewrite
+11850162,4,오드리튜튜깃털망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850161_c_mtballet01/11850161_c_mtballet01.nif,Missing/complex item or preset; no automatic rewrite
+11850163,4,스노우테일글로우윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850163_c_mtfrozen02.nif,Missing/complex item or preset; no automatic rewrite
+11850164,4,스노우테일글로우윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850163_c_mtfrozen02.nif,Missing/complex item or preset; no automatic rewrite
+11850167,4,타락천사의날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850167_c_mtlucifer/11850167_c_mtlucifer.nif,Missing/complex item or preset; no automatic rewrite
+11850168,4,타락천사의날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850167_c_mtlucifer/11850167_c_mtlucifer.nif,Missing/complex item or preset; no automatic rewrite
+11850178,4,블랙키튼리본방울꼬리(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850178_c_mtmaid01black.nif,Missing/complex item or preset; no automatic rewrite
+11850179,4,블랙키튼리본방울꼬리(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850178_c_mtmaid01black.nif,Missing/complex item or preset; no automatic rewrite
+11850182,4,마법학교수련생망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850182_c_mtmagicalschool.nif,Missing/complex item or preset; no automatic rewrite
+11850183,4,마법학교수련생망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850182_c_mtmagicalschool.nif,Missing/complex item or preset; no automatic rewrite
+11850186,4,바니플라워무지개망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850186_c_mtflowerrabbit.nif,Missing/complex item or preset; no automatic rewrite
+11850187,4,바니플라워무지개망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850186_c_mtflowerrabbit.nif,Missing/complex item or preset; no automatic rewrite
+11850190,4,큐티더키볼삼색풍선망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850190_c_mtchildren01.nif,Missing/complex item or preset; no automatic rewrite
+11850192,4,우주비행사ufo망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850192_c_mtspacesuit01.nif,Missing/complex item or preset; no automatic rewrite
+11850193,4,우주비행사ufo망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850192_c_mtspacesuit01.nif,Missing/complex item or preset; no automatic rewrite
+11850194,4,트로피컬썸머칵테일(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850194_c_mtresortwear.nif,Missing/complex item or preset; no automatic rewrite
+11850195,4,트로피컬썸머칵테일(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850194_c_mtresortwear.nif,Missing/complex item or preset; no automatic rewrite
+11850252,4,궁중셰프마법조리기구(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850252_c_mtcook02.nif,Missing/complex item or preset; no automatic rewrite
+11850253,4,궁중셰프마법조리기구(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850252_c_mtcook02.nif,Missing/complex item or preset; no automatic rewrite
+11850257,4,로열다크니스페더윙(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850257_c_mtdarkfantasy/11850257_c_mtdarkfantasy.nif,Missing/complex item or preset; no automatic rewrite
+11850258,4,로열다크니스페더윙(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850257_c_mtdarkfantasy/11850257_c_mtdarkfantasy.nif,Missing/complex item or preset; no automatic rewrite
+11850259,4,살랑나비날개(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850259_c_mtgentlybutterfly.nif,Missing/complex item or preset; no automatic rewrite
+11850260,4,살랑나비날개(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850259_c_mtgentlybutterfly.nif,Missing/complex item or preset; no automatic rewrite
+11850261,4,팬시고딕코튼베어(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850261_c_mtgothic02.nif,Missing/complex item or preset; no automatic rewrite
+11850262,4,팬시고딕코튼베어(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850261_c_mtgothic02.nif,Missing/complex item or preset; no automatic rewrite
+11850263,4,다크캣펑키교복장검(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850263_c_mtschoollook02.nif,Missing/complex item or preset; no automatic rewrite
+11850264,4,다크캣펑키교복장검(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850263_c_mtschoollook02.nif,Missing/complex item or preset; no automatic rewrite
+11850265,4,겨울동화눈의결정망토(남),REVIEW_SLOT_OR_PRESET,,,,1/18/11850265_c_mtfrozen03/11850265_c_mtfrozen03.nif,Missing/complex item or preset; no automatic rewrite
+11850266,4,겨울동화눈의결정망토(여),REVIEW_SLOT_OR_PRESET,,,,1/18/11850265_c_mtfrozen03/11850265_c_mtfrozen03.nif,Missing/complex item or preset; no automatic rewrite
+12220011,4,12/15스킨전신(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220012,4,12/15스킨전신(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence
+12220015,4,세이브sf드레스전신(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220016,4,세이브sf드레스전신(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence
+12220071,4,08/01스킨전신(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220072,4,08/01스킨전신(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence
+12220075,4,샤인페어리로브(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220076,4,샤인페어리드레스(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence
+12220085,4,트라이아궁중셰프전신(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220086,4,트라이아궁중셰프전신(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence
+12220087,4,10/01스킨전신(남),REVIEW_NO_VERIFIED_MODEL,1/22/12200053_f_clpalaceswim.nif,1/22/12200341_m_clpapajamas01.nif,1/22/12200053_f_clpalaceswim.nif,,No unambiguous catalogue/resource evidence
+12220088,4,10/01스킨전신(여),REVIEW_NO_VERIFIED_MODEL,1/22/12200059_f_clpacutefrillswim.nif,1/22/12200342_f_clpapajamas01.nif,1/22/12200059_f_clpacutefrillswim.nif,,No unambiguous catalogue/resource evidence

@@ -8,7 +8,7 @@
 	</customize>
 	<slots>
 		<slot name="FH">
-			<asset replace="1" ani="1" name="Data/Resource/Model/Item/0/10/01000001_C_Lolipop.nif" targetnode="Bip01 Head" selfnode="FH"/>
+			<asset replace="1" ani="1" name="Data/Resource/Model/Item/0/10/11050061_m_fhtechwear.nif" targetnode="Bip01 Head" selfnode="FH"/>
 		</slot>
 	</slots>
 </ms2>

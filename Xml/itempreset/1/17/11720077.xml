@@ -8,7 +8,7 @@
 	</customize>
 	<slots>
 		<slot name="SH">
-			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/17/11700001_M_StudentsRunningShoes.nif" targetnode="SH" selfnode="SH"/>
+			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/17/11710025_m_shmagicalschool.nif" targetnode="SH" selfnode="SH"/>
 		</slot>
 	</slots>
 </ms2>

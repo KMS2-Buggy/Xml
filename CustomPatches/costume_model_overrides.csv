@@ -222,3 +222,20 @@ id,rank,xml_type,old_model,new_model,reason,asset_count,old_preset_id_if_redirec
 12220079,4,itempreset,1/22/12200341_m_clpapajamas01.nif,1/22/12220079_m_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,
 12220080,4,item,1/22/12200059_f_clpacutefrillswim.nif,1/22/12220080_f_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,12200059
 12220080,4,itempreset,1/22/12200342_f_clpapajamas01.nif,1/22/12220080_f_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,
+11020005,4,itempreset,0/10/01000001_c_lolipop.nif,0/10/11050061_m_fhtechwear.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11020006,4,itempreset,0/10/01000001_c_lolipop.nif,0/10/11050062_f_fhtechwear.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11220017,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11250021_c_eafrozencrystal.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11220018,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11250021_c_eafrozencrystal.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11220147,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11250020_c_eahallohalloween.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11220152,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11250020_c_eahallohalloween.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11320017,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11300481_c_cpfrozenrose_a.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11320018,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11300481_c_cpfrozenrose_a.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11320303,4,item,0/13/01300019_f_crewhat_f.nif,1/13/11300388_c_cphallohalloween_c.nif,verified same-name or same-ID local NIF; preserve item metadata,1,11300060
+11320303,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11300388_c_cphallohalloween_c.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11320304,4,item,0/13/01300019_f_crewhat_f.nif,1/13/11300388_c_cphallohalloween_c.nif,verified same-name or same-ID local NIF; preserve item metadata,1,11300060
+11320304,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11300388_c_cphallohalloween_c.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11320312,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11304837_c_cpdarkfantasy_a.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11720077,4,item,0/17/01700009_m_captainshoes.nif,1/17/11710025_m_shmagicalschool.nif,verified same-name or same-ID local NIF; preserve item metadata,1,11700044
+11720077,4,itempreset,1/17/11700001_m_studentsrunningshoes.nif,1/17/11710025_m_shmagicalschool.nif,verified same-name or same-ID local NIF; preserve item metadata,1,
+11720078,4,item,0/17/01700010_f_crewshoes.nif,1/17/11710026_f_shmagicalschool.nif,verified same-name or same-ID local NIF; preserve item metadata,1,11700045
+11720078,4,itempreset,1/17/11700001_f_studentsrunningshoes.nif,1/17/11710026_f_shmagicalschool.nif,verified same-name or same-ID local NIF; preserve item metadata,1,

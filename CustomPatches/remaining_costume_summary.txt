@@ -1,0 +1,7 @@
+Scanned: 1373
+New IDs: 13
+New XML files: 17
+PATCH: 13
+REVIEW_NO_VERIFIED_MODEL: 160
+REVIEW_SLOT_OR_PRESET: 161
+Unrelated XML parse errors: 1

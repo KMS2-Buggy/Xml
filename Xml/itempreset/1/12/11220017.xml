@@ -8,7 +8,7 @@
 	</customize>
 	<slots>
 		<slot name="EA">
-			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/12/11200001_C_Sapphire.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
+			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/12/11250021_c_eafrozencrystal.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
 		</slot>
 	</slots>
 </ms2>

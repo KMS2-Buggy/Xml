@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11300060" />
 		<slots>
 			<slot name="CP">
-				<asset name="Data/Resource/Model/Item/0/13/01300019_F_CrewHat_F.nif" selfnode="CP" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/13/11300388_c_cphallohalloween_c.nif" selfnode="CP" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
 					<userrotation axis="x" min="0" max="0" default="0.000000" />
 					<userrotation axis="y" min="0" max="0" default="0.000000" />
 					<userrotation axis="z" min="-180" max="180" default="0.000000" />
@@ -42,7 +42,7 @@
 		</customize>
 		<function name="" parameter="" onlyShadowContinent="0" />
 		<AdditionalEffect id="" level="" />
-		<tool itemPreset="11300060" itemPresetPath="1/13/" />
+		<tool itemPreset="11320304" itemPresetPath="1/13/" />
 		<option title="0" static="0" random="0" constant="1" staticMakeType="0" randomMakeType="0" constantMakeType="0" optionRandom="0" optionLevelFactor="0" optionID="0" />
 		<maid maidID="0" />
 		<PCBang PCBang="0" />
