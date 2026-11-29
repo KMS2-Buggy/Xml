@@ -1,0 +1,37 @@
+name: Expand verified costume model overrides
+on:
+  push:
+    branches: [main]
+    paths:
+      - CustomPatches/audit_remaining_costumes.py
+      - CustomPatches/client_item_nif_inventory.txt
+      - .github/workflows/expand-costume-overrides.yml
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: costume-model-overrides
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Audit remaining rank 4 and 5 skin variants and freeze verified overrides
+        run: python CustomPatches/audit_remaining_costumes.py
+      - name: Commit validated changes and review report
+        shell: bash
+        run: |
+          git add -- Xml/item Xml/itempreset CustomPatches/costume_model_overrides.csv CustomPatches/remaining_costume_review.csv CustomPatches/remaining_costume_summary.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Apply remaining verified excellent and epic costume model fixes"
+          git push origin HEAD:main

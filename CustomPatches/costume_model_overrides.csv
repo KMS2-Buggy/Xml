@@ -200,3 +200,25 @@ id,rank,xml_type,old_model,new_model,reason,asset_count,old_preset_id_if_redirec
 12220360,5,itempreset,1/22/12200502_f_clpaolympos01.nif,1/22/12220360_f_clpawedding03.nif,verified distinct costume model,2,
 12220389,4,itempreset,1/22/12220031_m_clpaidol02.nif,1/22/12220389_m_clpafairytale02.nif,verified distinct costume model,2,
 12220390,4,itempreset,1/22/12220032_f_clpaidol02.nif,1/22/12220390_f_clpafairytale02.nif,verified distinct costume model,2,
+11220079,4,item,1/12/11250012_c_starlightearcuff.nif,1/12/11220079_m_eafairytale03.nif,exact local costume model ID and distinct fallback,1,11250012
+11220079,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11220079_m_eafairytale03.nif,exact local costume model ID and distinct fallback,1,
+11220080,4,item,1/12/11250012_c_starlightearcuff.nif,1/12/11220080_f_eafairytale03.nif,exact local costume model ID and distinct fallback,1,11250012
+11220080,4,itempreset,1/12/11200001_c_sapphire.nif,1/12/11220080_f_eafairytale03.nif,exact local costume model ID and distinct fallback,1,
+11220368,4,item,1/12/11220367_m_easports04.nif,1/12/11220368_f_easports04.nif,exact local costume model ID and distinct fallback,1,
+11220368,4,itempreset,1/12/11220367_m_easports04.nif,1/12/11220368_f_easports04.nif,exact local costume model ID and distinct fallback,1,
+11320079,4,item,0/13/01300019_f_crewhat_f.nif,1/13/11320079_c_cpfairytale03_a.nif,exact local costume model ID and distinct fallback,1,11300060
+11320079,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11320079_c_cpfairytale03_a.nif,exact local costume model ID and distinct fallback,1,
+11320080,4,item,0/13/01300019_f_crewhat_f.nif,1/13/11320080_c_cpfairytale03_a.nif,exact local costume model ID and distinct fallback,1,11300060
+11320080,4,itempreset,1/13/11300001_c_adventurercap_c.nif,1/13/11320080_c_cpfairytale03_a.nif,exact local costume model ID and distinct fallback,1,
+11620079,4,item,1/16/11600165_m_rubbergloves.nif,1/16/11620079_m_glfairytale03.nif,exact local costume model ID and distinct fallback,1,11600165
+11620079,4,itempreset,1/16/11600009_m_wornvernon.nif,1/16/11620079_m_glfairytale03.nif,exact local costume model ID and distinct fallback,1,
+11620080,4,item,1/16/11600166_f_rubbergloves.nif,1/16/11620080_f_glfairytale03.nif,exact local costume model ID and distinct fallback,1,11600166
+11620080,4,itempreset,1/16/11600009_f_wornvernon.nif,1/16/11620080_f_glfairytale03.nif,exact local costume model ID and distinct fallback,1,
+11720079,4,item,0/17/01700009_m_captainshoes.nif,1/17/11720079_m_fairytale03.nif,exact local costume model ID and distinct fallback,1,11700044
+11720079,4,itempreset,1/17/11700001_m_studentsrunningshoes.nif,1/17/11720079_m_fairytale03.nif,exact local costume model ID and distinct fallback,1,
+11720080,4,item,0/17/01700010_f_crewshoes.nif,1/17/11720080_f_shfairytale03.nif,exact local costume model ID and distinct fallback,1,11700045
+11720080,4,itempreset,1/17/11700001_f_studentsrunningshoes.nif,1/17/11720080_f_shfairytale03.nif,exact local costume model ID and distinct fallback,1,
+12220079,4,item,1/22/12200053_f_clpalaceswim.nif,1/22/12220079_m_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,12200053
+12220079,4,itempreset,1/22/12200341_m_clpapajamas01.nif,1/22/12220079_m_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,
+12220080,4,item,1/22/12200059_f_clpacutefrillswim.nif,1/22/12220080_f_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,12200059
+12220080,4,itempreset,1/22/12200342_f_clpapajamas01.nif,1/22/12220080_f_clpafairytale03.nif,exact local costume model ID and distinct fallback,2,

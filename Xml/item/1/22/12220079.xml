@@ -12,13 +12,13 @@
 		<basic friendly="1" stringTag="" originID="12200053" />
 		<slots>
 			<slot name="CL">
-				<asset name="Data/Resource/Model/Item/1/22/12200053_F_CLPALaceSwim.nif" selfnode="CL" targetnode="CL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/22/12220079_m_clpafairytale03.nif" selfnode="CL" targetnode="CL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />
 			</slot>
 			<slot name="PA">
-				<asset name="Data/Resource/Model/Item/1/22/12200053_F_CLPALaceSwim.nif" selfnode="PA" targetnode="PA" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/22/12220079_m_clpafairytale03.nif" selfnode="PA" targetnode="PA" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />
@@ -45,7 +45,7 @@
 		</customize>
 		<function name="" parameter="" onlyShadowContinent="0" />
 		<AdditionalEffect id="" level="" />
-		<tool itemPreset="12200053" itemPresetPath="1/22/" />
+		<tool itemPreset="12220079" itemPresetPath="1/22/" />
 		<option title="0" static="0" random="0" constant="4" staticMakeType="0" randomMakeType="0" constantMakeType="0" optionRandom="0" optionLevelFactor="0" optionID="0" />
 		<maid maidID="0" />
 		<PCBang PCBang="0" />
