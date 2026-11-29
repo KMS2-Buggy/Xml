@@ -29,6 +29,14 @@ jobs:
           MS2_REPO_ROOT: ${{ github.workspace }}
         # Fail the release on any structural / key fault before packing.
         run: dotnet run --project WeblateConverter -c Release -- verify-all
+      - name: Apply and verify custom XML patches
+        shell: pwsh
+        run: |
+          python CustomPatches/apply_patches.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python CustomPatches/apply_patches.py --check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
       - name: Build Server
         run: cd Tools && .\MS2Create.exe ../Server ../ Server MS2F
       - name: Build XML

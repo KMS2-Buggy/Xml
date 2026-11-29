@@ -43,6 +43,14 @@ jobs:
         # commits or packs broken XML. Data-only drift is reported but does not fail.
         run: dotnet run --project WeblateConverter -c Release -- verify-all
 
+      - name: Apply and verify custom XML patches
+        shell: pwsh
+        run: |
+          python CustomPatches/apply_patches.py
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python CustomPatches/apply_patches.py --check
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
       - name: Detect translation changes
         id: detect
         shell: pwsh
