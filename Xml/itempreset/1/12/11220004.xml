@@ -9,7 +9,7 @@
 	</customize>
 	<slots>
 		<slot name="EA">
-			<asset name="Data/Resource/Model/Item/1/12/11200001_C_Sapphire.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
+			<asset name="Data/Resource/Model/Item/1/12/11250196_f_easchoollook02.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
 		</slot>
 	</slots>
 </ms2>

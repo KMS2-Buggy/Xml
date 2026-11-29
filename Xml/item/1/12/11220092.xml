@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11220092" />
 		<slots>
 			<slot name="EA">
-				<asset name="Data/Resource/Model/Item/1/12/11220032_F_EAIdol02.nif" selfnode="Scene Root" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="1" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/12/11220092_f_eahalloween06.nif" selfnode="Scene Root" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="1" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />

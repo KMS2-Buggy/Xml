@@ -9,7 +9,7 @@
   </customize>
   <slots>
     <slot name="SH">
-	  <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/17/11720031_M_SHIdol02.nif" targetnode="SH" selfnode="SH"/>
+	  <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/17/11720091_m_shhalloween06.nif" targetnode="SH" selfnode="SH"/>
     </slot>
 	</slots>
 </ms2>

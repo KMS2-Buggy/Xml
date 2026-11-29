@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11720051" />
 		<slots>
 			<slot name="SH">
-				<asset name="Data/Resource/Model/Item/1/17/11700001_M_StudentsRunningShoes.nif" selfnode="SH" targetnode="SH" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/17/11720051_m_shfood02.nif" selfnode="SH" targetnode="SH" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />

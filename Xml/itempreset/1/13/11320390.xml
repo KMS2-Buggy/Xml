@@ -9,7 +9,7 @@
 	</customize>
 	<slots>
     <slot name="CP">
-		<asset gender="1" name="Data/Resource/Model/Item/1/13/11320031_C_CPIdol02_F.nif" targetnode="Bip01 Head" selfnode="CP" >
+		<asset gender="1" name="Data/Resource/Model/Item/1/13/11320389_c_cpfairytale02_f.nif" targetnode="Bip01 Head" selfnode="CP" >
               <userrotation axis="x" min="0" max="0" default="0.000000" />
               <userrotation axis="y" min="0" max="0" default="0.000000" />
               <userrotation axis="z" min="-180" max="180" default="0.000000" />

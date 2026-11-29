@@ -9,7 +9,7 @@
 	</customize>
 	<slots>
 		<slot name="GL">
-			<asset name="Data/Resource/Model/Item/1/16/11600009_M_WornVernon.nif" targetnode="GL" selfnode="GL"/>
+			<asset name="Data/Resource/Model/Item/1/16/11601349_m_glschoollook02.nif" targetnode="GL" selfnode="GL"/>
 		</slot>
 	</slots>
 </ms2>

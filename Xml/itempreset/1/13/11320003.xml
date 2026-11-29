@@ -9,7 +9,7 @@
 	</customize>
 	<slots>
 		<slot name="CP">
-			<asset name="Data/Resource/Model/Item/1/13/11300001_C_AdventurerCap_C.nif" targetnode="Bip01 Head" selfnode="CP"/>
+			<asset name="Data/Resource/Model/Item/1/13/11301530_c_cpschoollook02_f.nif" targetnode="Bip01 Head" selfnode="CP"/>
 		</slot>
 	</slots>
 </ms2>

@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11700044" />
 		<slots>
 			<slot name="SH">
-				<asset name="Data/Resource/Model/Item/0/17/01700009_M_CaptainShoes.nif" selfnode="SH" targetnode="SH" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/17/11720059_m_shidol03.nif" selfnode="SH" targetnode="SH" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />
@@ -39,7 +39,7 @@
 		</customize>
 		<function name="" parameter="" onlyShadowContinent="0" />
 		<AdditionalEffect id="" level="" />
-		<tool itemPreset="11700044" itemPresetPath="1/17/" />
+		<tool itemPreset="11720059" itemPresetPath="1/17/" />
 		<option title="0" static="0" random="0" constant="4" staticMakeType="0" randomMakeType="0" constantMakeType="0" optionRandom="0" optionLevelFactor="0" optionID="0" />
 		<maid maidID="0" />
 		<PCBang PCBang="0" />

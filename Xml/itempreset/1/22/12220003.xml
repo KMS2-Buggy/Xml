@@ -9,10 +9,10 @@
 	</customize>
 	<slots>
 		<slot name="CL">
-			<asset name="Data/Resource/Model/Item/1/22/12200341_M_CLPAPajamas01.nif" targetnode="CL" selfnode="CL"/>
+			<asset name="Data/Resource/Model/Item/1/22/12200693_m_clpaschoollook02.nif" targetnode="CL" selfnode="CL"/>
 		</slot>
 		<slot name="PA">
-			<asset name="Data/Resource/Model/Item/1/22/12200341_M_CLPAPajamas01.nif" targetnode="PA" selfnode="PA"/>
+			<asset name="Data/Resource/Model/Item/1/22/12200693_m_clpaschoollook02.nif" targetnode="PA" selfnode="PA"/>
 		</slot>
 	</slots>
 </ms2>

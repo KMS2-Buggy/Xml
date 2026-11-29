@@ -8,7 +8,7 @@
 	</customize>
 	<slots>
 		<slot name="GL">
-			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/16/11600009_M_WornVernon.nif" targetnode="GL" selfnode="GL"/>
+			<asset replace="1" ani="1" name="Data/Resource/Model/Item/1/16/11620059_m_glidol03.nif" targetnode="GL" selfnode="GL"/>
 		</slot>
 	</slots>
 </ms2>

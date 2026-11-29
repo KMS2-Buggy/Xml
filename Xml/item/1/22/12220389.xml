@@ -12,13 +12,13 @@
 		<basic friendly="1" stringTag="" originID="12220389" />
 		<slots>
 			<slot name="CL">
-				<asset name="Data/Resource/Model/Item/1/22/12220031_M_CLPAIdol02.nif" selfnode="CL" targetnode="CL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/22/12220389_m_clpafairytale02.nif" selfnode="CL" targetnode="CL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />
 			</slot>
 			<slot name="PA">
-				<asset name="Data/Resource/Model/Item/1/22/12220031_M_CLPAIdol02.nif" selfnode="PA" targetnode="PA" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/22/12220389_m_clpafairytale02.nif" selfnode="PA" targetnode="PA" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />

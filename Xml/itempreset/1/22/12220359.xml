@@ -9,10 +9,10 @@
   </customize>
   <slots>
     <slot name="CL">
-    <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/22/12200501_M_CLPAOlympos01.nif" targetnode="CL" selfnode="CL"/>
+    <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/22/12220359_m_clpawedding03.nif" targetnode="CL" selfnode="CL"/>
         </slot>
          <slot name="PA">
-     <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/22/12200501_M_CLPAOlympos01.nif" targetnode="PA" selfnode="PA"/>
+     <asset gender="0" replace="1" ani="1" name="Data/Resource/Model/Item/1/22/12220359_m_clpawedding03.nif" targetnode="PA" selfnode="PA"/>
 		</slot>
   </slots>
 </ms2>

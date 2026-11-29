@@ -9,7 +9,7 @@
   </customize>
   <slots>
     <slot name="EA">
-      <asset gender="0" name="Data/Resource/Model/Item/1/12/11250082_M_EAOlympos01.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
+      <asset gender="0" name="Data/Resource/Model/Item/1/12/11220359_m_eawedding03.nif" targetnode="Bip01 Head" selfnode="Scene Root"/>
     </slot>
   </slots>
 </ms2>

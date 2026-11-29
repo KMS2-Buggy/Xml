@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11320360" />
 		<slots>
 			<slot name="CP">
-				<asset name="Data/Resource/Model/Item/1/13/11301096_C_CPOlympos01_A.nif" selfnode="CP" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/13/11320360_c_cpwedding03_a.nif" selfnode="CP" targetnode="Bip01 Head" attachnode="" pony="0" zalign="0" replace="0" earfold="0" ani="0" emotionhide="0" gender="2" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />

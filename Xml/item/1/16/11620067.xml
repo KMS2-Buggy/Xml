@@ -12,7 +12,7 @@
 		<basic friendly="1" stringTag="" originID="11620067" />
 		<slots>
 			<slot name="GL">
-				<asset name="Data/Resource/Model/Item/1/16/11620032_F_GLIdol02.nif" selfnode="GL" targetnode="GL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
+				<asset name="Data/Resource/Model/Item/1/16/11620067_m_glswim06.nif" selfnode="GL" targetnode="GL" attachnode="" pony="0" zalign="0" replace="1" earfold="0" ani="1" emotionhide="0" gender="0" capscale="1" weapon="0" placeable="0">
 					<physx action="" />
 				</asset>
 				<decal />
