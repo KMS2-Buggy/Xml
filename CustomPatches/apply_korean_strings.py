@@ -74,3 +74,24 @@ def apply_all(root, check):
             tree.write(temporary, encoding="utf-8", xml_declaration=True)
             temporary.replace(path)
         print(f"{path.name}: {len(translations)} Korean translations verified ({changed} updated)")
+
+    # NPC titles without a feature can override the localized feature-specific title.
+    for filename, npc_id, original, translated in (
+        ("npcfunctionname", "11000255", "理发店店长", "헤어샵 원장"),
+        ("npctitle", "11000254", "发型咨询师", "헤어스타일 상담사"),
+    ):
+        path = Path(root) / "Xml" / "string" / "kr" / f"{filename}.xml"
+        tree = ET.parse(path, parser=ET.XMLParser(target=ET.TreeBuilder(insert_comments=True)))
+        rows = [row for row in tree.getroot().findall("key")
+                if row.get("id") == npc_id and not row.get("feature")
+                and row.get("locale", "") in ("", "KR")]
+        if len(rows) != 1 or rows[0].get("name") not in (original, translated):
+            raise ValueError(f"{path}: unexpected salon NPC title for {npc_id}")
+        if rows[0].get("name") == original:
+            if check:
+                raise ValueError(f"{path}: unapplied salon NPC title for {npc_id}")
+            rows[0].set("name", translated)
+            temporary = path.with_suffix(".xml.tmp")
+            tree.write(temporary, encoding="utf-8", xml_declaration=True)
+            temporary.replace(path)
+        print(f"{filename}.xml: salon NPC {npc_id} title verified")
