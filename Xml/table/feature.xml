@@ -398,7 +398,7 @@
 	<feature name="FameChallengeDungeon" KR="35" JP="34" CN="35" NA="36" TH="1" TW="99" />
 	<feature name="FameChallengeDungeon02" KR="99" JP="99" CN="99" NA="99" TH="99" TW="99" />
 	<feature name="userOpenMinigame" KR="29" JP="29" CN="29" NA="29" TH="1" TW="99" />
-	<feature name="Skin2tab" KR="30" JP="31" CN="46" NA="99" TH="99" TW="99" />
+	<feature name="Skin2tab" KR="30" JP="31" CN="46" NA="1" TH="99" TW="99" />
 	<feature name="ItemExtraction" KR="30" JP="32" CN="52" NA="32" TH="1" TW="99" />
 	<feature name="FindDungeonHelp" KR="30" JP="31" CN="30" NA="43" TH="1" TW="99" />
 	<feature name="FindDungeonHelp_shop01" KR="99" JP="99" CN="33" NA="99" TH="1" TW="99" />
@@ -458,7 +458,7 @@
 	<feature name="AdventureLevel" KR="37" JP="29" CN="37" NA="29" TH="1" TW="99" />
 	<feature name="AdventureLevel02" KR="47" JP="33" CN="49" NA="40" TH="99" TW="99" />
 	<feature name="NaColorSystem" KR="99" JP="29" CN="99" NA="29" TH="1" TW="99" />
-	<feature name="EnableCustomColor" KR="1" JP="99" CN="1" NA="99" TH="99" TW="99" />
+	<feature name="EnableCustomColor" KR="1" JP="99" CN="1" NA="1" TH="99" TW="99" />
 	<feature name="SurvivalObserver" KR="37" JP="99" CN="38" NA="30" TH="1" TW="99" />
 	<feature name="AchieveReward01" KR="99" JP="29" CN="99" NA="29" TH="1" TW="99" />
 	<feature name="AchieveRewardMakeUp" KR="38" JP="29" CN="38" NA="29" TH="1" TW="99" />
@@ -479,7 +479,7 @@
 	<feature name="Lapenshard01" KR="39" JP="38" CN="40" NA="41" TH="99" TW="99" />
 	<feature name="Treasure_add01" KR="99" JP="99" CN="99" NA="99" TH="99" TW="99" />
 	<feature name="FittingDollEquipAll" KR="40" JP="30" CN="41" NA="30" TH="1" TW="99" />
-	<feature name="FreeSkin2tab" KR="38" JP="31" CN="46" NA="99" TH="99" TW="99" />
+	<feature name="FreeSkin2tab" KR="38" JP="31" CN="46" NA="1" TH="99" TW="99" />
 	<feature name="NextEpicQuestGuide" KR="50" JP="30" CN="53" NA="30" TH="1" TW="99" />
 	<feature name="CharacterBalance_04" KR="39" JP="100" CN="100" NA="100" TH="100" TW="100" />
 	<feature name="CharacterBalance_05" KR="99" JP="99" CN="99" NA="99" TH="99" TW="99" />
