@@ -88,5 +88,146 @@
   },
   "46--": {
     "name": "Obtained from the Strange New World Box"
+  },
+  "10-Season3-CN": {
+    "name": "Displayed when the Maplegraphic Star title is earned"
+  },
+  "13-Season1-CN": {
+    "name": "Displayed for Tencent VIPs"
+  },
+  "10-Season3-KR": {
+    "name": "Unlocked by earning the Maple Graphic Star title."
+  },
+  "14-Season1-CN": {
+    "name": "Displayed when the Maple-Tinted Hero trophy is earned"
+  },
+  "16-Season1-KR": {
+    "name": "Unlocked by earning the 2nd Anniversary Reveler title."
+  },
+  "17--CN": {
+    "name": "Displayed when launching the game through TGP"
+  },
+  "18--CN": {
+    "name": "GM-only emblem"
+  },
+  "18--JP": {
+    "name": "GM-only emblem"
+  },
+  "19-ItemMerge-": {
+    "name": "Unlocked after attempting more than 200 transcendances."
+  },
+  "20-ItemMerge-": {
+    "name": "Unlocked after attempting more than 500 transcendances."
+  },
+  "21-ItemMerge-": {
+    "name": "Unlocked after attempting more than 1000 transcendances."
+  },
+  "24-Mentoring-": {
+    "name": "Given to returning characters who have returned after a long period of inactivity."
+  },
+  "26-FameContents-CN": {
+    "name": "Obtained by using Elite Agent Exclusive Supplies"
+  },
+  "26-FameContents-KR": {
+    "name": "Obtained when using the Elite Agents Supply Box."
+  },
+  "27-LunaYear2018-": {
+    "name": "Obtained when using the Spring Blessing Box."
+  },
+  "31--CN": {
+    "name": "Emblem for designated Summer Burning characters"
+  },
+  "31--JP": {
+    "name": "Emblem for designated Burning characters"
+  },
+  "31--KR": {
+    "name": "Burning Insignia"
+  },
+  "32--KR": {
+    "name": "Unlocked by earning the 3rd Anniversary Reveler title."
+  },
+  "39--CN": {
+    "name": "Obtained by using the Ferocious Beast Box"
+  },
+  "40--CN": {
+    "name": "Obtained by using the Bright Moonlight Box"
+  },
+  "40--KR": {
+    "name": "Obtained when using the Bright Moonlight Chest."
+  },
+  "41--CN": {
+    "name": "Obtained by using the First Anniversary Emblem Box"
+  },
+  "42--CN": {
+    "name": "Obtained by using the Papulatus Clock Box"
+  },
+  "48--CN": {
+    "name": "Obtained by using the Red Peony Box"
+  },
+  "49--CN": {
+    "name": "Obtained by using the Yellow Peony Box"
+  },
+  "50--CN": {
+    "name": "Obtained by using the Cherry Blossom Song Box"
+  },
+  "50--JP": {
+    "name": "Obtained by using the Cherry Blossom Song Box"
+  },
+  "50--KR": {
+    "name": "Obtained when using the Cherry Blossom Song Box"
+  },
+  "51--JP": {
+    "name": "Displayed when the 2019 Star Architect title is earned"
+  },
+  "52--JP": {
+    "name": "Displayed when the 2019 Top Designer title is earned"
+  },
+  "53-Event-CN": {
+    "name": "Obtained by using the Second Anniversary Emblem Box"
+  },
+  "54--CN": {
+    "name": "Obtained by using the Black Cat Emblem Box"
+  },
+  "55--CN": {
+    "name": "Obtained by using the White Cat Emblem Box"
+  },
+  "56-Event-JP": {
+    "name": "Displayed when the 2020 Star Architect title is earned"
+  },
+  "57-Event-JP": {
+    "name": "Displayed when the 2020 Top Designer title is earned"
+  },
+  "58--": {
+    "name": "Obtained when using the GM Event Box"
+  },
+  "59--": {
+    "name": "Obtained when using the Sincere Ducky Ball Mark Box"
+  },
+  "60--": {
+    "name": "Obtained when using the Starlight Christmas Box"
+  },
+  "61--": {
+    "name": "Obtained when using the Cozy Cotton Ball Mark Box"
+  },
+  "62--": {
+    "name": "Obtained when using the Black Tiger Box"
+  },
+  "63--": {
+    "name": "Obtained by using the Brave Ducky Firefighter Emblem Box"
+  },
+  "64--": {
+    "name": "Obtained when using the Merry Christmas Box"
+  },
+  "8-Balrogitem3rd-": {
+    "name": "Unlocked by earning the Conquerer of Evil title."
+  },
+  "9-Season3-KR": {
+    "name": "Unlocked by earning the Pioneer title."
+  },
+  "47--": {
+    "name": "Badge for designated Burning characters"
+  },
+  "25-HappyBirthday-CN": {
+    "name": "Displayed for members whose birthday is this month"
   }
 }

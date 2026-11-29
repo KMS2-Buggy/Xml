@@ -58,9 +58,70 @@
 	<key id="90000044" level="1" uiDescription="Restores 2660 health over 28 sec at a pace of 95 health per sec." />
 	<key id="90000045" level="1" uiDescription="Cures all diseases." />
 	<key id="90000088" level="1" uiDescription="Restores 1120 health over 28 sec at a pace of 40 health per sec." />
+	<key id="90000343" level="1" uiDescription="Mining Production Buff Tool (Guide Quest) Description" feature="Mastery" />
+	<key id="90000344" level="1" uiDescription="Mining Production Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000345" level="1" uiDescription="Mining Production Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000346" level="1" uiDescription="Mining Production Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000347" level="1" uiDescription="Mining Production Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000348" level="1" uiDescription="Mining Production Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000349" level="1" uiDescription="Mining Production Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000350" level="1" uiDescription="Ranching Gathering Buff Tool (Guide Quest) Description" feature="Mastery" />
+	<key id="90000351" level="1" uiDescription="Ranching Gathering Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000352" level="1" uiDescription="Ranching Gathering Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000353" level="1" uiDescription="Ranching Gathering Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000354" level="1" uiDescription="Ranching Gathering Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000355" level="1" uiDescription="Ranching Gathering Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000356" level="1" uiDescription="Ranching Gathering Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000357" level="1" uiDescription="Mining Mastery Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000358" level="1" uiDescription="Mining Mastery Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000359" level="1" uiDescription="Mining Mastery Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000360" level="1" uiDescription="Mining Mastery Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000361" level="1" uiDescription="Mining Mastery Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000362" level="1" uiDescription="Mining Mastery Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000363" level="1" uiDescription="Ranching Mastery Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000364" level="1" uiDescription="Ranching Mastery Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000365" level="1" uiDescription="Ranching Mastery Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000366" level="1" uiDescription="Ranching Mastery Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000367" level="1" uiDescription="Ranching Mastery Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000368" level="1" uiDescription="Ranching Mastery Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000369" level="1" uiDescription="Smithing Production Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000370" level="1" uiDescription="Smithing Production Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000371" level="1" uiDescription="Smithing Production Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000372" level="1" uiDescription="Smithing Production Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000373" level="1" uiDescription="Smithing Production Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000374" level="1" uiDescription="Smithing Production Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000375" level="1" uiDescription="Handicraft Production Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000376" level="1" uiDescription="Handicraft Production Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000377" level="1" uiDescription="Handicraft Production Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000378" level="1" uiDescription="Handicraft Production Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000379" level="1" uiDescription="Handicraft Production Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000380" level="1" uiDescription="Handicraft Production Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000381" level="1" uiDescription="Smithing Mastery Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000382" level="1" uiDescription="Smithing Mastery Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000383" level="1" uiDescription="Smithing Mastery Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000384" level="1" uiDescription="Smithing Mastery Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000385" level="1" uiDescription="Smithing Mastery Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000386" level="1" uiDescription="Smithing Mastery Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000387" level="1" uiDescription="Handicraft Mastery Buff Tool 1 Description" feature="Mastery" />
+	<key id="90000388" level="1" uiDescription="Handicraft Mastery Buff Tool 2 Description" feature="Mastery" />
+	<key id="90000389" level="1" uiDescription="Handicraft Mastery Buff Tool 3 Description" feature="Mastery" />
+	<key id="90000390" level="1" uiDescription="Handicraft Mastery Buff Tool 4 Description" feature="Mastery" />
+	<key id="90000391" level="1" uiDescription="Handicraft Mastery Buff Tool 5 Description" feature="Mastery" />
+	<key id="90000392" level="1" uiDescription="Handicraft Mastery Buff Tool 6 Description" feature="Mastery" />
+	<key id="90000394" level="1" uiDescription="Tin Stone Description" feature="Mastery" />
+	<key id="90000395" level="1" uiDescription="Platinum Stone Description" feature="Mastery" />
+	<key id="90000396" level="1" uiDescription="Snail Shell Compound" feature="Mastery" />
+	<key id="90000397" level="1" uiDescription="Fox Tail Compound" feature="Mastery" />
 	<key id="90000913" level="1" uiDescription="Restores 2240 health over 28 sec at a pace of 80 health per sec." />
 	<key id="90000914" level="1" uiDescription="Restores 1680 health over 28 sec at a pace of 60 health per sec." />
+	<key id="90000949" level="1" uiDescription="Blessed fireworks to celebrate the wedding. Use them freely during the afterparty." feature="Wedding" />
+	<key id="90000950" level="1" uiDescription="Pink petal fireworks to celebrate the wedding. Use them freely during the afterparty." feature="Wedding" />
+	<key id="90000951" level="1" uiDescription="Heart fireworks to celebrate the wedding. Use them freely during the afterparty." feature="Wedding" />
+	<key id="90000952" level="1" uiDescription="Sparkling fireworks to celebrate the wedding. Use them freely during the afterparty." feature="Wedding" />
 	<key id="90001159" level="1" uiDescription="Throw a Rainbow Snail to attack players who have transformed into objects." feature="MassiveHideAndSeek" />
+	<key id="90001166" level="1" uiDescription="Throw a rainbow snail to drive away evil spirits." feature="Wedding" />
+	<key id="90001179" level="1" uiDescription="Throw a rainbow snail to drive away evil spirits." feature="Wedding" />
+	<key id="90001181" level="1" uiDescription="Throw a rainbow snail to drive away evil spirits." feature="Wedding" />
 	<key id="90200001" level="1" uiDescription="Express your anger." />
 	<key id="90200002" level="1" uiDescription="Gather your energy with a martial shout." />
 	<key id="90200003" level="1" uiDescription="Express your displeasure by pouting." />
@@ -148,6 +209,8 @@
 	<key id="90200094" level="1" uiDescription="((China Only)) Do the Ray Dance." />
 	<key id="90200095" level="1" uiDescription="Pound some rice cake." />
 	<key id="90200096" level="1" uiDescription="Make a wish and blow out the candles." locale="NA" />
+	<key id="90200096" level="1" uiDescription="Blow out the candles on the cake." locale="KR" />
+	<key id="90200096" level="1" uiDescription="Blow out the candles on the cake." locale="CN" />
 	<key id="90200097" level="1" uiDescription="Sit on the Noble Exemplar Throne." />
 	<key id="90200098" level="1" uiDescription="Cheer with everything you&apos;ve got." />
 	<key id="90200099" level="1" uiDescription="Make a wish and blow out the candles." />
@@ -160,6 +223,7 @@
 	<key id="90200106" level="1" uiDescription="Make a wish and blow out the candles." locale="NA" />
 	<key id="90200107" level="1" uiDescription="Psych up your friends for victory!" />
 	<key id="90200108" level="1" uiDescription="Sit on Mushking&apos;s golden palanquin." />
+	<key id="90200109" level="1" uiDescription="Dance with the Mushking Bearer." feature="WorldChampionMushroom" />
 	<key id="90200110" level="1" uiDescription="Set up your beach gear and relax in a comfortable chair." />
 	<key id="90200111" level="1" uiDescription="Chill out with some cool penguins in a huge cup of ice." />
 	<key id="90200112" level="1" uiDescription="Dance with a sleepy shroom." />
@@ -191,10 +255,14 @@
 	<key id="90200138" level="1" uiDescription="Hold hands with Pia and twirl!" />
 	<key id="90200139" level="1" uiDescription="Dance with Pia." />
 	<key id="90200140" level="1" uiDescription="Drift through space." />
+	<key id="90200141" level="1" uiDescription="Blow out the candles on the cake." feature="Event" locale="JP" />
 	<key id="90200142" level="1" uiDescription="Get Mino&apos;s special service." />
 	<key id="90200143" level="1" uiDescription="Groove to the beat." />
 	<key id="90200144" level="1" uiDescription="Laze under a hot mound of sand." />
 	<key id="90200145" level="1" uiDescription="Warm up before you get to business." />
+	<key id="90200146" level="1" uiDescription="Focus your mind and meditate." />
+	<key id="90210001" level="1" uiDescription="Clap your hands." locale="CN" />
+	<key id="90210002" level="1" uiDescription="Wave a glow stick." locale="CN" />
 	<key id="90220001" level="1" uiDescription="Embrace your friend.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220002" level="1" uiDescription="Do a fist bump.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220003" level="1" uiDescription="Have a playful snow fight.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
@@ -224,64 +292,12 @@
 	<key id="90220027" level="1" uiDescription="Strike a romantic pose under the moonlight with your buddy.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220028" level="1" uiDescription="Make the most of a lovely autumn with a camping trip.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220029" level="1" uiDescription="Beg for candy with your buddy.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
+	<key id="90220030" level="1" uiDescription="Skill description under development (KORSKILLDESCRIPTION_90220030_1_UIDESCRIPTION)" feature="Develop" />
 	<key id="90220031" level="1" uiDescription="It&apos;s time for a shopping spree!\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
+	<key id="90220032" level="1" uiDescription="Use the We Got Married! action with your spouse.\n&lt;font color=&apos;#7A7A7A&apos;&gt;The animation may vary depending on the other character&apos;s gender.&lt;/font&gt;" feature="Wedding" />
 	<key id="90220033" level="1" uiDescription="Celebrate the first snowfall of winter!\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220034" level="1" uiDescription="Release sky lanterns.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
 	<key id="90220035" level="1" uiDescription="Enjoy some quality programming with your best buddy.\n&lt;font color=&apos;#7A7A7A&apos;&gt;Emote animation varies with characters&apos; genders.&lt;/font&gt;" />
-	<key id="90000343" level="1" uiDescription="Mining Production Buff Tool (Guide Quest) Description" feature="Mastery" />
-	<key id="90000344" level="1" uiDescription="Mining Production Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000345" level="1" uiDescription="Mining Production Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000346" level="1" uiDescription="Mining Production Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000347" level="1" uiDescription="Mining Production Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000348" level="1" uiDescription="Mining Production Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000349" level="1" uiDescription="Mining Production Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000350" level="1" uiDescription="Ranching Gathering Buff Tool (Guide Quest) Description" feature="Mastery" />
-	<key id="90000351" level="1" uiDescription="Ranching Gathering Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000352" level="1" uiDescription="Ranching Gathering Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000353" level="1" uiDescription="Ranching Gathering Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000354" level="1" uiDescription="Ranching Gathering Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000355" level="1" uiDescription="Ranching Gathering Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000356" level="1" uiDescription="Ranching Gathering Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000357" level="1" uiDescription="Mining Mastery Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000358" level="1" uiDescription="Mining Mastery Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000359" level="1" uiDescription="Mining Mastery Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000360" level="1" uiDescription="Mining Mastery Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000361" level="1" uiDescription="Mining Mastery Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000362" level="1" uiDescription="Mining Mastery Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000363" level="1" uiDescription="Ranching Mastery Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000364" level="1" uiDescription="Ranching Mastery Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000365" level="1" uiDescription="Ranching Mastery Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000366" level="1" uiDescription="Ranching Mastery Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000367" level="1" uiDescription="Ranching Mastery Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000368" level="1" uiDescription="Ranching Mastery Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000369" level="1" uiDescription="Smithing Production Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000370" level="1" uiDescription="Smithing Production Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000371" level="1" uiDescription="Smithing Production Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000372" level="1" uiDescription="Smithing Production Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000373" level="1" uiDescription="Smithing Production Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000374" level="1" uiDescription="Smithing Production Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000375" level="1" uiDescription="Handicraft Production Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000376" level="1" uiDescription="Handicraft Production Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000377" level="1" uiDescription="Handicraft Production Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000378" level="1" uiDescription="Handicraft Production Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000379" level="1" uiDescription="Handicraft Production Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000380" level="1" uiDescription="Handicraft Production Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000381" level="1" uiDescription="Smithing Mastery Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000382" level="1" uiDescription="Smithing Mastery Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000383" level="1" uiDescription="Smithing Mastery Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000384" level="1" uiDescription="Smithing Mastery Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000385" level="1" uiDescription="Smithing Mastery Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000386" level="1" uiDescription="Smithing Mastery Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000387" level="1" uiDescription="Handicraft Mastery Buff Tool 1 Description" feature="Mastery" />
-	<key id="90000388" level="1" uiDescription="Handicraft Mastery Buff Tool 2 Description" feature="Mastery" />
-	<key id="90000389" level="1" uiDescription="Handicraft Mastery Buff Tool 3 Description" feature="Mastery" />
-	<key id="90000390" level="1" uiDescription="Handicraft Mastery Buff Tool 4 Description" feature="Mastery" />
-	<key id="90000391" level="1" uiDescription="Handicraft Mastery Buff Tool 5 Description" feature="Mastery" />
-	<key id="90000392" level="1" uiDescription="Handicraft Mastery Buff Tool 6 Description" feature="Mastery" />
-	<key id="90000394" level="1" uiDescription="Tin Stone Description" feature="Mastery" />
-	<key id="90000395" level="1" uiDescription="Platinum Stone Description" feature="Mastery" />
-	<key id="90000396" level="1" uiDescription="Snail Shell Compound" feature="Mastery" />
-	<key id="90000397" level="1" uiDescription="Fox Tail Compound" feature="Mastery" />
 	<key id="99910001" level="1" uiDescription="Charge through enemies and shove them back." />
 	<key id="99910002" level="1" uiDescription="Head-butt an enemy." />
 	<key id="99910021" level="1" uiDescription="Throw fireballs at nearby enemies." />
@@ -344,6 +360,18 @@
 	<key id="99910401" level="1" uiDescription="Strike enemies in front of you with your drill." feature="Gigantica01" />
 	<key id="99910402" level="1" uiDescription="Rush through targets." feature="Gigantica01" />
 	<key id="99910403" level="1" uiDescription="Jump into the air and smash down, creating an earthquake. Weakens Gigantica&apos;s buff." feature="Gigantica01" />
+	<key id="99910501" level="1" uiDescription="Throw a powerful punch with your right hand.\nHold the forward movement key while using it to attack while moving.\nReduces Archeon’s Overpower buff by 1." feature="Kritias_Turka01" />
+	<key id="99910502" level="1" uiDescription="Throw a powerful punch with your left hand.\nHold the forward movement key while using it to attack while moving.\nReduces Archeon’s Overpower buff by 1." feature="Kritias_Turka01" />
+	<key id="99910503" level="1" uiDescription="Fire a powerful energy beam forward.\nReduces Archeon’s Overpower buff by 2 per hit." feature="Kritias_Turka01" />
+	<key id="99910504" level="1" uiDescription="Gather energy and charge forward.\nReduces Archeon’s Overpower buff by 2 per hit." feature="Kritias_Turka01" />
+	<key id="99910510" level="1" uiDescription="Throw a powerful punch with your right hand.\nHold the forward movement key while using it to attack while moving." feature="Kritias_Turka02" />
+	<key id="99910511" level="1" uiDescription="Throw a powerful punch with your left hand.\nHold the forward movement key while using it to attack while moving." feature="Kritias_Turka02" />
+	<key id="99910512" level="1" uiDescription="Fire a powerful energy beam forward." feature="Kritias_Turka02" />
+	<key id="99910513" level="1" uiDescription="Gather energy and charge forward." feature="Kritias_Turka02" />
+	<key id="99911501" level="1" uiDescription="Throw a powerful punch with your right hand.\nHold the forward movement key while using it to attack while moving." feature="Kritias_Turka01" />
+	<key id="99911502" level="1" uiDescription="Throw a powerful punch with your left hand.\nHold the forward movement key while using it to attack while moving." feature="Kritias_Turka01" />
+	<key id="99911503" level="1" uiDescription="Fire a powerful energy beam forward." feature="Kritias_Turka01" />
+	<key id="99911504" level="1" uiDescription="Gather energy and charge forward." feature="Kritias_Turka01" />
 	<key id="120010001" level="1" uiDescription="Play Celine&apos;s song &lt;font color=&apos;#00aaef&apos;&gt;12&lt;/font&gt; m in &lt;font color=&apos;#00aaef&apos;&gt;3&lt;/font&gt; directions. Targets of the song take &lt;font color=&apos;#00aaef&apos;&gt;552%&lt;/font&gt; damage and are stunned for &lt;font color=&apos;#00aaef&apos;&gt;1&lt;/font&gt; sec." feature="Lapenshard01" />
 	<key id="120010001" level="2" uiDescription="Play Celine&apos;s song &lt;font color=&apos;#00aaef&apos;&gt;12&lt;/font&gt; m in &lt;font color=&apos;#00aaef&apos;&gt;3&lt;/font&gt; directions. Targets of the song take &lt;font color=&apos;#00aaef&apos;&gt;599%&lt;/font&gt; damage and are stunned for &lt;font color=&apos;#00aaef&apos;&gt;1&lt;/font&gt; sec." feature="Lapenshard01" />
 	<key id="120010001" level="3" uiDescription="Play Celine&apos;s song &lt;font color=&apos;#00aaef&apos;&gt;12&lt;/font&gt; m in &lt;font color=&apos;#00aaef&apos;&gt;3&lt;/font&gt; directions. Targets of the song take &lt;font color=&apos;#00aaef&apos;&gt;646%&lt;/font&gt; damage and are stunned for &lt;font color=&apos;#00aaef&apos;&gt;1&lt;/font&gt; sec." feature="Lapenshard01" />

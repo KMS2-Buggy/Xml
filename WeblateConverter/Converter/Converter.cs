@@ -1,15 +1,544 @@
 ﻿using System.Xml;
+using System.Globalization;
 using Newtonsoft.Json.Linq;
 using WeblateConverter.Enum;
 
 namespace WeblateConverter.Converter;
 
 public class Converter {
+    private string? _cachedProjectRoot;
+
+    // Ghidra: FUN_1408cf0f0 parses every ScriptQuest/ScriptNPC <key id> as a uint64 and stores
+    // all of them in the same numeric hashmap. FUN_140bfc640 does the same conversion for
+    // $script:<id>$ lookups. Leading zeroes therefore do not make a distinct client key.
+    private static bool IsClientUInt64KeyedFile(string fileName) {
+        string baseFileName = Path.GetFileNameWithoutExtension(fileName).Trim();
+        return baseFileName.StartsWith("scriptquest", StringComparison.OrdinalIgnoreCase)
+            || baseFileName.StartsWith("scriptnpc", StringComparison.OrdinalIgnoreCase);
+    }
+
+    // Ghidra (GMS2): the client reads "locking" only from quest/<id>.xml <basic>
+    // (CQuestBase_ParseRequireXml), never from the questdescription string tables, and the server
+    // ingest reads the quest file too. The string-table copy is dead data, and as a Weblate unit
+    // its ~7000 identical "0"/"1" sources made every save hang, so it is kept out of the JSON.
+    private static bool IsDroppedAttribute(string fileName, string attributeName) {
+        return attributeName == "locking"
+            && Path.GetFileName(fileName).Trim().StartsWith("questdescription", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static string CanonicalizeClientPrimaryKey(string primaryKey, string fileName) {
+        if (!IsClientUInt64KeyedFile(fileName)
+            || !ulong.TryParse(primaryKey, NumberStyles.None, CultureInfo.InvariantCulture, out ulong numericId)) {
+            return primaryKey;
+        }
+
+        return numericId.ToString(CultureInfo.InvariantCulture);
+    }
+
+    private static bool IsUnresolvedClientScriptPlaceholder(JObject row) {
+        string value = row["name"]?.ToString().Trim() ?? "";
+        return value.StartsWith("SCRIPTQUEST_", StringComparison.OrdinalIgnoreCase)
+            || value.StartsWith("SCRIPTNPC", StringComparison.OrdinalIgnoreCase);
+    }
+
+    private static bool ShouldReplaceMissingKeyFallback(string targetFileName, JObject existing, JObject candidate) {
+        return IsClientUInt64KeyedFile(targetFileName)
+            && IsUnresolvedClientScriptPlaceholder(existing)
+            && !IsUnresolvedClientScriptPlaceholder(candidate);
+    }
+
+    /// <summary>
+    /// Resolves the repository root robustly, regardless of where the executable lives
+    /// (Debug/Release, dotnet run, published single-file, or a CI artifacts directory).
+    /// Order: MS2_REPO_ROOT env var, then walk up from the exe location, then the CWD,
+    /// looking for a directory that contains both the "Xml" and "WeblateConverter" folders.
+    /// </summary>
+    private string? GetProjectRoot() {
+        if (_cachedProjectRoot != null) {
+            return _cachedProjectRoot;
+        }
+
+        // 1. Explicit override for CI / non-standard layouts.
+        string? envRoot = Environment.GetEnvironmentVariable("MS2_REPO_ROOT");
+        if (!string.IsNullOrWhiteSpace(envRoot) && IsProjectRoot(envRoot)) {
+            return _cachedProjectRoot = Path.GetFullPath(envRoot);
+        }
+
+        // 2. Walk up from the executable location, then 3. from the working directory.
+        foreach (string start in new[] { AppContext.BaseDirectory, Directory.GetCurrentDirectory() }) {
+            string? dir = start;
+            while (!string.IsNullOrEmpty(dir)) {
+                if (IsProjectRoot(dir)) {
+                    return _cachedProjectRoot = dir;
+                }
+                dir = Directory.GetParent(dir)?.FullName;
+            }
+        }
+
+        Console.WriteLine("Project root not found (set MS2_REPO_ROOT to the repository root)");
+        return null;
+    }
+
+    private static bool IsProjectRoot(string dir) {
+        return Directory.Exists(Path.Combine(dir, "Xml"))
+            && Directory.Exists(Path.Combine(dir, "WeblateConverter"));
+    }
+
+    public bool ConvertXmlToJson(string locale) {
+        if (ProcessLocaleStrings(locale)) {
+            Console.WriteLine("Conversion successful");
+            return true;
+        }
+
+        Console.WriteLine("Conversion failed");
+        return false;
+    }
+
+    /// <summary>
+    /// Regenerates only ScriptQuest and ScriptNPC Weblate JSON for a locale. This is also the
+    /// migration path for legacy leading-zero aliases, without rewriting unrelated components.
+    /// </summary>
+    public bool ConvertClientScriptsXmlToJson(string locale) {
+        bool isKoreanSource = locale.Equals("ko", StringComparison.OrdinalIgnoreCase);
+        string sourceLocale = isKoreanSource
+            ? "kr_latest"
+            : locale;
+        FileInfo[] files = GetFiles(sourceLocale)
+            .Where(file => IsClientUInt64KeyedFile(file.Name))
+            .ToArray();
+        if (files.Length == 0) {
+            Console.WriteLine($"No ScriptQuest/ScriptNPC XML files found for {sourceLocale}");
+            return false;
+        }
+
+        var scriptQuestJsons = new List<string>();
+        Dictionary<string, HashSet<string>>? missingKeysByFile = null;
+        Dictionary<string, Dictionary<string, JObject>>? sourceKeyData = null;
+        if (isKoreanSource) {
+            (missingKeysByFile, sourceKeyData) = GetMissingKeysFromOtherLanguages(
+                sourceLocale, ["en", "jp", "cn"]);
+        }
+
+        bool ok = true;
+        foreach (FileInfo file in files) {
+            try {
+                var xml = new XmlDocument();
+                xml.Load(file.FullName);
+                string? json = Parse(xml, file.Name);
+                if (json == null) {
+                    ok = false;
+                    continue;
+                }
+
+                if (isKoreanSource && missingKeysByFile != null && sourceKeyData != null) {
+                    json = AddMissingKeysToJsonString(json, file.Name, missingKeysByFile, sourceKeyData);
+                }
+
+                if (file.Name.StartsWith("scriptquest", StringComparison.OrdinalIgnoreCase)
+                    && !isKoreanSource) {
+                    scriptQuestJsons.Add(json);
+                } else {
+                    SaveToJson(file.Name, json, locale);
+                }
+            } catch (Exception ex) {
+                Console.WriteLine($"Error processing {file.Name}: {ex.Message}");
+                ok = false;
+            }
+        }
+
+        if (scriptQuestJsons.Count > 0) {
+            SaveToJson("scriptquest.xml", CombineJsons(scriptQuestJsons, keepFirst: true), locale);
+        }
+
+        Console.WriteLine(ok
+            ? $"Regenerated client script JSON for {locale}"
+            : $"Client script JSON regeneration completed with errors for {locale}");
+        return ok;
+    }
+
+    public bool ConvertKoreanWithMissingKeys() {
+        if (ProcessKoreanWithMissingKeys()) {
+            Console.WriteLine("Conversion successful");
+            return true;
+        }
+
+        Console.WriteLine("Conversion failed");
+        return false;
+    }
+
+    public bool ConvertJsonToXml(string locale) {
+        if (ProcessJsonToXml(locale)) {
+            Console.WriteLine("Conversion successful");
+            return true;
+        }
+
+        Console.WriteLine("Conversion failed");
+        return false;
+    }
+
+    /// <summary>
+    /// Regenerates only ScriptQuest and ScriptNPC XML for a locale. When KO's combined
+    /// scriptnpc.json is written, stale split ScriptNPC XML files are removed because the client
+    /// loads both forms into one shared map.
+    /// </summary>
+    public bool ConvertClientScriptsJsonToXml(string locale) {
+        FileInfo[] files = GetJsonFiles(locale)
+            .Where(file => IsClientUInt64KeyedFile(file.Name))
+            .ToArray();
+        if (files.Length == 0) {
+            Console.WriteLine($"No ScriptQuest/ScriptNPC JSON files found for {locale}");
+            return false;
+        }
+
+        bool ok = true;
+        bool combinedNpcWritten = false;
+        foreach (FileInfo file in files) {
+            try {
+                string json = File.ReadAllText(file.FullName);
+                if (JObject.Parse(json).Count == 0) {
+                    continue;
+                }
+                string xml = ConvertJsonToXml(json, file.Name);
+                SaveXmlFile(file.Name.Replace(".json", ".xml"), xml, locale);
+                if (file.Name.Equals("scriptnpc.json", StringComparison.OrdinalIgnoreCase)) {
+                    combinedNpcWritten = true;
+                }
+            } catch (Exception ex) {
+                Console.WriteLine($"Error processing {file.Name}: {ex.Message}");
+                ok = false;
+            }
+        }
+
+        RemoveAbsorbedSourceFiles(locale, questWritten: false, scriptWritten: false, npcWritten: combinedNpcWritten);
+        return ok;
+    }
+
+    public bool ConvertJsonToXmlAll() {
+        Console.WriteLine("Converting JSON to XML for all languages found in Json folder...");
+
+        string[] availableLanguages = GetAvailableLanguages();
+        if (availableLanguages.Length == 0) {
+            Console.WriteLine("No language directories found in Json folder");
+            return false;
+        }
+
+        Console.WriteLine($"Found {availableLanguages.Length} languages: {string.Join(", ", availableLanguages)}");
+
+        int successCount = 0;
+        int failureCount = 0;
+        foreach (string language in availableLanguages) {
+            Console.WriteLine($"\n--- Processing language: {language} ---");
+
+            try {
+                if (ProcessJsonToXml(language)) {
+                    Console.WriteLine($"Successfully converted {language}");
+                    successCount++;
+                } else {
+                    Console.WriteLine($"Failed to convert {language}");
+                    failureCount++;
+                }
+            } catch (Exception ex) {
+                Console.WriteLine($"Error converting {language}: {ex.Message}");
+                failureCount++;
+            }
+        }
+
+        Console.WriteLine("\n--- Conversion Summary ---");
+        Console.WriteLine($"Total languages processed: {availableLanguages.Length}");
+        Console.WriteLine($"Successful conversions: {successCount}");
+        Console.WriteLine($"Failed conversions: {failureCount}");
+
+        return failureCount == 0;
+    }
+
+    // Set of JSON files that fan out to multiple / synthetic XML files, so there is no
+    // 1:1 source XML to structurally compare against. These get key-integrity checks only.
+    private static readonly HashSet<string> SplitOrCombinedJson = new(StringComparer.OrdinalIgnoreCase) {
+        "skillname.json", "stringadditionaldescription.json",
+        "stringskilldescription.json", "questdescription_final.json"
+    };
+
+    /// <summary>
+    /// Verifies JSON->XML for every locale without writing anything: confirms each generated
+    /// file has the same element/attribute structure as the source XML, and that every key is
+    /// well-formed. Returns true only if all locales are clean (usable as a CI gate).
+    /// </summary>
+    public bool VerifyAll() {
+        string[] languages = GetAvailableLanguages();
+        if (languages.Length == 0) {
+            Console.WriteLine("No language directories found in Json folder");
+            return false;
+        }
+
+        bool ok = true;
+        foreach (string language in languages) {
+            Console.WriteLine($"\n=== Verifying {language} ===");
+            if (!Verify(language)) {
+                ok = false;
+            }
+        }
+
+        Console.WriteLine(ok ? "\nVerification passed for all locales." : "\nVerification FAILED.");
+        return ok;
+    }
+
+    public bool Verify(string locale) {
+        FileInfo[] jsonFiles = GetJsonFiles(locale);
+        if (jsonFiles.Length == 0) {
+            Console.WriteLine($"No JSON files found for locale {locale}");
+            return false;
+        }
+
+        string? projectRoot = GetProjectRoot();
+        if (projectRoot == null) {
+            return false;
+        }
+
+        // The structural schema is language-independent; compare against this locale's own
+        // source XML, falling back to the base folders when a per-locale file is absent.
+        string[] schemaLocales = { GetOutputLocale(locale), "en", "kr" };
+
+        int checkedFiles = 0, skipped = 0, structuralIssues = 0, keyIssues = 0;
+        var clientScriptKeys = new Dictionary<string, (string FileName, string CombinedKey)>(StringComparer.Ordinal);
+
+        foreach (FileInfo jsonFile in jsonFiles) {
+            JObject json;
+            string jsonContent;
+            try {
+                jsonContent = File.ReadAllText(jsonFile.FullName);
+                json = JObject.Parse(jsonContent);
+            } catch (Exception ex) {
+                Console.WriteLine($"  [PARSE] {jsonFile.Name}: {ex.Message}");
+                structuralIssues++;
+                continue;
+            }
+
+            // 1. Key integrity — a malformed key would silently corrupt attributes on output.
+            foreach (JProperty prop in json.Properties()) {
+                if (!KeyIsWellFormed(prop.Name, jsonFile.Name)) {
+                    Console.WriteLine($"  [KEY] {jsonFile.Name}: '{prop.Name}' is not well-formed (delimiter collision?)");
+                    keyIssues++;
+                    continue;
+                }
+
+                if (IsClientUInt64KeyedFile(jsonFile.Name)) {
+                    var (primary, secondary, feature, keyLocale) = ParseCombinedKey(prop.Name, jsonFile.Name);
+                    string canonical = CanonicalizeClientPrimaryKey(primary, jsonFile.Name);
+                    if (!string.Equals(primary, canonical, StringComparison.Ordinal)) {
+                        Console.WriteLine($"  [KEY] {jsonFile.Name}: '{prop.Name}' is not a canonical uint64 client id (use '{canonical}')");
+                        keyIssues++;
+                    }
+
+                    // All ScriptQuest/ScriptNPC files feed one client hashmap. Catch aliases that
+                    // are individually unique in their JSON file but collide across file families.
+                    string clientIdentity = $"{canonical}|{secondary}|{feature}|{keyLocale}";
+                    if (clientScriptKeys.TryGetValue(clientIdentity, out var existing)
+                        && !existing.FileName.Equals(jsonFile.Name, StringComparison.OrdinalIgnoreCase)) {
+                        Console.WriteLine(
+                            $"  [KEY] {jsonFile.Name}: '{prop.Name}' collides with {existing.FileName} '{existing.CombinedKey}' in the shared client script map");
+                        keyIssues++;
+                    } else if (!clientScriptKeys.ContainsKey(clientIdentity)) {
+                        clientScriptKeys[clientIdentity] = (jsonFile.Name, prop.Name);
+                    }
+                }
+            }
+
+            // 1b. Numeric id collisions — keys differing only by leading zeros collide in-game;
+            //     script aliases are a hard failure because they can select the wrong language.
+            HashSet<string> collisions = CollectNumericCollisionKeysToDrop(json, jsonFile.Name);
+            if (collisions.Count > 0) {
+                if (IsClientUInt64KeyedFile(jsonFile.Name)) {
+                    Console.WriteLine($"  [KEY] {jsonFile.Name}: {collisions.Count} uint64 id alias(es) collide in the client");
+                    keyIssues += collisions.Count;
+                } else {
+                    Console.WriteLine($"  [DATA]   {jsonFile.Name}: {collisions.Count} leading-zero id collision(s) dropped");
+                }
+            }
+
+            // 1c. Skill description templates must expand: placeholders in range, LevelValues present.
+            SkillDescriptionTemplates.Table? skillTable = SkillDescriptionTemplates.Find(jsonFile.Name);
+            if (skillTable != null) {
+                keyIssues += VerifySkillTemplates(skillTable, json, locale);
+            }
+
+            // 1d. $pp:A,B$ picks a Korean particle and the English client prints it verbatim.
+            //     Reported, not failed, so one stray token can't hold back the nightly.
+            if (locale == "en") {
+                ReportParticleTokens(json, jsonFile.Name);
+            }
+
+            // 2. Structural comparison against the source XML (skip fan-out/synthetic files
+            //    and empty translation files, which have nothing to compare).
+            if (SplitOrCombinedJson.Contains(jsonFile.Name) || json.Count == 0) {
+                skipped++;
+                continue;
+            }
+
+            string xmlName = jsonFile.Name.Replace(".json", ".xml");
+            SortedSet<string>? srcSig = FindSchemaSignature(projectRoot, schemaLocales, xmlName);
+            if (srcSig == null) {
+                // No populated source XML anywhere to define this file's schema.
+                Console.WriteLine($"  [NO SOURCE] {jsonFile.Name}: no populated source XML to compare structure");
+                skipped++;
+                continue;
+            }
+
+            try {
+                var generatedDoc = new XmlDocument();
+                generatedDoc.LoadXml(ConvertJsonToXml(jsonContent, jsonFile.Name));
+                SortedSet<string> genSig = StructuralSignature(generatedDoc);
+
+                if (!genSig.SetEquals(srcSig)) {
+                    var missing = new SortedSet<string>(srcSig, StringComparer.Ordinal);
+                    missing.ExceptWith(genSig);
+                    var extra = new SortedSet<string>(genSig, StringComparer.Ordinal);
+                    extra.ExceptWith(srcSig);
+
+                    // A wrong element name, or a key-attribute swap (an attribute present only in
+                    // the source AND one present only in the generated output), is a converter
+                    // lookup fault. Attribute differences in only one direction are value-column
+                    // drift in the JSON data (a missing/typo'd column) — reported but not failed.
+                    bool elementFault = missing.Concat(extra).Any(s => s.StartsWith("el:"));
+                    var attrMissing = missing.Where(s => s.StartsWith("attr:")).ToList();
+                    var attrExtra = extra.Where(s => s.StartsWith("attr:")).ToList();
+                    bool keyAttrFault = attrMissing.Count > 0 && attrExtra.Count > 0;
+
+                    if (elementFault || keyAttrFault) {
+                        structuralIssues++;
+                        Console.WriteLine($"  [STRUCT] {jsonFile.Name}: source={string.Join(",", srcSig)} | generated={string.Join(",", genSig)}");
+                    } else {
+                        string drift = attrMissing.Count > 0
+                            ? $"source-only: {string.Join(", ", attrMissing)}"
+                            : $"json-only: {string.Join(", ", attrExtra)}";
+                        Console.WriteLine($"  [DATA]   {jsonFile.Name}: value-column drift ({drift})");
+                    }
+                }
+                checkedFiles++;
+            } catch (Exception ex) {
+                Console.WriteLine($"  [ERROR] {jsonFile.Name}: {ex.Message}");
+                structuralIssues++;
+            }
+        }
+
+        Console.WriteLine($"  {locale}: verified {checkedFiles} file(s), {skipped} skipped, " +
+                          $"{structuralIssues} structural issue(s), {keyIssues} key issue(s)");
+        return structuralIssues == 0 && keyIssues == 0;
+    }
+
+    private static void ReportParticleTokens(JObject json, string fileName) {
+        List<string> keys = json.Properties()
+            .Where(prop => (prop.Value is JContainer container ? container.DescendantsAndSelf() : new[] { prop.Value })
+                .Any(token => token.Type == JTokenType.String && token.Value<string>()!.Contains("$pp")))
+            .Select(prop => prop.Name)
+            .ToList();
+        if (keys.Count == 0) {
+            return;
+        }
+        Console.WriteLine($"  [DATA]   {fileName}: Korean $pp particle token in {keys.Count} key(s): " +
+                          string.Join(", ", keys.Take(5)) + (keys.Count > 5 ? ", ..." : ""));
+    }
+
+    private int VerifySkillTemplates(SkillDescriptionTemplates.Table table, JObject json, string locale) {
+        if (!json.Properties().Any(prop => SkillDescriptionTemplates.IsTemplateKey(prop.Name))) {
+            return 0;
+        }
+        JObject? values = LoadLevelValues(table);
+        if (values == null) {
+            Console.WriteLine($"  [KEY] {table.JsonName}: has templates but LevelValues/{table.JsonName} is missing");
+            return 1;
+        }
+
+        JObject? source = null;
+        if (locale != "ko") {
+            string? projectRoot = GetProjectRoot();
+            string sourcePath = Path.Combine(projectRoot!, "WeblateConverter", "Json", "ko", table.JsonName);
+            source = File.Exists(sourcePath) ? JObject.Parse(File.ReadAllText(sourcePath)) : new JObject();
+        }
+
+        List<string> issues = SkillDescriptionTemplates.Validate(json, values, source);
+        foreach (string issue in issues.Take(20)) {
+            Console.WriteLine($"  [KEY] {table.JsonName}: {issue}");
+        }
+        if (issues.Count > 20) {
+            Console.WriteLine($"  [KEY] {table.JsonName}: ... {issues.Count - 20} more");
+        }
+        return issues.Count;
+    }
+
+    // Returns the structural signature of the first source XML (across the candidate locales)
+    // that actually contains data. Empty source files carry no schema, so they are skipped.
+    private static SortedSet<string>? FindSchemaSignature(string projectRoot, string[] locales, string xmlName) {
+        foreach (string locale in locales) {
+            string path = Path.Combine(projectRoot, "Xml", "string", locale, xmlName);
+            if (!File.Exists(path)) {
+                continue;
+            }
+            try {
+                var doc = new XmlDocument();
+                doc.Load(path);
+                SortedSet<string> sig = StructuralSignature(doc);
+                if (sig.Count > 0) {
+                    return sig;
+                }
+            } catch {
+                // Unreadable/malformed source — try the next candidate locale.
+            }
+        }
+        return null;
+    }
+
+    // Element names + attribute names, excluding feature/locale (their presence depends on
+    // emptiness) and ignoring order — the parts that must match between source and generated.
+    private static SortedSet<string> StructuralSignature(XmlDocument document) {
+        var signature = new SortedSet<string>(StringComparer.Ordinal);
+        XmlNode? root = document.SelectSingleNode("ms2");
+        if (root == null) {
+            return signature;
+        }
+
+        foreach (XmlNode child in root.ChildNodes) {
+            if (child.NodeType != XmlNodeType.Element) {
+                continue;
+            }
+            signature.Add("el:" + child.Name);
+            if (child.Attributes == null) {
+                continue;
+            }
+            foreach (XmlAttribute attribute in child.Attributes) {
+                if (attribute.Name is "feature" or "locale") {
+                    continue;
+                }
+                signature.Add("attr:" + attribute.Name);
+            }
+        }
+        return signature;
+    }
+
+    // A well-formed key is exactly "identity-feature-locale" (3 dash-segments); the identity is
+    // "primary" or, for compound-key files, "primary|secondary". Extra dashes mean a collision.
+    private bool KeyIsWellFormed(string combinedKey, string fileName) {
+        // An empty primary key (e.g. "--") is legitimate data — some files carry empty
+        // placeholder rows like <key id="" name="" /> — so only the segment count matters.
+        string[] parts = combinedKey.Split('-');
+        if (parts.Length != 3) {
+            return false;
+        }
+
+        string identity = parts[0];
+        string? secondaryAttr = GetSecondaryKeyAttributeName(fileName);
+        if (secondaryAttr != null) {
+            // primary, or primary|secondary — never more than one pipe.
+            return identity.Split('|').Length <= 2;
+        }
+        return !identity.Contains('|');
+    }
+
     public void Select() {
         Console.WriteLine("Select 1 to convert XML to JSON");
         Console.WriteLine("Select 2 to convert JSON to XML");
         Console.WriteLine("Select 3 to convert latest Korean XML (kr_latest) to JSON (ko) with missing keys from other languages");
         Console.WriteLine("Select 4 to convert JSON to XML for all languages found in Json folder");
+        Console.WriteLine("Select 5 to verify JSON to XML conversion integrity for all languages");
         string? input = Console.ReadLine();
 
         if (input == "1") {
@@ -20,6 +549,8 @@ public class Converter {
             XmlToJsonKoreanWithMissingKeys();
         } else if (input == "4") {
             JsonToXmlAllLanguages();
+        } else if (input == "5") {
+            VerifyAll();
         } else {
             Console.WriteLine("Invalid input");
             return;
@@ -113,18 +644,24 @@ public class Converter {
         // Parse all enStrings to XML
         Dictionary<string, XmlDocument> xmls = new Dictionary<string, XmlDocument>();
         foreach (FileInfo file in files) {
-            XmlDocument xml = new XmlDocument();
-            xml.Load(file.FullName);
-            xmls.Add(file.Name, xml);
+            try {
+                XmlDocument xml = new XmlDocument();
+                xml.Load(file.FullName);
+                xmls.Add(file.Name, xml);
+            } catch (Exception ex) {
+                Console.WriteLine($"Error loading {file.Name}: {ex.Message}");
+            }
         }
 
 
         var questJsons = new List<string>();
         var scriptQuestJsons = new List<string>();
         var skillJsons = new List<string>();
-        var skillDescriptions = new List<string>();
-        var skillAdditionalDescriptions = new List<string>();
         foreach ((string name, XmlDocument xml) in xmls) {
+            if (name == null) {
+                continue;
+            }
+
             if (name.Contains("questdescription")) {
                 Console.WriteLine(" questdescription");
             }
@@ -143,11 +680,9 @@ public class Converter {
                     case not null when name.StartsWith("skillname"):
                         skillJsons.Add(json);
                         continue;
+                    // Templated together with the Korean source by ConvertSkillDescriptionsXmlToJson.
                     case not null when name.StartsWith("korskilldescription"):
-                        skillDescriptions.Add(json);
-                        continue;
                     case not null when name.StartsWith("koradditionaldescription"):
-                        skillAdditionalDescriptions.Add(json);
                         continue;
                     case not null when name.StartsWith("scriptquest"):
                         scriptQuestJsons.Add(json);
@@ -156,15 +691,14 @@ public class Converter {
             }
 
 
-            SaveToJson(name, json, locale);
+            SaveToJson(name!, json, locale);
         }
 
         if (locale is not "kr" and not "ko") {
             SaveToJson("questdescription_final.xml", CombineJsons(questJsons), locale);
             SaveToJson("skillname.xml", CombineJsons(skillJsons), locale);
-            SaveToJson("stringskilldescription.xml", CombineJsons(skillDescriptions), locale);
-            SaveToJson("stringadditionaldescription.xml", CombineJsons(skillAdditionalDescriptions), locale);
-            SaveToJson("scriptquest.xml", CombineJsons(scriptQuestJsons), locale);
+            SaveToJson("scriptquest.xml", CombineJsons(scriptQuestJsons, keepFirst: true), locale);
+            return ConvertSkillDescriptionsXmlToJson(locale);
         }
         return true;
     }
@@ -188,9 +722,13 @@ public class Converter {
         // Parse Korean XMLs
         Dictionary<string, XmlDocument> koreanXmls = new Dictionary<string, XmlDocument>();
         foreach (FileInfo file in koreanFiles) {
-            XmlDocument xml = new XmlDocument();
-            xml.Load(file.FullName);
-            koreanXmls.Add(file.Name, xml);
+            try {
+                XmlDocument xml = new XmlDocument();
+                xml.Load(file.FullName);
+                koreanXmls.Add(file.Name, xml);
+            } catch (Exception ex) {
+                Console.WriteLine($"Error loading {file.Name}: {ex.Message}");
+            }
         }
 
         // Get all keys from other languages that might be missing in Korean
@@ -199,10 +737,12 @@ public class Converter {
         // Process Korean files and add missing keys
         var questJsons = new List<JObject>();
         var skillJsons = new List<JObject>();
-        var skillDescriptions = new List<JObject>();
-        var skillAdditionalDescriptions = new List<JObject>();
 
         foreach ((string fileName, XmlDocument xml) in koreanXmls) {
+            if (fileName == null) {
+                continue;
+            }
+
             Console.WriteLine($"Processing {fileName} with missing keys...");
 
             // Parse the Korean XML to JSON
@@ -223,24 +763,77 @@ public class Converter {
                 case not null when fileName.StartsWith("skillname"):
                     skillJsons.Add(enhancedJsonObject);
                     continue;
-                case not null when fileName.StartsWith("korskilldescription"):
-                    skillDescriptions.Add(enhancedJsonObject);
-                    continue;
-                case not null when fileName.StartsWith("koradditionaldescription"):
-                    skillAdditionalDescriptions.Add(enhancedJsonObject);
+                // kr_latest's stringskilldescription/stringadditionaldescription.xml are a later KMS2
+                // layout (one row per skill, "name" attribute, {0} placeholders) that the GMS2 client
+                // never reads; the Korean source comes from the GMS2 rows in Xml/string/kr instead.
+                case "stringskilldescription.xml":
+                case "stringadditionaldescription.xml":
                     continue;
             }
 
-            SaveToJson(fileName, enhancedJsonObject.ToString(), outputLocale);
+            SaveToJson(fileName!, enhancedJsonObject.ToString(), outputLocale);
         }
 
         // Save combined files with missing keys from other languages
         SaveToJson("questdescription_final.xml", AddMissingKeysToJsonString(CombineJsons(questJsons), "questdescription_final.xml", missingKeysByFile, sourceKeyData), outputLocale);
         SaveToJson("skillname.xml", AddMissingKeysToJsonString(CombineJsons(skillJsons), "skillname.xml", missingKeysByFile, sourceKeyData), outputLocale);
-        SaveToJson("stringskilldescription.xml", AddMissingKeysToJsonString(CombineJsons(skillDescriptions), "stringskilldescription.xml", missingKeysByFile, sourceKeyData), outputLocale);
-        SaveToJson("stringadditionaldescription.xml", AddMissingKeysToJsonString(CombineJsons(skillAdditionalDescriptions), "stringadditionaldescription.xml", missingKeysByFile, sourceKeyData), outputLocale);
 
-        return true;
+        return ConvertSkillDescriptionsXmlToJson();
+    }
+
+    // Generation writes in place into Xml/string/<locale>, so untranslated files and entries are
+    // preserved automatically (they simply aren't rewritten). Absorbed quest/script fragments are
+    // replaced by combined outputs (questdescription_final.xml / scriptquest.xml / scriptnpc.xml),
+    // so remove the fragments after their replacement was successfully written.
+    private void RemoveAbsorbedSourceFiles(string locale, bool questWritten, bool scriptWritten, bool npcWritten) {
+        string? projectRoot = GetProjectRoot();
+        if (projectRoot == null) {
+            return;
+        }
+
+        // Only drop a family's fragments when its combined output was actually WRITTEN this run
+        // (not merely when the JSON exists). A partially translated locale, an empty combined JSON,
+        // or a failed conversion writes nothing — deleting the fragments then would lose data.
+        if (!questWritten && !scriptWritten && !npcWritten) {
+            return;
+        }
+
+        string outputLocale = GetOutputLocale(locale);
+        string dir = Path.Combine(projectRoot, "Xml", "string", outputLocale);
+        if (!Directory.Exists(dir)) {
+            return;
+        }
+
+        int removed = 0;
+        foreach (string file in Directory.GetFiles(dir, "*.xml")) {
+            if (IsAbsorbedByCombinedOutput(Path.GetFileName(file), questWritten, scriptWritten, npcWritten)) {
+                File.Delete(file);
+                removed++;
+            }
+        }
+
+        if (removed > 0) {
+            Console.WriteLine($"Removed {removed} absorbed quest/script fragment(s) from {outputLocale} (replaced by combined outputs)");
+        }
+    }
+
+    private static bool IsAbsorbedByCombinedOutput(string fileName, bool questWritten, bool scriptWritten, bool npcWritten) {
+        // Never delete the combined outputs themselves, even though they share the fragment prefix.
+        if (fileName.Equals("questdescription_final.xml", StringComparison.OrdinalIgnoreCase)
+            || fileName.Equals("scriptquest.xml", StringComparison.OrdinalIgnoreCase)
+            || fileName.Equals("scriptnpc.xml", StringComparison.OrdinalIgnoreCase)) {
+            return false;
+        }
+        if (fileName.StartsWith("questdescription_", StringComparison.OrdinalIgnoreCase)) {
+            return questWritten;
+        }
+        if (fileName.StartsWith("scriptquest_", StringComparison.OrdinalIgnoreCase)) {
+            return scriptWritten;
+        }
+        if (fileName.StartsWith("scriptnpc", StringComparison.OrdinalIgnoreCase)) {
+            return npcWritten;
+        }
+        return false;
     }
 
     private bool ProcessJsonToXml(string locale) {
@@ -251,15 +844,26 @@ public class Converter {
             return false;
         }
 
+        bool anyFailure = false;
+        bool questFinalWritten = false;
+        bool scriptFinalWritten = false;
+        bool npcFinalWritten = false;
         foreach (FileInfo jsonFile in jsonFiles) {
             Console.WriteLine($"Converting {jsonFile.Name} to XML...");
 
             try {
                 string jsonContent = File.ReadAllText(jsonFile.FullName);
 
+                // An empty translation file would blank an existing in-place file — skip it so
+                // the current (source / previously generated) content is preserved.
+                if (JObject.Parse(jsonContent).Count == 0) {
+                    Console.WriteLine($"  Keeping existing file for empty {jsonFile.Name}");
+                    continue;
+                }
+
                 // Handle questdescription_final.json specially - convert with sorted questIDs
                 if (jsonFile.Name == "questdescription_final.json") {
-                    ConvertQuestDescriptionFinalWithSorting(jsonContent, locale);
+                    questFinalWritten = ConvertQuestDescriptionFinalWithSorting(jsonContent, locale);
                 } else if (jsonFile.Name == "skillname.json") {
                     // Handle skillname.json specially - split into multiple XML files based on skill ID ranges
                     ConvertSkillNameWithSplitting(jsonContent, locale);
@@ -278,12 +882,25 @@ public class Converter {
 
                     Console.WriteLine($"Successfully converted {jsonFile.Name} to {xmlFileName}");
                 }
+
+                // scriptquest uses the generic path, which writes all entries of a non-empty JSON;
+                // questdescription_final reports whether it actually wrote content (assigned above).
+                if (jsonFile.Name == "scriptquest.json") {
+                    scriptFinalWritten = true;
+                } else if (jsonFile.Name == "scriptnpc.json") {
+                    npcFinalWritten = true;
+                }
             } catch (Exception ex) {
                 Console.WriteLine($"Error converting {jsonFile.Name}: {ex.Message}");
+                anyFailure = true;
             }
         }
 
-        return true;
+        // Cleanup runs AFTER generation: drop the absorbed quest/script fragments only for a
+        // family whose combined output was actually written this run (never the combined itself).
+        RemoveAbsorbedSourceFiles(locale, questFinalWritten, scriptFinalWritten, npcFinalWritten);
+
+        return !anyFailure;
     }
 
     private void JsonToXmlAllLanguages() {
@@ -335,11 +952,7 @@ public class Converter {
     }
 
     private string[] GetAvailableLanguages() {
-        // Get the base directory of the application
-        string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-
-        // Navigate up to the project root directory
-        string? projectRoot = Directory.GetParent(baseDirectory)?.Parent?.Parent?.Parent?.Parent?.FullName;
+        string? projectRoot = GetProjectRoot();
         if (projectRoot == null) {
             Console.WriteLine("Project root not found");
             return [];
@@ -369,11 +982,15 @@ public class Converter {
         }
         return combinedObject.ToString();
     }
-    private string CombineJsons(List<string> jsons) {
+    private string CombineJsons(List<string> jsons, bool keepFirst = false) {
         var jsonObject = new JObject();
         foreach (string json in jsons) {
             JObject jObject = JObject.Parse(json);
             foreach (var (key, value) in jObject) {
+                if (keepFirst && jsonObject.ContainsKey(key)) {
+                    Console.WriteLine($"  [CLIENT ID] Combined script files: keeping first occurrence of '{key}'");
+                    continue;
+                }
                 jsonObject[key] = value;
             }
         }
@@ -381,11 +998,17 @@ public class Converter {
     }
 
     public bool SaveToJson(string name, string json, string locale) {
-        string jsonPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Json", locale, name.Replace(".xml", ".json"));
+        string? projectRoot = GetProjectRoot();
+        if (projectRoot == null) {
+            Console.WriteLine("Project root not found");
+            return false;
+        }
+
+        string jsonPath = Path.Combine(projectRoot, "WeblateConverter", "Json", locale, name.Replace(".xml", ".json"));
         string? directoryPath = Path.GetDirectoryName(jsonPath);
 
         if (!Directory.Exists(directoryPath)) {
-            Directory.CreateDirectory(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Json", locale));
+            Directory.CreateDirectory(Path.Combine(projectRoot, "WeblateConverter", "Json", locale));
         }
 
         File.WriteAllText(jsonPath, json);
@@ -393,11 +1016,7 @@ public class Converter {
     }
 
     private FileInfo[] GetFiles(string locale) {
-        // Get the base directory of the application
-        string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-
-        // Navigate up to the project root directory
-        string? projectRoot = Directory.GetParent(baseDirectory)?.Parent?.Parent?.Parent?.Parent?.FullName;
+        string? projectRoot = GetProjectRoot();
         if (projectRoot == null) {
             Console.WriteLine("Project root not found");
             return [];
@@ -452,29 +1071,35 @@ public class Converter {
         string? secondaryKeyAttr = GetSecondaryKeyAttributeName(fileName);
 
         var jsonObject = new JObject();
+        var originalNumericKeys = new Dictionary<string, string>(StringComparer.Ordinal);
+        int numericAliasCount = 0;
+        int conflictingNumericAliasCount = 0;
+        var numericAliasSamples = new List<string>();
         foreach (XmlNode childNode in node.ChildNodes) {
             // Skip comment nodes
             if (childNode.NodeType == XmlNodeType.Comment) {
                 continue;
             }
 
-            if (childNode.Attributes?.Count == 0) {
+            XmlAttributeCollection? attributes = childNode.Attributes;
+            if (attributes == null || attributes.Count == 0) {
                 Console.WriteLine($"No attributes found in node in {document.BaseURI}");
                 continue;
             }
 
             // Get primary key value
-            XmlAttribute? primaryKeyAttribute = childNode.Attributes[primaryKeyAttr];
+            XmlAttribute? primaryKeyAttribute = attributes[primaryKeyAttr];
             if (primaryKeyAttribute == null) {
                 Console.WriteLine($"Primary key attribute '{primaryKeyAttr}' not found in {document.BaseURI}");
                 continue;
             }
-            string primaryKey = primaryKeyAttribute.Value;
+            string originalPrimaryKey = primaryKeyAttribute.Value;
+            string primaryKey = CanonicalizeClientPrimaryKey(originalPrimaryKey, fileName);
 
             // Get secondary key value if needed
             string secondaryKey = "";
             if (secondaryKeyAttr != null) {
-                XmlAttribute? secondaryKeyAttribute = childNode.Attributes[secondaryKeyAttr];
+                XmlAttribute? secondaryKeyAttribute = attributes[secondaryKeyAttr];
                 if (secondaryKeyAttribute != null) {
                     secondaryKey = secondaryKeyAttribute.Value;
                 }
@@ -485,7 +1110,7 @@ public class Converter {
             string locale = "";
 
             // Process all attributes
-            foreach (XmlAttribute attribute in childNode.Attributes) {
+            foreach (XmlAttribute attribute in attributes) {
                 if (attribute == null) {
                     continue;
                 }
@@ -504,6 +1129,9 @@ public class Converter {
                     locale = string.IsNullOrEmpty(attribute.Value) ? "" : attribute.Value;
                     continue;
                 }
+                if (IsDroppedAttribute(fileName, attribute.Name)) {
+                    continue;
+                }
 
                 attributesObject[attribute.Name] = attribute.Value;
             }
@@ -518,7 +1146,32 @@ public class Converter {
                 combinedKey = $"{primaryKey}-{feature}-{locale}";
             }
 
+            if (IsClientUInt64KeyedFile(fileName) && jsonObject.ContainsKey(combinedKey)) {
+                string retainedKey = originalNumericKeys[combinedKey];
+                bool conflicts = !JToken.DeepEquals(jsonObject[combinedKey], attributesObject);
+                numericAliasCount++;
+                if (conflicts) {
+                    conflictingNumericAliasCount++;
+                }
+                if (numericAliasSamples.Count < 10) {
+                    numericAliasSamples.Add(
+                        $"keeping first id '{retainedKey}', dropping {(conflicts ? "conflicting" : "duplicate")} id '{originalPrimaryKey}' (numeric id {primaryKey})");
+                }
+                continue;
+            }
+
             jsonObject[combinedKey] = attributesObject;
+            if (IsClientUInt64KeyedFile(fileName)) {
+                originalNumericKeys[combinedKey] = originalPrimaryKey;
+            }
+        }
+
+        if (numericAliasCount > 0) {
+            Console.WriteLine(
+                $"  [CLIENT ID] {fileName}: removed {numericAliasCount} uint64 alias row(s), {conflictingNumericAliasCount} with conflicting data; first XML row wins");
+            foreach (string sample in numericAliasSamples) {
+                Console.WriteLine($"    {sample}");
+            }
         }
 
         return jsonObject.ToString();
@@ -552,17 +1205,30 @@ public class Converter {
                     if (masterKeys.ContainsKey(fileName)) {
                         foreach (var (key, data) in keyData) {
                             if (!masterKeys[fileName].Contains(key)) {
-                                missingKeysByFile[targetFileName].Add(key);
-                                sourceKeyData[targetFileName][key] = data;
-                                Console.WriteLine($"Found missing key in {fileName} -> {targetFileName}: {key} (from {locale})");
+                                // otherLocales is ordered by fallback preference (EN, JP, CN).
+                                // Keep the first source so a later scan cannot replace English
+                                // fallback text with Japanese or Chinese for the same client id.
+                                if (missingKeysByFile[targetFileName].Add(key)) {
+                                    sourceKeyData[targetFileName][key] = data;
+                                    Console.WriteLine($"Found missing key in {fileName} -> {targetFileName}: {key} (from {locale})");
+                                } else if (ShouldReplaceMissingKeyFallback(
+                                               targetFileName, sourceKeyData[targetFileName][key], data)) {
+                                    sourceKeyData[targetFileName][key] = data;
+                                    Console.WriteLine($"Upgraded placeholder fallback in {fileName} -> {targetFileName}: {key} (using real text from {locale})");
+                                }
                             }
                         }
                     } else {
                         // If the file doesn't exist in master at all, add all keys
                         foreach (var (key, data) in keyData) {
-                            missingKeysByFile[targetFileName].Add(key);
-                            sourceKeyData[targetFileName][key] = data;
-                            Console.WriteLine($"Found missing key in {fileName} -> {targetFileName} (file not in master): {key} (from {locale})");
+                            if (missingKeysByFile[targetFileName].Add(key)) {
+                                sourceKeyData[targetFileName][key] = data;
+                                Console.WriteLine($"Found missing key in {fileName} -> {targetFileName} (file not in master): {key} (from {locale})");
+                            } else if (ShouldReplaceMissingKeyFallback(
+                                           targetFileName, sourceKeyData[targetFileName][key], data)) {
+                                sourceKeyData[targetFileName][key] = data;
+                                Console.WriteLine($"Upgraded placeholder fallback in {fileName} -> {targetFileName}: {key} (using real text from {locale})");
+                            }
                         }
                     }
                 }
@@ -586,7 +1252,7 @@ public class Converter {
                 XmlDocument xml = new XmlDocument();
                 xml.Load(file.FullName);
 
-                var keys = ExtractKeysFromXml(xml);
+                var keys = ExtractKeysFromXml(xml, file.Name);
                 if (keys.Count > 0) {
                     keysByFile[file.Name] = keys;
                 }
@@ -612,7 +1278,7 @@ public class Converter {
                 XmlDocument xml = new XmlDocument();
                 xml.Load(file.FullName);
 
-                var keyData = ExtractKeysAndDataFromXml(xml);
+                var keyData = ExtractKeysAndDataFromXml(xml, file.Name);
                 if (keyData.Count > 0) {
                     keyDataByFile[file.Name] = keyData;
                 }
@@ -624,7 +1290,7 @@ public class Converter {
         return keyDataByFile;
     }
 
-    private HashSet<string> ExtractKeysFromXml(XmlDocument document) {
+    private HashSet<string> ExtractKeysFromXml(XmlDocument document, string fileName) {
         var keys = new HashSet<string>();
 
         XmlNode? node = document.SelectSingleNode("ms2");
@@ -644,7 +1310,7 @@ public class Converter {
 
             // Get first attribute (the key)
             XmlAttribute keyAttribute = childNode.Attributes![0];
-            string key = keyAttribute.Value;
+            string key = CanonicalizeClientPrimaryKey(keyAttribute.Value, fileName);
 
             // Build the full key with feature and locale (same logic as Parse method)
             string feature = "";
@@ -666,7 +1332,7 @@ public class Converter {
         return keys;
     }
 
-    private Dictionary<string, JObject> ExtractKeysAndDataFromXml(XmlDocument document) {
+    private Dictionary<string, JObject> ExtractKeysAndDataFromXml(XmlDocument document, string fileName) {
         var keyData = new Dictionary<string, JObject>();
 
         XmlNode? node = document.SelectSingleNode("ms2");
@@ -686,7 +1352,7 @@ public class Converter {
 
             // Get first attribute (the key)
             XmlAttribute keyAttribute = childNode.Attributes![0];
-            string key = keyAttribute.Value;
+            string key = CanonicalizeClientPrimaryKey(keyAttribute.Value, fileName);
 
             // Build the full key and data object (same logic as Parse method)
             string feature = "";
@@ -699,12 +1365,17 @@ public class Converter {
                     feature = string.IsNullOrEmpty(attribute.Value) ? "" : attribute.Value;
                 } else if (attribute.Name == "locale") {
                     locale = string.IsNullOrEmpty(attribute.Value) ? "" : attribute.Value;
-                } else {
+                } else if (!IsDroppedAttribute(fileName, attribute.Name)) {
                     attributesObject[attribute.Name] = attribute.Value;
                 }
             }
 
             string fullKey = key + "-" + feature + "-" + locale;
+            // The client keeps the first matching uint64 script id and rejects later aliases.
+            // Preserve that same language/value precedence while gathering fallback source data.
+            if (IsClientUInt64KeyedFile(fileName) && keyData.ContainsKey(fullKey)) {
+                continue;
+            }
             keyData[fullKey] = attributesObject;
         }
 
@@ -767,35 +1438,51 @@ public class Converter {
 
     private string[] GetTargetFileNames(string fileName) {
         // Map individual files to their combined file names based on the grouping logic
-        return fileName switch {
-            not null when fileName.StartsWith("questdescription") => new[] {
+        if (fileName.StartsWith("questdescription")) {
+            return [
                 fileName,
                 "questdescription_final.xml"
-            },
-            not null when fileName.StartsWith("skillname") => new[] {
+            ];
+        }
+
+        if (fileName.StartsWith("skillname")) {
+            return [
                 fileName,
                 "skillname.xml"
-            },
-            not null when fileName.StartsWith("korskilldescription") => new[] {
+            ];
+        }
+
+        if (fileName.StartsWith("korskilldescription")) {
+            return [
                 fileName,
                 "stringskilldescription.xml"
-            },
-            not null when fileName.StartsWith("koradditionaldescription") => new[] {
+            ];
+        }
+
+        if (fileName.StartsWith("koradditionaldescription")) {
+            return [
                 fileName,
                 "stringadditionaldescription.xml"
-            },
-            _ => new[] {
-                fileName
-            } // For non-grouped files, just return the original filename
-        };
+            ];
+        }
+
+        // Korean ships one combined ScriptNPC table while the other locales split it by role.
+        // Feed split-locale keys into both their own component and the Korean combined fallback;
+        // normalized ids already present in Korean are ignored by AddMissingKeysToJsonObject.
+        if (fileName.StartsWith("scriptnpc", StringComparison.OrdinalIgnoreCase)
+            && !fileName.Equals("scriptnpc.xml", StringComparison.OrdinalIgnoreCase)) {
+            return [
+                fileName,
+                "scriptnpc.xml"
+            ];
+        }
+
+        // For non-grouped files, just return the original filename.
+        return [fileName];
     }
 
     private FileInfo[] GetJsonFiles(string locale) {
-        // Get the base directory of the application
-        string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-
-        // Navigate up to the project root directory
-        string? projectRoot = Directory.GetParent(baseDirectory)?.Parent?.Parent?.Parent?.Parent?.FullName;
+        string? projectRoot = GetProjectRoot();
         if (projectRoot == null) {
             Console.WriteLine("Project root not found");
             return [];
@@ -816,8 +1503,78 @@ public class Converter {
         return files;
     }
 
+    // Other files confirmed to use numeric keys. ScriptQuest/ScriptNPC are handled by
+    // IsClientUInt64KeyedFile because their ids require the full unsigned 64-bit range.
+    private static readonly HashSet<string> IntegerKeyedFiles = new(StringComparer.OrdinalIgnoreCase) {
+        "npcname.json", "npcnameplural.json"
+    };
+
+    // Returns aliases to drop for a confirmed numeric-keyed file. Script rows keep their first JSON
+    // occurrence, matching the client's first-loaded-row behavior and preserving the language that
+    // was actually visible in game. Older numeric tables retain their established padded-key rule.
+    private HashSet<string> CollectNumericCollisionKeysToDrop(JObject jsonObject, string fileName) {
+        bool isClientUInt64Table = IsClientUInt64KeyedFile(fileName);
+        if (!isClientUInt64Table && !IntegerKeyedFiles.Contains(fileName)) {
+            return new HashSet<string>();
+        }
+
+        var groups = new Dictionary<string, List<string>>();
+        foreach (JProperty prop in jsonObject.Properties()) {
+            var (primary, secondary, feature, locale) = ParseCombinedKey(prop.Name, fileName);
+            string normalizedPrimary;
+            if (isClientUInt64Table) {
+                if (!ulong.TryParse(primary, NumberStyles.None, CultureInfo.InvariantCulture, out ulong numericId)) {
+                    continue;
+                }
+                normalizedPrimary = numericId.ToString(CultureInfo.InvariantCulture);
+            } else {
+                if (!primary.All(char.IsDigit)) {
+                    continue;
+                }
+                normalizedPrimary = primary.TrimStart('0');
+                if (normalizedPrimary.Length == 0) {
+                    normalizedPrimary = "0";
+                }
+            }
+            string normalizedSecondary = secondary;
+            if (!string.IsNullOrEmpty(secondary) && secondary.All(char.IsDigit)) {
+                normalizedSecondary = secondary.TrimStart('0');
+                if (normalizedSecondary.Length == 0) {
+                    normalizedSecondary = "0";
+                }
+            }
+
+            string identity = $"{normalizedPrimary}|{normalizedSecondary}|{feature}|{locale}";
+            if (!groups.TryGetValue(identity, out List<string>? list)) {
+                list = new List<string>();
+                groups[identity] = list;
+            }
+            list.Add(prop.Name);
+        }
+
+        var drop = new HashSet<string>();
+        foreach (List<string> collision in groups.Values) {
+            if (collision.Count < 2) {
+                continue;
+            }
+            string keep = isClientUInt64Table
+                ? collision[0]
+                : collision.OrderByDescending(k => k.Length).ThenBy(k => k, StringComparer.Ordinal).First();
+            foreach (string key in collision) {
+                if (key != keep) {
+                    drop.Add(key);
+                }
+            }
+        }
+        return drop;
+    }
+
     private string ConvertJsonToXml(string jsonContent, string fileName) {
         JObject jsonObject = JObject.Parse(jsonContent);
+
+        // Drop aliases that collide under the client's numeric parsing. Script tables keep the
+        // first row so a later foreign-language alias cannot replace the client-visible value.
+        HashSet<string> collisionDrops = CollectNumericCollisionKeysToDrop(jsonObject, fileName);
 
         var xmlDoc = new XmlDocument();
 
@@ -830,9 +1587,16 @@ public class Converter {
         var rootElement = xmlDoc.CreateElement("ms2");
         xmlDoc.AppendChild(rootElement);
 
-        foreach ((string combinedKey, JToken? value) in jsonObject) {
+        foreach (JProperty property in OrderJsonProperties(jsonObject, fileName)) {
+            string combinedKey = property.Name;
+            if (collisionDrops.Contains(combinedKey)) {
+                continue;
+            }
+            JToken? value = property.Value;
+
             // Parse the combined key to extract primary key, secondary key, feature, and locale
             var (primaryKey, secondaryKey, feature, locale) = ParseCombinedKey(combinedKey, fileName);
+            primaryKey = CanonicalizeClientPrimaryKey(primaryKey, fileName);
 
             // Get the correct element name based on the filename
             string elementName = GetXmlElementName(fileName);
@@ -873,6 +1637,42 @@ public class Converter {
         // Format the XML with proper indentation and escape apostrophes
         string formattedXml = FormatXml(xmlDoc);
         return EscapeApostrophesInXml(formattedXml);
+    }
+
+    private IEnumerable<JProperty> OrderJsonProperties(JObject jsonObject, string fileName) {
+        var properties = jsonObject.Properties().ToList();
+        var parsedProperties = new List<(JProperty Property, long PrimaryKey, long? SecondaryKey, bool HasLocale, int Index)>();
+
+        for (int index = 0; index < properties.Count; index++) {
+            JProperty property = properties[index];
+            var (primaryKey, secondaryKey, _, locale) = ParseCombinedKey(property.Name, fileName);
+
+            if (!long.TryParse(primaryKey, out long numericPrimaryKey)) {
+                return properties;
+            }
+
+            long? numericSecondaryKey = null;
+            if (!string.IsNullOrEmpty(secondaryKey)) {
+                if (!long.TryParse(secondaryKey, out long parsedSecondaryKey)) {
+                    return properties;
+                }
+
+                numericSecondaryKey = parsedSecondaryKey;
+            }
+
+            parsedProperties.Add((property, numericPrimaryKey, numericSecondaryKey, !string.IsNullOrEmpty(locale), index));
+        }
+
+        // Within the same id, emit locale-specific entries AFTER generic (no-locale) ones. The
+        // client stores keyed tables last-write-wins, so a matching locale (e.g. NA) then
+        // overwrites the generic entry — while non-matching locales are filtered out and fall
+        // back to the generic. This makes localized translations take precedence in-game.
+        return parsedProperties
+            .OrderBy(entry => entry.PrimaryKey)
+            .ThenBy(entry => entry.SecondaryKey ?? long.MinValue)
+            .ThenBy(entry => entry.HasLocale ? 1 : 0)
+            .ThenBy(entry => entry.Index)
+            .Select(entry => entry.Property);
     }
 
     private (string primaryKey, string secondaryKey, string feature, string locale) ParseCombinedKey(string combinedKey, string fileName) {
@@ -944,11 +1744,7 @@ public class Converter {
     }
 
     private void SaveXmlFile(string fileName, string xmlContent, string locale) {
-        // Get the base directory of the application
-        string baseDirectory = AppDomain.CurrentDomain.BaseDirectory;
-
-        // Navigate up to the project root directory
-        string? projectRoot = Directory.GetParent(baseDirectory)?.Parent?.Parent?.Parent?.Parent?.FullName;
+        string? projectRoot = GetProjectRoot();
         if (projectRoot == null) {
             throw new InvalidOperationException("Project root not found");
         }
@@ -957,7 +1753,7 @@ public class Converter {
         string outputLocale = GetOutputLocale(locale);
 
         // Create output directory path
-        string outputPath = Path.Combine(projectRoot, "Xml", "string", $"{outputLocale}_output");
+        string outputPath = Path.Combine(projectRoot, "Xml", "string", outputLocale);
 
         if (!Directory.Exists(outputPath)) {
             Directory.CreateDirectory(outputPath);
@@ -998,7 +1794,9 @@ public class Converter {
 
     private string GetXmlElementName(string fileName) {
         // Remove .json extension if present
-        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "");
+        // Trim: "questdescription_famefield .xml" ships with a trailing space in its
+        // name, which otherwise misses the lookup and silently drops every entry.
+        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "").Trim();
 
         // Create lookup dictionary for filename to XML element name mapping
         var elementNameLookup = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
@@ -1021,6 +1819,8 @@ public class Converter {
                 "chapterdescription_eventkr", "chapter"
             }, {
                 "chapterdescription_eventna", "chapter"
+            }, {
+                "chapterdescription_eventjp", "chapter"
             }, {
                 "chapterdescription_field", "chapter"
             }, {
@@ -1046,7 +1846,11 @@ public class Converter {
             }, {
                 "pvpmode", "PVPMessage"
             }, {
+                "questdescription_daily", "quest"
+            }, {
                 "questdescription_dailymission", "quest"
+            }, {
+                "questdescription_eventjp", "quest"
             }, {
                 "questdescription_epic", "quest"
             }, {
@@ -1082,6 +1886,8 @@ public class Converter {
             }, {
                 "questdescription_world", "quest"
             }, {
+                "questdescription_final", "quest"
+            }, {
                 "seasonnamecn", "season"
             }, {
                 "seasonnamejp", "season"
@@ -1091,6 +1897,10 @@ public class Converter {
                 "seasonnamena", "season"
             }, {
                 "seasonnameth", "season"
+            }, {
+                "stringfish", "fish"
+            }, {
+                "systemmailcontent", "mail"
             }, {
                 "systemmailcontentcn", "mail"
             }, {
@@ -1115,7 +1925,9 @@ public class Converter {
 
     private string GetKeyAttributeName(string fileName) {
         // Remove .json extension if present
-        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "");
+        // Trim: "questdescription_famefield .xml" ships with a trailing space in its
+        // name, which otherwise misses the lookup and silently drops every entry.
+        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "").Trim();
 
         // Create lookup dictionary for filename to key attribute name mapping
         var keyAttributeLookup = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
@@ -1125,13 +1937,19 @@ public class Converter {
             }, {
                 "kordynamicaction", "skillID"
             }, {
+                "korjobdescription", "code"
+            }, {
                 "maidmanufacturemessage", "MaidID"
             }, {
                 "maidpropertystring", "MaidID"
             }, {
                 "pvpmode", "key"
             }, {
+                "questdescription_daily", "questID"
+            }, {
                 "questdescription_dailymission", "questID"
+            }, {
+                "questdescription_eventjp", "questID"
             }, {
                 "questdescription_epic", "questID"
             }, {
@@ -1166,6 +1984,8 @@ public class Converter {
                 "questdescription_wedding", "questID"
             }, {
                 "questdescription_world", "questID"
+            }, {
+                "questdescription_final", "questID"
             },
 
             // Most files use "id" as the key attribute (this is the default)
@@ -1183,7 +2003,9 @@ public class Converter {
 
     private string? GetSecondaryKeyAttributeName(string fileName) {
         // Remove .json extension if present
-        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "");
+        // Trim: "questdescription_famefield .xml" ships with a trailing space in its
+        // name, which otherwise misses the lookup and silently drops every entry.
+        string baseFileName = fileName.Replace(".json", "").Replace(".xml", "").Trim();
 
         // Create lookup dictionary for filename to secondary key attribute name mapping
         var secondaryKeyLookup = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase) {
@@ -1365,8 +2187,211 @@ public class Converter {
         Console.WriteLine($"Successfully split skillname.json into multiple XML files based on skill ID ranges");
     }
 
+    // Identifies stale "bare" keys in a level-keyed file: keys with no secondary in the key
+    // (e.g. "100000056--") that carry the secondary value inside their object AND duplicate a
+    // proper compound key ("100000056|5--"). These are historical collapse artifacts; the
+    // compound key is authoritative (it matches the source of truth), so the bare key is dropped.
+    private HashSet<string> CollectStaleBareLevelKeys(JObject jsonObject, string fileName) {
+        var stale = new HashSet<string>();
+        string? secondaryAttr = GetSecondaryKeyAttributeName(fileName);
+        if (secondaryAttr == null) {
+            return stale;
+        }
+
+        var compoundIdentities = new HashSet<string>();
+        foreach (JProperty prop in jsonObject.Properties()) {
+            var (primary, secondary, _, _) = ParseCombinedKey(prop.Name, fileName);
+            if (!string.IsNullOrEmpty(secondary)) {
+                compoundIdentities.Add($"{primary}|{secondary}");
+            }
+        }
+
+        foreach (JProperty prop in jsonObject.Properties()) {
+            var (primary, secondary, _, _) = ParseCombinedKey(prop.Name, fileName);
+            if (!string.IsNullOrEmpty(secondary)) {
+                continue;
+            }
+            if (prop.Value is JObject valueObject
+                && valueObject.TryGetValue(secondaryAttr, out JToken? levelToken)) {
+                string level = levelToken?.ToString() ?? "";
+                if (!string.IsNullOrEmpty(level) && compoundIdentities.Contains($"{primary}|{level}")) {
+                    stale.Add(prop.Name);
+                }
+            }
+        }
+
+        return stale;
+    }
+
+    private string? LevelValuesPath(SkillDescriptionTemplates.Table table) {
+        string? projectRoot = GetProjectRoot();
+        return projectRoot == null
+            ? null
+            : Path.Combine(projectRoot, "WeblateConverter", "LevelValues", table.JsonName);
+    }
+
+    private JObject? LoadLevelValues(SkillDescriptionTemplates.Table table) {
+        string? path = LevelValuesPath(table);
+        return path != null && File.Exists(path) ? JObject.Parse(File.ReadAllText(path)) : null;
+    }
+
+    private JObject ExpandSkillTemplates(JObject jsonObject, string jsonName) {
+        SkillDescriptionTemplates.Table? table = SkillDescriptionTemplates.Find(jsonName);
+        if (table == null || !jsonObject.Properties().Any(prop => SkillDescriptionTemplates.IsTemplateKey(prop.Name))) {
+            return jsonObject;
+        }
+        JObject values = LoadLevelValues(table)
+            ?? throw new InvalidDataException($"{jsonName} has templates but LevelValues/{table.JsonName} is missing");
+        return SkillDescriptionTemplates.Expand(jsonObject, values);
+    }
+
+    // Regenerates both skill description tables for every locale from the per-level XML: the Korean
+    // GMS2 rows (Xml/string/kr, not kr_latest, whose stringskilldescription.xml is a later KMS2 layout
+    // the GMS2 client cannot read) define the templates and LevelValues; en/jp/cn, and any other locale
+    // that already has the JSON, are folded into them. extraLocale adds a locale without one.
+    public bool ConvertSkillDescriptionsXmlToJson(string? extraLocale = null) {
+        string? projectRoot = GetProjectRoot();
+        if (projectRoot == null) {
+            return false;
+        }
+
+        foreach (SkillDescriptionTemplates.Table table in SkillDescriptionTemplates.Tables) {
+            JObject? source = ReadPerLevelRows("ko", table);
+            if (source == null || source.Count == 0) {
+                Console.WriteLine($"[SKILL] No Korean {table.XmlPrefix}*.xml rows; {table.JsonName} left unchanged");
+                return false;
+            }
+
+            var translations = new Dictionary<string, JObject>(StringComparer.Ordinal);
+            foreach (string language in GetAvailableLanguages()) {
+                bool hasJson = File.Exists(Path.Combine(projectRoot, "WeblateConverter", "Json", language, table.JsonName));
+                if (language == "ko" || (!hasJson && language != extraLocale)) {
+                    continue;
+                }
+                JObject? rows = ReadPerLevelRows(language, table);
+                if (rows != null && rows.Count > 0) {
+                    translations[language] = rows;
+                }
+            }
+
+            SkillDescriptionTemplates.BuildResult result = SkillDescriptionTemplates.Build(source, translations);
+            SaveToJson(table.JsonName, result.Source.ToString(), "ko");
+            foreach ((string language, JObject rows) in result.Translations) {
+                SaveToJson(table.JsonName, rows.ToString(), language);
+            }
+            string valuesPath = LevelValuesPath(table)!;
+            Directory.CreateDirectory(Path.GetDirectoryName(valuesPath)!);
+            File.WriteAllText(valuesPath, result.Values.ToString());
+
+            Console.WriteLine($"[SKILL] {table.JsonName}: {source.Count} Korean rows -> {result.Source.Count} keys " +
+                              $"({result.Templates} templates covering {result.TemplatedRows} rows, " +
+                              $"{result.PerLevelGroups} groups kept per level with {result.PerLevelRows} rows)");
+            foreach (string language in result.Translations.Keys) {
+                Console.WriteLine($"  {language}: {result.Translations[language].Count} keys, " +
+                                  $"{result.DroppedPlaceholderRows[language]} untranslated client-placeholder row(s) dropped, " +
+                                  $"{result.KeysWithoutSource[language]} row(s) without a Korean source kept");
+            }
+        }
+        return true;
+    }
+
+    // korAdditionalDescription_Dev.xml is loaded by the client but never part of the JSON: JSON -> XML
+    // only writes the base and per-job files, and its 39 Korean rows duplicate rows in those files.
+    private JObject? ReadPerLevelRows(string language, SkillDescriptionTemplates.Table table) {
+        FileInfo[] files = GetFiles(GetOutputLocale(language))
+            .Where(file => file.Name.StartsWith(table.XmlPrefix, StringComparison.OrdinalIgnoreCase)
+                           && file.Extension.Equals(".xml", StringComparison.OrdinalIgnoreCase)
+                           && !Path.GetFileNameWithoutExtension(file.Name).EndsWith("_dev", StringComparison.OrdinalIgnoreCase))
+            .OrderBy(file => file.Name, StringComparer.OrdinalIgnoreCase)
+            .ToArray();
+        if (files.Length == 0) {
+            return null;
+        }
+
+        var rows = new JObject();
+        foreach (FileInfo file in files) {
+            var xml = new XmlDocument();
+            xml.Load(file.FullName);
+            string? json = Parse(xml, file.Name);
+            if (json == null) {
+                continue;
+            }
+            foreach ((string key, JToken? value) in JObject.Parse(json)) {
+                rows[key] = value;
+            }
+        }
+        return rows;
+    }
+
+    // Rows sharing an id and level differ only by feature/locale, and the client keeps the last one
+    // that passes XmlNode_CheckLocaleAndFeature (GMS2 0x1402468d0: plain pass/fail, no ranking), so
+    // their order decides the text. Order: locale rows last (as OrderJsonProperties does), base row
+    // before feature rows, then features by patch version for this locale's region (feature.xml), so a
+    // newer patch's row wins - the order every multi-row group in the retail files already has. It must
+    // not depend on JSON key order: Weblate rewrites translation files in the template's key order.
+    private List<(int skillId, int level, string key, JToken value)> OrderLeveledRows(
+        List<(int skillId, int level, string key, JToken value)> entries, string jsonName, string locale) {
+        string region = GetOutputLocale(locale) switch {
+            "kr" => "KR",
+            "jp" => "JP",
+            "cn" => "CN",
+            _ => "NA"
+        };
+        Dictionary<string, Dictionary<string, int>> versions = GetFeatureVersions();
+        return entries
+            .OrderBy(entry => entry.skillId)
+            .ThenBy(entry => entry.level)
+            .ThenBy(entry => {
+                var (_, _, feature, rowLocale) = ParseCombinedKey(entry.key, jsonName);
+                int version = 0;
+                if (!string.IsNullOrEmpty(feature)) {
+                    version = versions.TryGetValue(feature, out Dictionary<string, int>? byRegion)
+                              && byRegion.TryGetValue(region, out int patch)
+                        ? patch
+                        : int.MaxValue;
+                }
+                return (string.IsNullOrEmpty(rowLocale) ? 0 : 1, string.IsNullOrEmpty(feature) ? 0 : 1, version);
+            })
+            .ToList();
+    }
+
+    private Dictionary<string, Dictionary<string, int>>? _featureVersions;
+
+    private Dictionary<string, Dictionary<string, int>> GetFeatureVersions() {
+        if (_featureVersions != null) {
+            return _featureVersions;
+        }
+        _featureVersions = new Dictionary<string, Dictionary<string, int>>(StringComparer.Ordinal);
+        string? projectRoot = GetProjectRoot();
+        string path = Path.Combine(projectRoot ?? "", "Xml", "table", "feature.xml");
+        if (projectRoot == null || !File.Exists(path)) {
+            Console.WriteLine("  [WARN] Xml/table/feature.xml not found; feature rows keep JSON order");
+            return _featureVersions;
+        }
+        var xml = new XmlDocument();
+        xml.Load(path);
+        foreach (XmlNode node in xml.SelectNodes("/ms2/feature")!) {
+            string? name = node.Attributes?["name"]?.Value;
+            if (string.IsNullOrEmpty(name)) {
+                continue;
+            }
+            var byRegion = new Dictionary<string, int>(StringComparer.Ordinal);
+            foreach (XmlAttribute attribute in node.Attributes!) {
+                if (attribute.Name != "name" && int.TryParse(attribute.Value, out int patch)) {
+                    byRegion[attribute.Name] = patch;
+                }
+            }
+            _featureVersions[name] = byRegion;
+        }
+        return _featureVersions;
+    }
+
     private void ConvertStringAdditionalDescriptionWithSplitting(string jsonContent, string locale) {
-        JObject jsonObject = JObject.Parse(jsonContent);
+        JObject jsonObject = ExpandSkillTemplates(JObject.Parse(jsonContent), "stringadditionaldescription.json");
+        HashSet<string> staleBareKeys = CollectStaleBareLevelKeys(jsonObject, "stringadditionaldescription.json");
+        if (staleBareKeys.Count > 0) {
+            Console.WriteLine($"  Dropping {staleBareKeys.Count} stale bare level key(s) (superseded by compound id|level keys)");
+        }
 
         // Create dictionaries to store skill entries for each file
         var skillFiles = new Dictionary<string, List<(int skillId, int level, string key, JToken value)>> {
@@ -1400,6 +2425,9 @@ public class Converter {
         };
 
         foreach ((string combinedKey, JToken? value) in jsonObject) {
+            if (staleBareKeys.Contains(combinedKey)) {
+                continue;
+            }
             try {
                 // Parse the combined key to extract the skill ID
                 var (primaryKey, secondaryKey, feature, localeFromKey) = ParseCombinedKey(combinedKey, "stringadditionaldescription.json");
@@ -1459,20 +2487,12 @@ public class Converter {
                 continue;
             }
 
-            // Sort entries by skill ID first, then by level (secondary key) in ascending order
-            entries.Sort((a, b) => {
-                int primaryComparison = a.skillId.CompareTo(b.skillId);
-                if (primaryComparison != 0) {
-                    return primaryComparison;
-                }
-                // Both skillId and level are already integers, so this should work correctly
-                return a.level.CompareTo(b.level);
-            });
+            var sorted = OrderLeveledRows(entries, "stringadditionaldescription.json", locale);
 
 
             // Create a new sorted JSON object for this file
             var sortedJsonObject = new JObject();
-            foreach (var (skillId, level, key, value) in entries) {
+            foreach (var (skillId, level, key, value) in sorted) {
                 sortedJsonObject[key] = value;
             }
 
@@ -1489,7 +2509,11 @@ public class Converter {
     }
 
     private void ConvertStringSkillDescriptionWithSplitting(string jsonContent, string locale) {
-        JObject jsonObject = JObject.Parse(jsonContent);
+        JObject jsonObject = ExpandSkillTemplates(JObject.Parse(jsonContent), "stringskilldescription.json");
+        HashSet<string> staleBareKeys = CollectStaleBareLevelKeys(jsonObject, "stringskilldescription.json");
+        if (staleBareKeys.Count > 0) {
+            Console.WriteLine($"  Dropping {staleBareKeys.Count} stale bare level key(s) (superseded by compound id|level keys)");
+        }
 
         // Create dictionaries to store skill entries for each file
         var skillFiles = new Dictionary<string, List<(int skillId, int level, string key, JToken value)>> {
@@ -1523,6 +2547,9 @@ public class Converter {
         };
 
         foreach ((string combinedKey, JToken? value) in jsonObject) {
+            if (staleBareKeys.Contains(combinedKey)) {
+                continue;
+            }
             try {
                 // Parse the combined key to extract the skill ID
                 var (primaryKey, secondaryKey, feature, localeFromKey) = ParseCombinedKey(combinedKey, "stringskilldescription.json");
@@ -1581,19 +2608,11 @@ public class Converter {
                 continue;
             }
 
-            // Sort entries by skill ID first, then by level (secondary key) in ascending order
-            entries.Sort((a, b) => {
-                int primaryComparison = a.skillId.CompareTo(b.skillId);
-                if (primaryComparison != 0) {
-                    return primaryComparison;
-                }
-                // Both skillId and level are already integers, so this should work correctly
-                return a.level.CompareTo(b.level);
-            });
+            var sorted = OrderLeveledRows(entries, "stringskilldescription.json", locale);
 
             // Create a new sorted JSON object for this file
             var sortedJsonObject = new JObject();
-            foreach (var (skillId, level, key, value) in entries) {
+            foreach (var (skillId, level, key, value) in sorted) {
                 sortedJsonObject[key] = value;
             }
 
@@ -1614,22 +2633,16 @@ public class Converter {
             return xmlContent;
         }
 
-        // Use regex to find attribute values and escape apostrophes within them
-        // This pattern matches: attribute="value with apostrophes"
-        return System.Text.RegularExpressions.Regex.Replace(
-            xmlContent,
-            @"(\w+)=""([^""]*)""",
-            match => {
-                string attrName = match.Groups[1].Value;
-                string attrValue = match.Groups[2].Value;
-                // Replace all apostrophes in the attribute value
-                string escapedValue = attrValue.Replace("'", "&apos;");
-                return $"{attrName}=\"{escapedValue}\"";
-            }
-        );
+        // All data lives in attribute values (every element is self-closing), and the
+        // XmlWriter already escapes <, >, &, and " (as &quot;) inside those values. The
+        // only raw apostrophes left in the document are therefore inside attribute values,
+        // so a global replace is safe and matches MS2's use of &apos;.
+        return xmlContent.Replace("'", "&apos;");
     }
 
-    private void ConvertQuestDescriptionFinalWithSorting(string jsonContent, string locale) {
+    // Returns true only if a non-empty questdescription_final.xml was written, so the caller can
+    // decide whether the source fragments it absorbs are safe to remove.
+    private bool ConvertQuestDescriptionFinalWithSorting(string jsonContent, string locale) {
         JObject jsonObject = JObject.Parse(jsonContent);
 
         // Create a list to store quest entries with their parsed quest IDs for sorting
@@ -1653,6 +2666,13 @@ public class Converter {
             }
         }
 
+        // No parseable quests: don't overwrite the existing questdescription_final.xml with an empty
+        // file, and report failure so its absorbed source fragments are NOT removed.
+        if (questEntries.Count == 0) {
+            Console.WriteLine("No valid quest entries in questdescription_final.json — leaving questdescription_final.xml untouched.");
+            return false;
+        }
+
         // Sort by quest ID in ascending order
         questEntries.Sort((a, b) => a.questId.CompareTo(b.questId));
 
@@ -1669,5 +2689,6 @@ public class Converter {
         SaveXmlFile("questdescription_final.xml", xmlContent, locale);
 
         Console.WriteLine($"Successfully converted questdescription_final.json to questdescription_final.xml with {questEntries.Count} quests sorted by questID");
+        return true;
     }
 }

@@ -4041,7 +4041,7 @@
   "11004502--": {},
   "11004503--": {},
   "11004504-Kritias_2018_12-": {
-    "name": "NPCFUNCTIONNAME_11004504_NAME:[F]Kritias_2018_12"
+    "name": "エネル補給兵"
   },
   "11004505--": {},
   "11004506--": {},
@@ -4056,13 +4056,13 @@
   "11004515--": {},
   "11004516--": {},
   "11004517-Kritias_2018_12-": {
-    "name": "NPCFUNCTIONNAME_11004517_NAME:[F]Kritias_2018_12"
+    "name": "メイプル連合補給官"
   },
   "11004518-Kritias_2018_12-": {
-    "name": "NPCFUNCTIONNAME_11004518_NAME:[F]Kritias_2018_12"
+    "name": "ルミナイツ補給官"
   },
   "11004519-Kritias_2018_12-": {
-    "name": "NPCFUNCTIONNAME_11004519_NAME:[F]Kritias_2018_12"
+    "name": "グリーンフッド補給官"
   },
   "11004520-Kritias_2018_12-": {
     "name": "ルミウィンドパイロット"
@@ -4111,28 +4111,28 @@
     "name": "イベント商人"
   },
   "11004707-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004707_NAME:[F]Wedding"
+    "name": "ハウスウェディングプランナー"
   },
   "11004708-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004708_NAME:[F]Wedding"
+    "name": "パーティーウェディングプランナー"
   },
   "11004709-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004709_NAME:[F]Wedding"
+    "name": "ラグジュアリーウェディングプランナー"
   },
   "11004710-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004710_NAME:[F]Wedding"
+    "name": "スカイキャッスル城主"
   },
   "11004711-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004711_NAME:[F]Wedding"
+    "name": "ラグジュアリークルーズMC"
   },
   "11004712-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004712_NAME:[F]Wedding"
+    "name": "離婚弁護士"
   },
   "11004713-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004713_NAME:[F]Wedding"
+    "name": "離婚弁護士"
   },
   "11004714-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004714_NAME:[F]Wedding"
+    "name": "幸運の商人"
   },
   "11004717-Event-": {
     "name": "見習い魔女"
@@ -4161,63 +4161,63 @@
   "11004731-Event-JP": {},
   "11004732-Event-JP": {},
   "11004733-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004733_NAME:[F]Wedding"
+    "name": "ラグジュアリークルーズMC"
   },
   "11004734--": {},
   "11004735--": {},
   "11004736--": {},
   "11004737--": {},
   "11004738-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004738_NAME:[F]Wedding"
+    "name": "パーティーウェディングプランナー"
   },
   "11004742--": {},
   "11004745-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004745_NAME:[F]Wedding"
+    "name": "ハウスウェディングプランナー"
   },
   "11004746-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004746_NAME:[F]Wedding"
+    "name": "パーティーウェディングプランナー"
   },
   "11004747-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004747_NAME:[F]Wedding"
+    "name": "ラグジュアリーウェディングプランナー"
   },
   "11004748-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004748_NAME:[F]Wedding"
+    "name": "ハウスウェディングプランナー"
   },
   "11004749-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004749_NAME:[F]Wedding"
+    "name": "パーティーウェディングプランナー"
   },
   "11004750-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004750_NAME:[F]Wedding"
+    "name": "ラグジュアリーウェディングプランナー"
   },
   "11004751-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004751_NAME:[F]Wedding"
+    "name": "ハウスウェディングプランナー"
   },
   "11004752-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004752_NAME:[F]Wedding"
+    "name": "パーティーウェディングプランナー"
   },
   "11004753-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004753_NAME:[F]Wedding"
+    "name": "ラグジュアリーウェディングプランナー"
   },
   "11004754-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004754_NAME:[F]Wedding"
+    "name": "プロポーズヘルパー"
   },
   "11004755-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004755_NAME:[F]Wedding"
+    "name": "招待状発送ヘルパー"
   },
   "11004756-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004756_NAME:[F]Wedding"
+    "name": "撮影地管理人"
   },
   "11004757-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004757_NAME:[F]Wedding"
+    "name": "撮影地管理人"
   },
   "11004758-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004758_NAME:[F]Wedding"
+    "name": "撮影地管理人"
   },
   "11004772-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004772_NAME:[F]Wedding"
+    "name": "元気なウェディングコンサルタント"
   },
   "11004773-Wedding-": {
-    "name": "NPCFUNCTIONNAME_11004773_NAME:[F]Wedding"
+    "name": "元気なウェディングコンサルタント"
   },
   "11004775--JP": {
     "name": "アバターコインショップ"
@@ -4267,5 +4267,941 @@
   "11200006--": {
     "name": "超越材料商人"
   },
-  "21000001--": {}
+  "21000001--": {},
+  "11000004-Season1-": {
+    "name": "装備商人"
+  },
+  "11000010-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000011-Season1-": {
+    "name": "金庫番"
+  },
+  "11000013-Season1-": {
+    "name": "さすらいのよろず屋"
+  },
+  "11000016-Season1-": {
+    "name": "船乗り"
+  },
+  "11000017-Season1-": {
+    "name": "特産品交易商人"
+  },
+  "11000018-Season1-": {
+    "name": "装備商人"
+  },
+  "11000028-Season1-": {
+    "name": "装備商人"
+  },
+  "11000029-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000038-Season1-": {
+    "name": "医師"
+  },
+  "11000040-Season1-": {
+    "name": "ナイトマスター"
+  },
+  "11000041-Season1-": {
+    "name": "バーサーカーマスター"
+  },
+  "11000042-Season1-": {
+    "name": "ウィザードマスター"
+  },
+  "11000043-Season1-": {
+    "name": "プリーストマスター"
+  },
+  "11000045-Season1-": {
+    "name": "レンジャーマスター"
+  },
+  "11000046-Season1-": {
+    "name": "ヘビーガンナーマスター"
+  },
+  "11000048-Season1-": {
+    "name": "品物管理人"
+  },
+  "11000050-Season1-": {
+    "name": "シーフマスター"
+  },
+  "11000051-Season1-": {
+    "name": "アサシンマスター"
+  },
+  "11000070-Season1-": {
+    "name": "医師"
+  },
+  "11000071-Season1-": {
+    "name": "美容整形外科専門医"
+  },
+  "11000072-Season1-": {
+    "name": "美容皮膚科専門医"
+  },
+  "11000079-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000117-Season1-": {
+    "name": "よろず屋"
+  },
+  "11000133-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000155-Season1-": {
+    "name": "金庫番"
+  },
+  "11000249-Season1-": {
+    "name": "装備商人"
+  },
+  "11000250-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000253-Season1-": {
+    "name": "ヘア保存デザイナー"
+  },
+  "11000255-Season1-": {
+    "name": "ヘアショップの院長"
+  },
+  "11000256-Season1-": {
+    "name": "メイクアップアーティスト"
+  },
+  "11000257-Season1-": {
+    "name": "染色職人"
+  },
+  "11000261-Season1-": {
+    "name": "医師"
+  },
+  "11000267-Season1-": {
+    "name": "装備商人"
+  },
+  "11000268-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000272-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000273-Season1-": {
+    "name": "医師"
+  },
+  "11000274-Season1-": {
+    "name": "医師"
+  },
+  "11000275-Season1-": {
+    "name": "医師"
+  },
+  "11000276-Season1-": {
+    "name": "金庫番"
+  },
+  "11000277-Season1-": {
+    "name": "金庫番"
+  },
+  "11000278-Season1-": {
+    "name": "金庫番"
+  },
+  "11000279-Season1-": {
+    "name": "金庫番"
+  },
+  "11000304-Season1-": {
+    "name": "森の雑貨商人"
+  },
+  "11000313-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000314-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000315-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000316-Season1-": {
+    "name": "乗り物商人"
+  },
+  "11000419-Season1-": {
+    "name": "医師"
+  },
+  "11000433-Season1-": {
+    "name": "乗り物商人"
+  },
+  "11000434-Season1-": {
+    "name": "乗り物商人"
+  },
+  "11000435-Season1-": {
+    "name": "乗り物商人"
+  },
+  "11000436-Season1-": {
+    "name": "医師"
+  },
+  "11000445-Season1-": {
+    "name": "トロピカルジュースメーカー"
+  },
+  "11000459-Season1-": {
+    "name": "行商人"
+  },
+  "11000463-ShadowCrack-": {
+    "name": "影の装備商人"
+  },
+  "11000469-ShadowCrack-": {
+    "name": "影の装備商人"
+  },
+  "11000470-ShadowCrack-": {
+    "name": "影の装備商人"
+  },
+  "11000494-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000495-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000508-Season1-": {
+    "name": "エンチャントマスター"
+  },
+  "11000510-Peachy01-": {
+    "name": "エンチャントマスター"
+  },
+  "11000512-Season1-": {
+    "name": "優しいメイド"
+  },
+  "11000535-Season1-": {
+    "name": "キャシーマートのレジ担当"
+  },
+  "11000536-Season1-": {
+    "name": "キャシーマートのレジ担当"
+  },
+  "11000537-Season1-": {
+    "name": "キャシーマートのレジ担当"
+  },
+  "11000538-Season1-": {
+    "name": "キャシーマートのレジ担当"
+  },
+  "11000544-Season1-": {
+    "name": "ジェントルな執事"
+  },
+  "11000561-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000562-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000563-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000564-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000582-Season1-": {
+    "name": "医師"
+  },
+  "11000583-Season1-": {
+    "name": "医師"
+  },
+  "11000584-Season1-": {
+    "name": "医師"
+  },
+  "11000585-Season1-": {
+    "name": "船乗り"
+  },
+  "11000621-Season1-": {
+    "name": "雑貨商人"
+  },
+  "11000623-Season1-": {
+    "name": "装備商人"
+  },
+  "11000624-Season1-": {
+    "name": "装備商人"
+  },
+  "11000625-Season1-": {
+    "name": "金庫番"
+  },
+  "11000626-Season1-": {
+    "name": "乗り物商人"
+  },
+  "11000627-ShadowCrack-": {
+    "name": "影の乗り物商人"
+  },
+  "11000658-Season1-": {
+    "name": "医師"
+  },
+  "11000662-Season1-": {
+    "name": "トレーダー"
+  },
+  "11000698-Season1-": {
+    "name": "トレーダー"
+  },
+  "11000699-Season1-": {
+    "name": "トレーダー"
+  },
+  "11000711-Season1-": {
+    "name": "バニーガール"
+  },
+  "11000757-MikaBooks-": {
+    "name": "写真集商人"
+  },
+  "11000758-Season1-": {
+    "name": "クールなメイド"
+  },
+  "11000759-Season1-": {
+    "name": "ミステリアスな執事"
+  },
+  "11000762-Season1-": {
+    "name": "医師"
+  },
+  "11000764-Season1-": {
+    "name": "すまし顔のバニーガール"
+  },
+  "11000767-Season1-": {
+    "name": "探検家志望者"
+  },
+  "11000768-Season1-": {
+    "name": "愚痴の多い執事"
+  },
+  "11000769-Season1-": {
+    "name": "優しいおじいちゃん"
+  },
+  "11000770-Season1-": {
+    "name": "気立てのいいメイド"
+  },
+  "11000771-Season1-": {
+    "name": "明るいメイド"
+  },
+  "11000772-Season1-": {
+    "name": "生活型ロボット"
+  },
+  "11000773-Season1-": {
+    "name": "怪しい執事"
+  },
+  "11000774-Season1-": {
+    "name": "30世紀少年"
+  },
+  "11000777-Season1-": {
+    "name": "気高い猫"
+  },
+  "11000778-Season1-": {
+    "name": "キュートなバニーガール"
+  },
+  "11000779-Season1-": {
+    "name": "インテリ秘書"
+  },
+  "11000780-Season1-": {
+    "name": "ドキドキアイドル"
+  },
+  "11000781-Season1-": {
+    "name": "釣り具商人"
+  },
+  "11000785-Season1-": {
+    "name": "ぶっ飛んだ近衛隊員"
+  },
+  "11000786-Season1-": {
+    "name": "グリーンフッドのメイド"
+  },
+  "11000787-Season1-": {
+    "name": "名司会者を夢見る"
+  },
+  "11000788-Season1-": {
+    "name": "冒険者志望者"
+  },
+  "11000789-Season1-": {
+    "name": "森の妖精"
+  },
+  "11000790-Season1-": {
+    "name": "偏屈な執事"
+  },
+  "11000791-Season1-": {
+    "name": "勤勉な執事"
+  },
+  "11000792-Season1-": {
+    "name": "賢い妖精"
+  },
+  "11000793-Season1-": {
+    "name": "気難しいメイド"
+  },
+  "11000794-Season1-": {
+    "name": "内気な妖精"
+  },
+  "11000896-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000897-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000898-Season1-": {
+    "name": "医師"
+  },
+  "11000899-Season1-": {
+    "name": "医師"
+  },
+  "11000900-Season1-": {
+    "name": "製作材料商人"
+  },
+  "11000933-ShadowCrack-": {
+    "name": "影の乗り物商人"
+  },
+  "11000934-ShadowCrack-": {
+    "name": "影の乗り物商人"
+  },
+  "11000947-Season1-": {
+    "name": "医師"
+  },
+  "11000948-Season1-": {
+    "name": "医師"
+  },
+  "11000949-Season1-": {
+    "name": "医師"
+  },
+  "11000950-Season1-": {
+    "name": "医師"
+  },
+  "11000951-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000952-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000953-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000954-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11000955-KarkarIsland-": {
+    "name": "雑貨商人"
+  },
+  "11000981-Season1-": {
+    "name": "航海士"
+  },
+  "11000982-Season1-": {
+    "name": "航海士"
+  },
+  "11000994-Season1-": {
+    "name": "雑用係"
+  },
+  "11001013-Season1-": {
+    "name": "アルポンダルポン商人"
+  },
+  "11001017-Season1-": {
+    "name": "金庫番"
+  },
+  "11001018-Season1-": {
+    "name": "金庫番"
+  },
+  "11001061-Season1-": {
+    "name": "ファンアートブックスタンド"
+  },
+  "11001091-Season1-": {
+    "name": "医師"
+  },
+  "11001096-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11001103-Season1-": {
+    "name": "カオニキスコレクター"
+  },
+  "11001163-Season1-": {
+    "name": "戦闘雑貨商人"
+  },
+  "11001164-Season1-": {
+    "name": "ハロウィンイベント商人"
+  },
+  "11001182-AricariDailyQ-": {
+    "name": "商団の宝物倉庫"
+  },
+  "11001197-Season1-": {
+    "name": "トロフィーペンダント商人"
+  },
+  "11001212-Balrogitem1st-": {
+    "name": "闇商人"
+  },
+  "11001228-TimeAttackDungeon-": {
+    "name": "ハービーコレクト妖精"
+  },
+  "11001257-RuneBlader-": {
+    "name": "保管書の番人"
+  },
+  "11001269-Season1-": {
+    "name": "クリティアスイベント商人"
+  },
+  "11001270-Season3-": {
+    "name": "青い星の番人"
+  },
+  "11001271-Season3-": {
+    "name": "青い星の番人"
+  },
+  "11001272-Season3-": {
+    "name": "赤い星の番人"
+  },
+  "11001273-Season3-": {
+    "name": "赤い星の番人"
+  },
+  "11001276-KarkarIsland-": {
+    "name": "ルミウィンドパイロット"
+  },
+  "11001320-MusicInstrument-": {
+    "name": "ロイヤルミュージックアカデミー行政官"
+  },
+  "11001322-MusicInstrument-": {
+    "name": "ロイヤルミュージックアカデミー行政官"
+  },
+  "11001324-KarkarIsland-": {
+    "name": "医師"
+  },
+  "11001325-KarkarIsland-": {
+    "name": "装備商人"
+  },
+  "11001326-KarkarIsland-": {
+    "name": "金庫番"
+  },
+  "11001327-KarkarIsland-": {
+    "name": "トレーダー"
+  },
+  "11001403-KarkarIsland-": {
+    "name": "ルミウィンドパイロット"
+  },
+  "11001429-KarkarIsland-": {
+    "name": "侍従"
+  },
+  "11001435-KarkarIsland-": {
+    "name": "天上の案内者"
+  },
+  "11001436-KarkarIsland-": {
+    "name": "天上の案内者"
+  },
+  "11001440-KarkarIsland-": {
+    "name": "コレクター"
+  },
+  "11001441-KarkarIsland-": {
+    "name": "雑貨商人"
+  },
+  "11001442-KarkarIsland-": {
+    "name": "装備商人"
+  },
+  "11001443-KarkarIsland-": {
+    "name": "医師"
+  },
+  "11001449-KarkarIsland-": {
+    "name": "釣り具商人"
+  },
+  "11001450-KarkarIsland-": {
+    "name": "製作材料商人"
+  },
+  "11001464-KarkarIsland-": {
+    "name": "製作材料商人"
+  },
+  "11001465-KarkarIsland-": {
+    "name": "金庫番"
+  },
+  "11001486-AricariDailyQ-": {
+    "name": "商団の宝物倉庫"
+  },
+  "11001489-KarkarIsland-": {
+    "name": "地下の案内者"
+  },
+  "11001504-KarkarIsland-": {
+    "name": "地下の案内者"
+  },
+  "11001532-MassiveDanceDanceStop-": {
+    "name": "トロピカルジュースメーカー"
+  },
+  "11001552-Fishing-": {
+    "name": "釣り具商人"
+  },
+  "11001668-UGCMapRenewal-": {
+    "name": "医師"
+  },
+  "11001864-ContentsGuide01-": {
+    "name": "ロイヤルミュージックアカデミー行政官"
+  },
+  "11001866-ContentsGuide01-": {
+    "name": "ロイヤルミュージックアカデミー行政官"
+  },
+  "11001871-ContentsGuide01-": {
+    "name": "エンチャントマスター"
+  },
+  "11001875-ContentsGuide01-": {
+    "name": "アルバイト"
+  },
+  "11001935-Season1-": {
+    "name": "バトルシミュレーター交換員"
+  },
+  "11002000-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002001-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002002-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002003-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002004-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002005-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002006-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002007-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002008-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002009-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002010-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002011-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002012-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002013-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002014-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002015-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002016-Season1-": {
+    "name": "住民専用医師"
+  },
+  "11002017-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002018-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002019-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002020-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002021-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002022-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002023-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002024-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002025-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002026-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002027-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002028-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002029-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002030-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002031-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002032-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002033-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002034-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002035-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002036-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002037-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002038-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002039-Season1-": {
+    "name": "住民専用商人"
+  },
+  "11002040-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002041-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002042-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002043-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002044-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002045-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002046-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002047-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002048-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002049-KarkarIsland-": {
+    "name": "住民専用医師"
+  },
+  "11002050-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002051-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002052-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002053-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002054-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002055-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002056-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002057-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002058-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002059-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002060-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002061-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002062-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002063-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11002064-KarkarIsland-": {
+    "name": "住民専用商人"
+  },
+  "11003177-Season1-": {
+    "name": "イベント商人"
+  },
+  "11003405-MassiveCrazyRunnersShanghai-": {
+    "name": "上海コイン商人"
+  },
+  "11003416-ItemMerge-": {
+    "name": "超越マスター"
+  },
+  "11003458-Season3-": {
+    "name": "青い星の番人"
+  },
+  "11003459-Season3-": {
+    "name": "赤い星の番人"
+  },
+  "11003460-ShadowCrack-": {
+    "name": "影の装備商人"
+  },
+  "11003461-ShadowCrack-": {
+    "name": "影の雑貨商人"
+  },
+  "11003462-ShadowCrack-": {
+    "name": "影の乗り物商人"
+  },
+  "11003463-PvPRankingDuelMode-": {
+    "name": "戦闘装備商人"
+  },
+  "11003464-ReverseShop01-": {
+    "name": "リバースゲート商人"
+  },
+  "11003465-TimeAttackDungeon-": {
+    "name": "ハービーコレクト妖精"
+  },
+  "11003466-ChaosRaid-": {
+    "name": "バトルシミュレーター交換員"
+  },
+  "11003503-ContentsGuide03-": {
+    "name": "ミサイル連合団員"
+  },
+  "11003505-ContentsGuide03-": {
+    "name": "ミサイル連合見習い団員"
+  },
+  "11003506-ContentsGuide03-": {
+    "name": "雑貨商人"
+  },
+  "11003507-ContentsGuide03-": {
+    "name": "ミサイル連合団員"
+  },
+  "11003512-GuildRaid01-": {
+    "name": "アフレラ族長"
+  },
+  "11003513-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003514-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003515-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003516-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003517-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003518-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003519-GuildRaid01-": {
+    "name": "アフレラ住民"
+  },
+  "11003533-FameContents-": {
+    "name": "連合の艦長"
+  },
+  "11003534-FameContents-": {
+    "name": "近衛部長"
+  },
+  "11003535-FameContents-": {
+    "name": "諜報の専門家"
+  },
+  "11003536-FameContents-": {
+    "name": "戦術副官"
+  },
+  "11003537-FameContents-": {
+    "name": "神官騎士"
+  },
+  "11003552-ContentsGuide01-": {
+    "name": "ハラン湖の管理人"
+  },
+  "11003555--KR": {
+    "name": "武功の証管理兵"
+  },
+  "11003555--CN": {
+    "name": "武功の証管理兵"
+  },
+  "11003558-Season1-": {
+    "name": "イベント商人"
+  },
+  "11003559-Season1-KR": {
+    "name": "イベント商人"
+  },
+  "11003560-FindDungeonHelp-": {
+    "name": "親切な騎士商人"
+  },
+  "11003561-Mentoring-": {
+    "name": "先生ポイント商人"
+  },
+  "11003562-Mentoring-": {
+    "name": "教え子ポイント商人"
+  },
+  "11003573-Season1-": {
+    "name": "カボチャの馬車商人"
+  },
+  "11003722--CN": {
+    "name": "ジャクムの分身"
+  },
+  "11003774-Season1-": {
+    "name": "釣り具商人"
+  },
+  "11003859-FameContents-": {
+    "name": "品物補給員"
+  },
+  "11004039-Season1-": {
+    "name": "イベント商人"
+  },
+  "11004040-Season1-": {
+    "name": "釣り具商人"
+  },
+  "11004092-SurvivalContents02-CN": {
+    "name": "マッシュキングチャンピオンシップスタッフ"
+  },
+  "11004215-GemStoneJewelBox_01-": {
+    "name": "ジェムストーンアップグレードサポート"
+  },
+  "11004216-LumiStoneJewelBox_01-": {
+    "name": "ルミストーンアップグレードサポート"
+  },
+  "11004231-GemStoneJewelBox_01-": {
+    "name": "魔法使い"
+  },
+  "11004243-Event-": {
+    "name": "相生騎士商人"
+  },
+  "11004625-Season1-": {
+    "name": "イベント商人"
+  },
+  "11004636-Fame_Geo01-": {
+    "name": "ゲオルク補給官"
+  },
+  "11004637-Season1-": {
+    "name": "0メルショップイベントガイド"
+  },
+  "11004639-BlackOnyx-": {
+    "name": "秘書"
+  },
+  "11004674-Event-": {
+    "name": "イベント商人"
+  },
+  "11004695-Event-CN": {
+    "name": "イベント商人"
+  },
+  "11004842-Event-": {
+    "name": "宝物コレクター"
+  },
+  "11004843-Event-": {
+    "name": "骨董品販売"
+  },
+  "11004844-Event-CN": {
+    "name": "イベント商人"
+  },
+  "11004845-Event-KR": {
+    "name": "イベント商人"
+  },
+  "11004876-EpicApocalypse04-": {
+    "name": "ロイヤルミュージックアカデミー行政官"
+  },
+  "11200000-GuildHouse01-": {
+    "name": "医師"
+  },
+  "11200002-GuildHouse01-": {
+    "name": "ロイヤルミュージックアカデミー派遣員"
+  },
+  "11200003-NpcRashi-": {
+    "name": "装備商人"
+  },
+  "11200004-ItemSocketSystem-": {
+    "name": "ジェムストーン商人"
+  },
+  "11200006-ItemMerge-": {
+    "name": "超越材料商人"
+  }
 }

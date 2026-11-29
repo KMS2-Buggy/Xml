@@ -4308,10 +4308,10 @@
     "name": "取引"
   },
   "11004820-EpicApocalypse01-": {
-    "name": "ACTIONNAME_11004820_NAME:[F]EpicApocalypse01"
+    "name": "近づく"
   },
   "11004829-EpicApocalypse02-": {
-    "name": "ACTIONNAME_11004829_NAME:[F]EpicApocalypse02"
+    "name": "調べる"
   },
   "11400001--": {},
   "11400002--": {},
@@ -4334,5 +4334,1208 @@
   "11200006--": {
     "name": "取引"
   },
-  "21000001--": {}
+  "21000001--": {},
+  "11000004-Season1-": {
+    "name": "取引"
+  },
+  "11000010-Season1-": {
+    "name": "取引"
+  },
+  "11000011-Season1-": {
+    "name": "保管箱"
+  },
+  "11000013-Season1-": {
+    "name": "取引"
+  },
+  "11000016-Season1-": {
+    "name": "会話する"
+  },
+  "11000017-Season1-": {
+    "name": "取引"
+  },
+  "11000018-Season1-": {
+    "name": "取引"
+  },
+  "11000028-Season1-": {
+    "name": "取引"
+  },
+  "11000029-Season1-": {
+    "name": "取引"
+  },
+  "11000038-Season1-": {
+    "name": "治療する"
+  },
+  "11000040-Season1-": {
+    "name": "転職"
+  },
+  "11000041-Season1-": {
+    "name": "転職"
+  },
+  "11000042-Season1-": {
+    "name": "転職"
+  },
+  "11000043-Season1-": {
+    "name": "転職"
+  },
+  "11000045-Season1-": {
+    "name": "転職"
+  },
+  "11000046-Season1-": {
+    "name": "転職"
+  },
+  "11000048-Season1-": {
+    "name": "物を探す"
+  },
+  "11000050-Season1-": {
+    "name": "転職"
+  },
+  "11000051-Season1-": {
+    "name": "転職"
+  },
+  "11000070-Season1-": {
+    "name": "治療する"
+  },
+  "11000079-Season1-": {
+    "name": "取引"
+  },
+  "11000117-Season1-": {
+    "name": "取引"
+  },
+  "11000133-Season1-": {
+    "name": "取引"
+  },
+  "11000155-Season1-": {
+    "name": "保管箱"
+  },
+  "11000175-Season1-": {
+    "name": "調べる"
+  },
+  "11000176-Season1-": {
+    "name": "見回る"
+  },
+  "11000177-Season1-": {
+    "name": "調べる"
+  },
+  "11000184-Season1-": {
+    "name": "調べる"
+  },
+  "11000199-Season1-": {
+    "name": "調べる"
+  },
+  "11000214-Season1-": {
+    "name": "調べる"
+  },
+  "11000249-Season1-": {
+    "name": "取引"
+  },
+  "11000250-Season1-": {
+    "name": "取引"
+  },
+  "11000261-Season1-": {
+    "name": "治療する"
+  },
+  "11000267-Season1-": {
+    "name": "取引"
+  },
+  "11000268-Season1-": {
+    "name": "取引"
+  },
+  "11000272-Season1-": {
+    "name": "取引"
+  },
+  "11000273-Season1-": {
+    "name": "治療する"
+  },
+  "11000274-Season1-": {
+    "name": "治療する"
+  },
+  "11000275-Season1-": {
+    "name": "治療する"
+  },
+  "11000276-Season1-": {
+    "name": "保管箱"
+  },
+  "11000277-Season1-": {
+    "name": "保管箱"
+  },
+  "11000278-Season1-": {
+    "name": "保管箱"
+  },
+  "11000279-Season1-": {
+    "name": "保管箱"
+  },
+  "11000286-Season1-": {
+    "name": "調べる"
+  },
+  "11000287-Season1-": {
+    "name": "調べる"
+  },
+  "11000304-Season1-": {
+    "name": "取引"
+  },
+  "11000313-Season1-": {
+    "name": "取引"
+  },
+  "11000314-Season1-": {
+    "name": "取引"
+  },
+  "11000315-Season1-": {
+    "name": "取引"
+  },
+  "11000316-Season1-": {
+    "name": "取引"
+  },
+  "11000343-Season1-": {
+    "name": "調べる"
+  },
+  "11000344-Season1-": {
+    "name": "調べる"
+  },
+  "11000345-Season1-": {
+    "name": "調べる"
+  },
+  "11000346-Season1-": {
+    "name": "調べる"
+  },
+  "11000347-Season1-": {
+    "name": "調べる"
+  },
+  "11000351-Season1-": {
+    "name": "鏡を見る"
+  },
+  "11000363-Season1-": {
+    "name": "調べる"
+  },
+  "11000364-Season1-": {
+    "name": "調べる"
+  },
+  "11000369-Season1-": {
+    "name": "データを読み込む"
+  },
+  "11000370-Season1-": {
+    "name": "データを読み込む"
+  },
+  "11000371-Season1-": {
+    "name": "データを読み込む"
+  },
+  "11000419-Season1-": {
+    "name": "治療する"
+  },
+  "11000422-Season1-": {
+    "name": "調べる"
+  },
+  "11000433-Season1-": {
+    "name": "取引"
+  },
+  "11000434-Season1-": {
+    "name": "取引"
+  },
+  "11000435-Season1-": {
+    "name": "取引"
+  },
+  "11000436-Season1-": {
+    "name": "治療する"
+  },
+  "11000445-Season1-": {
+    "name": "取引"
+  },
+  "11000448-Season1-": {
+    "name": "取引"
+  },
+  "11000459-Season1-": {
+    "name": "取引"
+  },
+  "11000463-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000469-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000470-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000474-Season1-": {
+    "name": "回す"
+  },
+  "11000475-Season1-": {
+    "name": "回す"
+  },
+  "11000482-Season1-": {
+    "name": "調べる"
+  },
+  "11000486-Season1-": {
+    "name": "取引"
+  },
+  "11000494-Season1-": {
+    "name": "取引"
+  },
+  "11000495-Season1-": {
+    "name": "取引"
+  },
+  "11000535-Season1-": {
+    "name": "取引"
+  },
+  "11000536-Season1-": {
+    "name": "取引"
+  },
+  "11000537-Season1-": {
+    "name": "取引"
+  },
+  "11000538-Season1-": {
+    "name": "取引"
+  },
+  "11000550-Season1-": {
+    "name": "調べる"
+  },
+  "11000553-Season1-": {
+    "name": "読む"
+  },
+  "11000554-Season1-": {
+    "name": "読む"
+  },
+  "11000555-Season1-": {
+    "name": "読む"
+  },
+  "11000556-Season1-": {
+    "name": "読む"
+  },
+  "11000557-Season1-": {
+    "name": "読む"
+  },
+  "11000558-Season1-": {
+    "name": "読む"
+  },
+  "11000559-Season1-": {
+    "name": "読む"
+  },
+  "11000560-Season1-": {
+    "name": "読む"
+  },
+  "11000561-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000562-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000563-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000564-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000569-Season1-": {
+    "name": "取引"
+  },
+  "11000570-Season1-": {
+    "name": "取引"
+  },
+  "11000571-Season1-": {
+    "name": "取引"
+  },
+  "11000572-Season1-": {
+    "name": "取引"
+  },
+  "11000573-Season1-": {
+    "name": "取引"
+  },
+  "11000574-Season1-": {
+    "name": "取引"
+  },
+  "11000575-Season1-": {
+    "name": "取引"
+  },
+  "11000576-Season1-": {
+    "name": "取引"
+  },
+  "11000582-Season1-": {
+    "name": "治療する"
+  },
+  "11000583-Season1-": {
+    "name": "治療する"
+  },
+  "11000584-Season1-": {
+    "name": "治療する"
+  },
+  "11000585-Season1-": {
+    "name": "船に乗る"
+  },
+  "11000597-Season1-": {
+    "name": "調べる"
+  },
+  "11000598-Season1-": {
+    "name": "調べる"
+  },
+  "11000621-Season1-": {
+    "name": "取引"
+  },
+  "11000623-Season1-": {
+    "name": "取引"
+  },
+  "11000624-Season1-": {
+    "name": "取引"
+  },
+  "11000625-Season1-": {
+    "name": "保管箱"
+  },
+  "11000626-Season1-": {
+    "name": "取引"
+  },
+  "11000627-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000658-Season1-": {
+    "name": "治療する"
+  },
+  "11000662-Season1-": {
+    "name": "取引"
+  },
+  "11000663-Season1-": {
+    "name": "調べる"
+  },
+  "11000665-Season1-": {
+    "name": "通話する"
+  },
+  "11000666-Season1-": {
+    "name": "システムを調べる"
+  },
+  "11000670-Season1-": {
+    "name": "本棚を開ける"
+  },
+  "11000671-Season1-": {
+    "name": "本棚を開ける"
+  },
+  "11000673-Season1-": {
+    "name": "調べる"
+  },
+  "11000674-Season1-": {
+    "name": "調べる"
+  },
+  "11000678-Season1-": {
+    "name": "調べる"
+  },
+  "11000686-Season1-": {
+    "name": "調べる"
+  },
+  "11000698-Season1-": {
+    "name": "取引"
+  },
+  "11000699-Season1-": {
+    "name": "取引"
+  },
+  "11000709-Season1-": {
+    "name": "回す"
+  },
+  "11000714-Season1-": {
+    "name": "読む"
+  },
+  "11000715-Season1-": {
+    "name": "読む"
+  },
+  "11000716-Season1-": {
+    "name": "読む"
+  },
+  "11000717-Season1-": {
+    "name": "読む"
+  },
+  "11000718-Season1-": {
+    "name": "読む"
+  },
+  "11000719-Season1-": {
+    "name": "読む"
+  },
+  "11000720-Season1-": {
+    "name": "読む"
+  },
+  "11000721-Season1-": {
+    "name": "読む"
+  },
+  "11000722-Season1-": {
+    "name": "読む"
+  },
+  "11000723-Season1-": {
+    "name": "読む"
+  },
+  "11000724-Season1-": {
+    "name": "読む"
+  },
+  "11000725-Season1-": {
+    "name": "読む"
+  },
+  "11000726-Season1-": {
+    "name": "読む"
+  },
+  "11000727-Season1-": {
+    "name": "読む"
+  },
+  "11000728-Season1-": {
+    "name": "読む"
+  },
+  "11000729-Season1-": {
+    "name": "読む"
+  },
+  "11000730-Season1-": {
+    "name": "読む"
+  },
+  "11000731-Season1-": {
+    "name": "読む"
+  },
+  "11000732-Season1-": {
+    "name": "読む"
+  },
+  "11000733-Season1-": {
+    "name": "読む"
+  },
+  "11000757-MikaBooks-": {
+    "name": "取引"
+  },
+  "11000762-Season1-": {
+    "name": "治療する"
+  },
+  "11000781-Season1-": {
+    "name": "取引"
+  },
+  "11000800-Season1-": {
+    "name": "読む"
+  },
+  "11000801-Season1-": {
+    "name": "読む"
+  },
+  "11000802-Season1-": {
+    "name": "読む"
+  },
+  "11000803-Season1-": {
+    "name": "読む"
+  },
+  "11000895-Season1-": {
+    "name": "調べる"
+  },
+  "11000896-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000897-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000898-Season1-": {
+    "name": "治療する"
+  },
+  "11000899-Season1-": {
+    "name": "治療する"
+  },
+  "11000900-Season1-": {
+    "name": "取引"
+  },
+  "11000909-Season1-": {
+    "name": "読む"
+  },
+  "11000933-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000934-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000947-Season1-": {
+    "name": "治療する"
+  },
+  "11000948-Season1-": {
+    "name": "治療する"
+  },
+  "11000949-Season1-": {
+    "name": "治療する"
+  },
+  "11000950-Season1-": {
+    "name": "治療する"
+  },
+  "11000951-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000952-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000953-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000954-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11000955-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11000994-Season1-": {
+    "name": "移動"
+  },
+  "11001002-Season1-CN": {
+    "name": "取引"
+  },
+  "11001003-Season1-": {
+    "name": "取引"
+  },
+  "11001008-Season1-": {
+    "name": "調べる"
+  },
+  "11001013-Season1-": {
+    "name": "取引"
+  },
+  "11001017-Season1-": {
+    "name": "保管箱"
+  },
+  "11001018-Season1-": {
+    "name": "保管箱"
+  },
+  "11001042-Season1-": {
+    "name": "調べる"
+  },
+  "11001056-Season1-": {
+    "name": "作動させる"
+  },
+  "11001061-Season1-": {
+    "name": "取引"
+  },
+  "11001091-Season1-": {
+    "name": "治療する"
+  },
+  "11001096-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11001120-Season1-": {
+    "name": "回す"
+  },
+  "11001146-Season1-": {
+    "name": "読む"
+  },
+  "11001147-Season1-": {
+    "name": "料理する"
+  },
+  "11001163-Season1-": {
+    "name": "取引"
+  },
+  "11001164-Season1-": {
+    "name": "取引"
+  },
+  "11001182-AricariDailyQ-": {
+    "name": "取引"
+  },
+  "11001197-Season1-": {
+    "name": "取引"
+  },
+  "11001212-Balrogitem1st-": {
+    "name": "取引"
+  },
+  "11001228-TimeAttackDungeon-": {
+    "name": "取引"
+  },
+  "11001257-RuneBlader-": {
+    "name": "移動"
+  },
+  "11001269-Season1-": {
+    "name": "取引"
+  },
+  "11001270-Season3-": {
+    "name": "取引"
+  },
+  "11001271-Season3-": {
+    "name": "取引"
+  },
+  "11001272-Season3-": {
+    "name": "取引"
+  },
+  "11001273-Season3-": {
+    "name": "取引"
+  },
+  "11001276-KarkarIsland-": {
+    "name": "移動"
+  },
+  "11001320-MusicInstrument-": {
+    "name": "取引"
+  },
+  "11001322-MusicInstrument-": {
+    "name": "取引"
+  },
+  "11001324-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11001325-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001326-KarkarIsland-": {
+    "name": "保管箱"
+  },
+  "11001327-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001357-KarkarIsland-": {
+    "name": "調べる"
+  },
+  "11001403-KarkarIsland-": {
+    "name": "移動"
+  },
+  "11001435-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001436-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001440-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001441-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001442-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001443-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11001449-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001450-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001464-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001465-KarkarIsland-": {
+    "name": "保管箱"
+  },
+  "11001486-AricariDailyQ-": {
+    "name": "取引"
+  },
+  "11001489-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001504-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11001532-MassiveDanceDanceStop-": {
+    "name": "取引"
+  },
+  "11001551-EventDuckyCardGame-": {
+    "name": "カードを裏返す"
+  },
+  "11001552-Fishing-": {
+    "name": "取引"
+  },
+  "11001611-NutaNuta-": {
+    "name": "見つめる"
+  },
+  "11001668-UGCMapRenewal-": {
+    "name": "治療する"
+  },
+  "11001694-NutaNuta-": {
+    "name": "調べる"
+  },
+  "11001695--CN": {
+    "name": "回す"
+  },
+  "11001698-Season1-": {
+    "name": "調べる"
+  },
+  "11001741-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001758-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001759-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001766-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001770-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001794-DoubleImpactStory-": {
+    "name": "調べる"
+  },
+  "11001861-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001862-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001863-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001865-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001867-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001869-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001872-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001875-ContentsGuide01-": {
+    "name": "取引"
+  },
+  "11001916-Season1-": {
+    "name": "調べる"
+  },
+  "11001935-Season1-": {
+    "name": "取引"
+  },
+  "11001953-Season1-": {
+    "name": "回す"
+  },
+  "11001974-Season1-": {
+    "name": "調べる"
+  },
+  "11002000-Season1-": {
+    "name": "治療する"
+  },
+  "11002001-Season1-": {
+    "name": "取引"
+  },
+  "11002002-Season1-": {
+    "name": "治療する"
+  },
+  "11002003-Season1-": {
+    "name": "治療する"
+  },
+  "11002004-Season1-": {
+    "name": "治療する"
+  },
+  "11002005-Season1-": {
+    "name": "治療する"
+  },
+  "11002006-Season1-": {
+    "name": "治療する"
+  },
+  "11002007-Season1-": {
+    "name": "治療する"
+  },
+  "11002008-Season1-": {
+    "name": "治療する"
+  },
+  "11002009-Season1-": {
+    "name": "治療する"
+  },
+  "11002010-Season1-": {
+    "name": "治療する"
+  },
+  "11002011-Season1-": {
+    "name": "治療する"
+  },
+  "11002012-Season1-": {
+    "name": "治療する"
+  },
+  "11002013-Season1-": {
+    "name": "治療する"
+  },
+  "11002014-Season1-": {
+    "name": "治療する"
+  },
+  "11002015-Season1-": {
+    "name": "治療する"
+  },
+  "11002016-Season1-": {
+    "name": "治療する"
+  },
+  "11002017-Season1-": {
+    "name": "取引"
+  },
+  "11002018-Season1-": {
+    "name": "取引"
+  },
+  "11002019-Season1-": {
+    "name": "取引"
+  },
+  "11002020-Season1-": {
+    "name": "取引"
+  },
+  "11002021-Season1-": {
+    "name": "取引"
+  },
+  "11002022-Season1-": {
+    "name": "取引"
+  },
+  "11002023-Season1-": {
+    "name": "取引"
+  },
+  "11002024-Season1-": {
+    "name": "取引"
+  },
+  "11002025-Season1-": {
+    "name": "取引"
+  },
+  "11002026-Season1-": {
+    "name": "取引"
+  },
+  "11002027-Season1-": {
+    "name": "取引"
+  },
+  "11002028-Season1-": {
+    "name": "取引"
+  },
+  "11002029-Season1-": {
+    "name": "取引"
+  },
+  "11002030-Season1-": {
+    "name": "取引"
+  },
+  "11002031-Season1-": {
+    "name": "取引"
+  },
+  "11002032-Season1-": {
+    "name": "取引"
+  },
+  "11002033-Season1-": {
+    "name": "取引"
+  },
+  "11002034-Season1-": {
+    "name": "取引"
+  },
+  "11002035-Season1-": {
+    "name": "取引"
+  },
+  "11002036-Season1-": {
+    "name": "取引"
+  },
+  "11002037-Season1-": {
+    "name": "取引"
+  },
+  "11002038-Season1-": {
+    "name": "取引"
+  },
+  "11002039-Season1-": {
+    "name": "取引"
+  },
+  "11002040-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002041-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002042-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002043-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002044-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002045-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002046-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002047-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002048-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002049-KarkarIsland-": {
+    "name": "治療する"
+  },
+  "11002050-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002051-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002052-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002053-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002054-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002055-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002056-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002057-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002058-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002059-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002060-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002061-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002062-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002063-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11002064-KarkarIsland-": {
+    "name": "取引"
+  },
+  "11003002-ItemPartyDungeon-": {
+    "name": "調べる"
+  },
+  "11003061-SnowKingdom-": {
+    "name": "調べる"
+  },
+  "11003138-Season1-": {
+    "name": "回す"
+  },
+  "11003177-Season1-": {
+    "name": "取引"
+  },
+  "11003386-Season1-": {
+    "name": "回す"
+  },
+  "11003405-MassiveCrazyRunnersShanghai-": {
+    "name": "取引"
+  },
+  "11003430-Quest2017_2-": {
+    "name": "調査する"
+  },
+  "11003453-Quest2017_2-": {
+    "name": "調査する"
+  },
+  "11003458-Season3-": {
+    "name": "取引"
+  },
+  "11003459-Season3-": {
+    "name": "取引"
+  },
+  "11003460-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11003461-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11003462-ShadowCrack-": {
+    "name": "取引"
+  },
+  "11003463-PvPRankingDuelMode-": {
+    "name": "取引"
+  },
+  "11003464-ReverseShop01-": {
+    "name": "取引"
+  },
+  "11003465-TimeAttackDungeon-": {
+    "name": "取引"
+  },
+  "11003466-ChaosRaid-": {
+    "name": "取引"
+  },
+  "11003468-Quest2017_2-": {
+    "name": "調査する"
+  },
+  "11003506-ContentsGuide03-": {
+    "name": "取引"
+  },
+  "11003511-VIPDungeon-": {
+    "name": "回す"
+  },
+  "11003528-ContentsGuide03-": {
+    "name": "調べる"
+  },
+  "11003551-Season1-CN": {
+    "name": "回す"
+  },
+  "11003552-ContentsGuide01-": {
+    "name": "ハラン湖島に行く"
+  },
+  "11003555--KR": {
+    "name": "取引"
+  },
+  "11003555--CN": {
+    "name": "取引"
+  },
+  "11003558-Season1-": {
+    "name": "取引"
+  },
+  "11003559-Season1-KR": {
+    "name": "取引"
+  },
+  "11003560-FindDungeonHelp-": {
+    "name": "取引"
+  },
+  "11003561-Mentoring-": {
+    "name": "取引"
+  },
+  "11003562-Mentoring-": {
+    "name": "取引"
+  },
+  "11003573-Season1-": {
+    "name": "取引"
+  },
+  "11003688-Season1-CN": {
+    "name": "回す"
+  },
+  "11003697-FameContents-": {
+    "name": "取引"
+  },
+  "11003698-FameContents-": {
+    "name": "取引"
+  },
+  "11003774-Season1-": {
+    "name": "取引"
+  },
+  "11003818-FameContents_EP1_02-": {
+    "name": "調査する"
+  },
+  "11003823-FameContents_EP1_02-": {
+    "name": "調査する"
+  },
+  "11003859-FameContents-": {
+    "name": "取引"
+  },
+  "11003895-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003900-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003912-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003916-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003917-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003918-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003923-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003924-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003928-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003930-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003933-LapentaFrontierQuest-": {
+    "name": "見つめる"
+  },
+  "11003936-LapentaFrontierQuest-": {
+    "name": "敵対する"
+  },
+  "11003939-LapentaFrontierQuest-": {
+    "name": "敵対する"
+  },
+  "11003946-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003968-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003969-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11003970-LapentaFrontierQuest-": {
+    "name": "調べる"
+  },
+  "11004039-Season1-": {
+    "name": "取引"
+  },
+  "11004040-Season1-": {
+    "name": "取引"
+  },
+  "11004092-SurvivalContents02-CN": {
+    "name": "取引"
+  },
+  "11004214-LapentaDungeon-": {
+    "name": "取引"
+  },
+  "11004215-GemStoneJewelBox_01-": {
+    "name": "作動させる"
+  },
+  "11004216-LumiStoneJewelBox_01-": {
+    "name": "作動させる"
+  },
+  "11004231-GemStoneJewelBox_01-": {
+    "name": "取引"
+  },
+  "11004243-Event-": {
+    "name": "取引"
+  },
+  "11004456-Kritias_Epic01-": {
+    "name": "接近する"
+  },
+  "11004625-Season1-": {
+    "name": "取引"
+  },
+  "11004631-Kritias_Epic03-": {
+    "name": "調べる"
+  },
+  "11004632-Kritias_Epic03-": {
+    "name": "調べる"
+  },
+  "11004633-Kritias_Epic03-": {
+    "name": "調べる"
+  },
+  "11004636-Fame_Geo01-": {
+    "name": "取引"
+  },
+  "11004637-Season1-": {
+    "name": "取引"
+  },
+  "11004674-Event-": {
+    "name": "取引"
+  },
+  "11004695-Event-CN": {
+    "name": "取引"
+  },
+  "11004728-MassiveHideAndSeek-": {
+    "name": "回す"
+  },
+  "11004742-MassiveHideAndSeek-CN": {
+    "name": "回す"
+  },
+  "11004842-Event-": {
+    "name": "取引"
+  },
+  "11004842-Event-CN": {
+    "name": "取引"
+  },
+  "11004843-Event-": {
+    "name": "取引"
+  },
+  "11004844-Event-CN": {
+    "name": "取引"
+  },
+  "11004845-Event-KR": {
+    "name": "取引"
+  },
+  "11200000-GuildHouse01-": {
+    "name": "治療する"
+  },
+  "11200001-GuildHouse01-": {
+    "name": "取引"
+  },
+  "11200002-GuildHouse01-": {
+    "name": "取引"
+  },
+  "11200003-NpcRashi-": {
+    "name": "取引"
+  },
+  "11200004-ItemSocketSystem-": {
+    "name": "取引"
+  },
+  "11200006-ItemMerge-": {
+    "name": "取引"
+  },
+  "11500002-Season1-": {
+    "name": "取引"
+  }
 }
