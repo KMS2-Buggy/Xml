@@ -1,0 +1,11 @@
+{
+  "id": "gms2-custom-color",
+  "name": "GMS2 Custom Color Test",
+  "updateUrl": "",
+  "files": [
+    {
+      "path": "Data/Xml/table/feature.xml",
+      "hash": "5db44263138cd67116877a2aa33101263a392c7b7a4e864a3cc10dfacf710708"
+    }
+  ]
+}
