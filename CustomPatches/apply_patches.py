@@ -1,5 +1,6 @@
 """Apply local hair overrides before XML packing."""
 from copy import deepcopy
+from apply_korean_strings import apply_all as apply_korean_strings
 from apply_costume_models import apply_all as apply_costume_models
 from pathlib import Path
 import argparse
@@ -88,6 +89,7 @@ def main():
         for kind in ("item", "itempreset"):
             apply(item_id, kind, args.check)
     apply_costume_models(args.check)
+    apply_korean_strings(ROOT, args.check)
 
 if __name__ == "__main__":
     main()
