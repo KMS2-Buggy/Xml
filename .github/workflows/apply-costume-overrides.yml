@@ -1,0 +1,42 @@
+name: Apply audited costume model overrides
+on:
+  push:
+    branches: [main]
+    paths:
+      - CustomPatches/costume_model_overrides.csv
+      - CustomPatches/apply_costume_models.py
+      - .github/workflows/apply-costume-overrides.yml
+  workflow_dispatch: {}
+permissions:
+  contents: write
+concurrency:
+  group: costume-model-overrides
+  cancel-in-progress: false
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Apply and verify reviewed model references
+        run: |
+          python CustomPatches/apply_costume_models.py
+          python CustomPatches/apply_costume_models.py --check
+      - name: Commit only reviewed XML files
+        shell: bash
+        run: |
+          git add -- Xml/item Xml/itempreset
+          if git diff --cached --quiet; then
+            echo "All audited references already applied"
+            exit 0
+          fi
+          git diff --cached --stat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Apply audited rank 4/5 costume model XML overrides"
+          git push origin HEAD:main

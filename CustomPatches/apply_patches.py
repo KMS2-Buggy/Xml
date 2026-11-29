@@ -1,5 +1,6 @@
 """Apply local hair overrides before XML packing."""
 from copy import deepcopy
+from apply_costume_models import apply_all as apply_costume_models
 from pathlib import Path
 import argparse
 import xml.etree.ElementTree as ET
@@ -86,6 +87,7 @@ def main():
     for item_id in ("10200259", "10201160"):
         for kind in ("item", "itempreset"):
             apply(item_id, kind, args.check)
+    apply_costume_models(args.check)
 
 if __name__ == "__main__":
     main()
